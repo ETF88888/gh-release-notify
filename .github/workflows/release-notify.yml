@@ -2,8 +2,9 @@ name: github-release-notify
 
 on:
   schedule:
-    # 每小时第 23 分钟检查一次（GitHub 免费队列可能有几分钟延迟，属正常）
-    - cron: '23 * * * *'
+    # 每小时第 23 分钟检查一次；本地 01:00-09:00 睡觉时间不检查
+    # GitHub cron 用 UTC：UTC 1-16 点 = 本地 09:23-次日 00:23
+    - cron: '23 1-16 * * *'
   workflow_dispatch: {}
 
 permissions:
