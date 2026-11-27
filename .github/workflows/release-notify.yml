@@ -2,8 +2,8 @@ name: github-release-notify
 
 on:
   schedule:
-    # 每 30 分钟检查一次（GitHub 免费队列可能有几分钟延迟，属正常）
-    - cron: '*/30 * * * *'
+    # 每小时第 23 分钟检查一次（GitHub 免费队列可能有几分钟延迟，属正常）
+    - cron: '23 * * * *'
   workflow_dispatch: {}
 
 permissions:
@@ -18,9 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
