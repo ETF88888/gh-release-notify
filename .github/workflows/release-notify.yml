@@ -30,9 +30,12 @@ jobs:
 
       - name: Check releases
         env:
+          TZ: Asia/Shanghai
           GH_USER: ETF88888
           BARK_KEY: ${{ secrets.BARK_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          QUIET_START: "1"
+          QUIET_END: "9"
         run: python notify.py
 
       - name: Commit state
