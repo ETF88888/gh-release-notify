@@ -5,7 +5,12 @@ on:
     # 每小时第 23 分钟检查一次；本地 01:00-09:00 睡觉时间不检查
     # GitHub cron 用 UTC：UTC 1-16 点 = 本地 09:23-次日 00:23
     - cron: '23 1-16 * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test_push:
+        description: "发一条测试推送（验证 Actions 到 Bark 的链路）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,6 +39,7 @@ jobs:
           GH_USER: ETF88888
           BARK_KEY: ${{ secrets.BARK_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TEST_PUSH: ${{ inputs.test_push && '1' || '' }}
           QUIET_START: "1"
           QUIET_END: "9"
         run: python notify.py
