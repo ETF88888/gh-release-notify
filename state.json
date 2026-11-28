@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-11-27T17:04:22Z",
+  "last_check": "2026-11-28T08:58:24Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"6e276131f4b3584844ed8cf2033721f4\"",
+      "etag": "W/\"83e50cd1a729e2230f5fe2216ebd47fa\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -50,11 +50,11 @@
       "url": "https://github.com/June6699/dart_simple_live/releases/tag/v1.13.4-pre-1112"
     },
     "Kianuni/Erosion-CN": {
-      "etag": "W/\"de05f5f78c0767298e451b6a722f19e6\"",
-      "id": "tag:github.com,2008:Repository/1452123445/v1.0.7",
-      "tag": "Erosion-CN v1.0.7 (Build 32)",
-      "updated": "2026-11-25T03:13:04Z",
-      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.7"
+      "etag": "W/\"afad01641a8c663a74f4066843564447\"",
+      "id": "tag:github.com,2008:Repository/1452123445/v1.0.8",
+      "tag": "Erosion-CN v1.0.8 (Build 33)",
+      "updated": "2026-11-28T02:48:12Z",
+      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8"
     },
     "Kianuni/WQGuard": {
       "etag": "W/\"fc686c390e4f92a315c4e09db89b641c\"",
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Reukix/Reloc": {
-      "etag": "W/\"8025455aa4140690b51d20e2199b993d\"",
-      "id": "tag:github.com,2008:Repository/1472124387/v1.0.4",
-      "tag": "Reloc v1.0.4",
-      "updated": "2026-11-27T11:22:31Z",
-      "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.4"
+      "etag": "W/\"e11de50b5d1883614c745f33fc82389d\"",
+      "id": "tag:github.com,2008:Repository/1472124387/v1.0.5",
+      "tag": "v1.0.5",
+      "updated": "2026-11-28T04:36:14Z",
+      "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.5"
     },
     "SideloadLabs/EeveeSpotifyReincarnated": {
       "etag": "W/\"b9b3a3e1e40b81dbb04baaef1175511d\"",
@@ -148,7 +148,7 @@
       "url": "https://github.com/frs0n/placard/releases/tag/v2.0.3"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"483da203811b10eb38db48c5d10b24ea\"",
+      "etag": "W/\"f2cfd91f6d3fa8cb9cbcc6080c6cb7b4\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.0",
       "tag": "3.5.0-alpha",
       "updated": "2026-11-20T23:53:04Z",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"aed12218b60d4741531bfea7c541e5b8\"",
+      "etag": "W/\"5806f0eb2f790732533ebdc94d2d3ff8\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -246,7 +246,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"bc7756956fc4b5dd49c746fdbcb079b2\"",
+      "etag": "W/\"5b45d04cd9f4399c0b684cf9c2a96f33\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -273,10 +273,10 @@
       "url": "https://github.com/shihabal3amri/DiPlay/releases/tag/v0.2.22"
     },
     "shy3130/tick-stock-panel": {
-      "etag": "W/\"db13b2ca50c2d381155100e7d7221985\"",
+      "etag": "W/\"ffcd017f3d2edac273daf264c7096825\"",
       "id": "tag:github.com,2008:Repository/1273015953/v0.4.3",
       "tag": "v0.4.3",
-      "updated": "2026-11-27T08:25:46Z",
+      "updated": "2026-11-28T08:02:38Z",
       "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.4.3"
     },
     "simonlin1212/TradingAgents-astock": {
@@ -287,10 +287,10 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.22"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"2a98627311612f3515fc826afe25f19a\"",
+      "etag": "W/\"187b8be508baa4b46544ebe143c17490\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-11-25T14:04:10Z",
+      "updated": "2026-11-28T01:41:18Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tidain/YunX-Desktop": {
