@@ -208,6 +208,16 @@ def in_quiet_hours():
 
 
 def main():
+    if os.environ.get("TEST_PUSH") == "1":
+        title = "GitHub Actions 测试推送"
+        body = "来自 Actions 运行环境（%s），收到说明 GitHub 服务器能直连 Bark。" % datetime.now().strftime("%Y-%m-%d %H:%M")
+        log("---- 测试推送 ----")
+        log(title)
+        log(body)
+        push_bark(title, body)
+        push_ntfy(title, body)
+        return 0
+
     session = requests.Session()
     session.headers.update({"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"})
 
