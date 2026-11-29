@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-11-29T13:25:20Z",
+  "last_check": "2026-11-29T14:26:19Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"2ed97fa829ba101a577422f079812c28\"",
+      "etag": "W/\"aeb398ecf88de77f9a95a3870799c738\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -43,10 +43,10 @@
       "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0"
     },
     "June6699/dart_simple_live": {
-      "etag": "W/\"7933c7bd43721b0e64392c55e8f4721a\"",
+      "etag": "W/\"9d8cbf9270705c6d0c0ab2bc2335bb05\"",
       "id": "tag:github.com,2008:Repository/1228150420/v1.13.4",
       "tag": "SimpleLive 1.13.4 正式版",
-      "updated": "2026-11-29T09:34:13Z",
+      "updated": "2026-11-29T14:13:42Z",
       "url": "https://github.com/June6699/dart_simple_live/releases/tag/v1.13.4"
     },
     "Kianuni/Erosion-CN": {
@@ -134,7 +134,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"aa957f673d67d8e6f8545657218a5667\"",
+      "etag": "W/\"8aeb5a078766e0972799c82387f7c7e0\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.0",
       "tag": "3.5.0-alpha",
       "updated": "2026-11-20T23:53:04Z",
@@ -169,7 +169,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"91427c6bfeba66ee6f31e3b4d55d875c\"",
+      "etag": "W/\"ae18ff89b647003d7b00791e2ec1ccac\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -239,7 +239,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"b6b27778efdbba21bc978e1d04161ce2\"",
+      "etag": "W/\"122bf163097ec8f39dd0ba92bb125953\"",
       "tag": "",
       "updated": "",
       "url": ""
