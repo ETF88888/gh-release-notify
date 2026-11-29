@@ -2,9 +2,10 @@ name: github-release-notify
 
 on:
   schedule:
-    # 每 30 分钟一次；本地 01:00-09:00 睡觉时间不检查
-    # GitHub cron 用 UTC：UTC 1-16 点 = 本地 09:00-次日 00:59
-    - cron: '*/30 1-16 * * *'
+    # 每小时启动一次，每次运行内部循环检查 5 轮（约每 13 分钟一轮，覆盖 53 分钟）
+    # 这样即使 GitHub 漏掉部分定时触发，每小时的覆盖面也接近连续
+    # GitHub cron 用 UTC：UTC 1-16 点整 + 7 分 = 本地 09:07 到次日 00:07；本地 01:00-09:00 睡觉时间不检查
+    - cron: '7 1-16 * * *'
   workflow_dispatch:
     inputs:
       test_push:
@@ -22,7 +23,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v5
 
@@ -33,7 +34,7 @@ jobs:
       - name: Install deps
         run: pip install requests
 
-      - name: Check releases
+      - name: Check releases (5 rounds)
         env:
           TZ: Asia/Shanghai
           GH_USER: ETF88888
@@ -42,7 +43,16 @@ jobs:
           TEST_PUSH: ${{ inputs.test_push && '1' || '' }}
           QUIET_START: "1"
           QUIET_END: "9"
-        run: python notify.py
+        run: |
+          set +e
+          for i in 1 2 3 4 5; do
+            echo "===== round $i / 5 ====="
+            python notify.py
+            if [ "$i" -lt 5 ]; then
+              echo "sleep 780s ..."
+              sleep 780
+            fi
+          done
 
       - name: Commit state
         run: |
