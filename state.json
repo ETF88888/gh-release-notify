@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-11-28T08:58:24Z",
+  "last_check": "2026-11-29T04:53:34Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"83e50cd1a729e2230f5fe2216ebd47fa\"",
+      "etag": "W/\"444ec87177bf5be5554e287d88766165\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"f78ef9466c7e29d8c761b185a24afafe\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v1.7.5",
-      "tag": "DouDuo 1.7.5 · 长视频开头、快进不卡 · 好友消息加载得出来",
-      "updated": "2026-11-26T20:01:52Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v1.7.5"
+      "etag": "W/\"5c06050a23c00b11a4939f55f82076cf\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v2.0.0",
+      "tag": "DouDuo 2.0.0 · 原生内核 · 全新私信 · 直播与滑动重做 · 问题反馈",
+      "updated": "2026-11-29T04:06:34Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.0"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Reukix/Reloc": {
-      "etag": "W/\"e11de50b5d1883614c745f33fc82389d\"",
-      "id": "tag:github.com,2008:Repository/1472124387/v1.0.5",
-      "tag": "v1.0.5",
-      "updated": "2026-11-28T04:36:14Z",
-      "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.5"
+      "etag": "W/\"b5196636742ad8f561f7487534352eb2\"",
+      "id": "tag:github.com,2008:Repository/1472124387/v1.0.6",
+      "tag": "v1.0.6",
+      "updated": "2026-11-28T17:54:27Z",
+      "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.6"
     },
     "SideloadLabs/EeveeSpotifyReincarnated": {
       "etag": "W/\"b9b3a3e1e40b81dbb04baaef1175511d\"",
@@ -148,18 +148,18 @@
       "url": "https://github.com/frs0n/placard/releases/tag/v2.0.3"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"f2cfd91f6d3fa8cb9cbcc6080c6cb7b4\"",
+      "etag": "W/\"3bb7dd0030e1c4a13057fbc0c894f52d\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.0",
       "tag": "3.5.0-alpha",
       "updated": "2026-11-20T23:53:04Z",
       "url": "https://github.com/game1024/OpenSpeedy/releases/tag/3.5.0"
     },
     "hseons/WQManager": {
-      "etag": "W/\"594b0a897478395e3915f073eaf42ef1\"",
-      "id": "tag:github.com,2008:Repository/1453722575/v0.5.0",
-      "tag": "WQManager 0.5（构建 1）",
-      "updated": "2026-11-18T11:48:53Z",
-      "url": "https://github.com/hseons/WQManager/releases/tag/v0.5.0"
+      "etag": "W/\"c60dbebaa80e361c009025cc59a1bd70\"",
+      "id": "tag:github.com,2008:Repository/1453722575/v0.6.0",
+      "tag": "WQManager 0.6.0 (build 6)",
+      "updated": "2026-11-28T13:39:34Z",
+      "url": "https://github.com/hseons/WQManager/releases/tag/v0.6.0"
     },
     "huami1314/DYYY": {
       "etag": "W/\"fea8b365834b70d3be02f5df7493879e\"",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"5806f0eb2f790732533ebdc94d2d3ff8\"",
+      "etag": "W/\"2a320a2e926e5cf5ce5676abc81879b4\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -211,11 +211,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"1ccb0de2b7c5b063529ae3645967d9eb\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.30",
-      "tag": "Worse Query Files 0.9.30",
-      "updated": "2026-11-26T11:23:07Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.30"
+      "etag": "W/\"735afbb26c171d8d96dd41d5dc4c4bc2\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.31",
+      "tag": "Worse Query Files 0.9.31",
+      "updated": "2026-11-28T15:25:42Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.31"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -246,7 +246,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"5b45d04cd9f4399c0b684cf9c2a96f33\"",
+      "etag": "W/\"baecd131d2a8c3d76af0155104451e6d\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -287,10 +287,10 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.22"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"187b8be508baa4b46544ebe143c17490\"",
+      "etag": "W/\"9de7fcd38c0be0288b78a32304d812ad\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-11-28T01:41:18Z",
+      "updated": "2026-11-28T11:10:52Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tidain/YunX-Desktop": {
