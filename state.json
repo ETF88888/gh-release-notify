@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-11-30T11:47:23Z",
+  "last_check": "2026-11-30T12:56:04Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"5e11ea3e0f278630fb30d1bbd56eb8cd\"",
+      "etag": "W/\"f4c73bcdcecab41a62fa4c44adca5bfa\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -77,6 +77,13 @@
       "updated": "2026-10-19T11:39:01Z",
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
+    "RegramDev/Regram-ios": {
+      "etag": "W/\"d2d4f6fe5ae62f5c3d85c1bac6f08d24\"",
+      "id": "tag:github.com,2008:Repository/1372599469/v13.2-b34666",
+      "tag": "Reza 13.2 (b34666)",
+      "updated": "2026-11-22T09:07:16Z",
+      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.2-b34666"
+    },
     "Reukix/Reloc": {
       "etag": "W/\"0e0ea1dc211dcbce43cd096d1c42b435\"",
       "id": "tag:github.com,2008:Repository/1472124387/v1.0.7",
@@ -134,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"b25d3fad3ef5949109fdfd4e040e4a9b\"",
+      "etag": "W/\"c087a36cdf8e81dd3da90284b66ed417\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -169,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"37d15344d30b64abd69a31b706644371\"",
+      "etag": "W/\"7bd2f6825ecba1fdf3d641a3da58a583\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -239,7 +246,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"b441808a5df7debb7cd98a6279e64027\"",
+      "etag": "W/\"5cff3aa32c0f8cacff85afa829bbcaeb\"",
       "tag": "",
       "updated": "",
       "url": ""
