@@ -2,10 +2,14 @@ name: github-release-notify
 
 on:
   schedule:
-    # 仅作兜底：每天本地 09:07 和 17:07 各一次（GitHub 定时器经常漏，主力靠手机快捷指令触发）
-    - cron: '7 1,9 * * *'
+    # 仅作兜底：本地每天 09:07 / 13:07 / 17:07 / 21:07 各一次短检查（主力靠手机打开 GitHub 时触发）
+    - cron: '7 1,5,9,13 * * *'
   workflow_dispatch:
     inputs:
+      rounds:
+        description: "本次运行检查几轮（每轮间隔 13 分钟）"
+        type: string
+        default: "1"
       test_push:
         description: "发一条测试推送（验证 Actions 到 Bark 的链路）"
         type: boolean
@@ -32,21 +36,25 @@ jobs:
       - name: Install deps
         run: pip install requests
 
-      - name: Check releases (23 rounds / ~5h)
+      - name: Check releases
         env:
           TZ: Asia/Shanghai
           GH_USER: ETF88888
           BARK_KEY: ${{ secrets.BARK_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TEST_PUSH: ${{ inputs.test_push && '1' || '' }}
+          ROUNDS: ${{ inputs.rounds || '1' }}
           QUIET_START: "1"
           QUIET_END: "9"
         run: |
           set +e
-          for i in $(seq 1 23); do
-            echo "===== round $i / 23 ====="
+          N=${ROUNDS:-1}
+          case "$N" in ''|*[!0-9]*) N=1 ;; esac
+          [ "$N" -lt 1 ] && N=1
+          for i in $(seq 1 "$N"); do
+            echo "===== round $i / $N ====="
             python notify.py
-            if [ "$i" -lt 23 ]; then
+            if [ "$i" -lt "$N" ]; then
               echo "sleep 780s ..."
               sleep 780
             fi
