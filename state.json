@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-11-29T14:26:19Z",
+  "last_check": "2026-11-30T09:45:28Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"aeb398ecf88de77f9a95a3870799c738\"",
+      "etag": "W/\"78f6898dff8a547b17df98cb9d2abd30\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"6aeabede7ed3681f84046e4bb6e04012\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v2.0.2",
-      "tag": "DouDuo 2.0.2 · 私信表情与发图 · 转发找得到群 · 多项修复",
-      "updated": "2026-11-29T11:04:46Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.2"
+      "etag": "W/\"b1eace28d943da6f70c619eeecc3b2f9\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v2.0.5-beta.1",
+      "tag": "DouDuo β 2.0.5-beta.1",
+      "updated": "2026-11-30T06:21:37Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.5-beta.1"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -43,7 +43,7 @@
       "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0"
     },
     "June6699/dart_simple_live": {
-      "etag": "W/\"9d8cbf9270705c6d0c0ab2bc2335bb05\"",
+      "etag": "W/\"811d6487f3b99ca486e5449ca35d6d84\"",
       "id": "tag:github.com,2008:Repository/1228150420/v1.13.4",
       "tag": "SimpleLive 1.13.4 正式版",
       "updated": "2026-11-29T14:13:42Z",
@@ -78,10 +78,10 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Reukix/Reloc": {
-      "etag": "W/\"cef701f496a451d9f7945d943a35a2d8\"",
+      "etag": "W/\"0e0ea1dc211dcbce43cd096d1c42b435\"",
       "id": "tag:github.com,2008:Repository/1472124387/v1.0.7",
       "tag": "v1.0.7",
-      "updated": "2026-11-29T08:59:58Z",
+      "updated": "2026-11-30T08:20:04Z",
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "SideloadLabs/EeveeSpotifyReincarnated": {
@@ -134,11 +134,11 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"8aeb5a078766e0972799c82387f7c7e0\"",
-      "id": "tag:github.com,2008:Repository/984862298/3.5.0",
-      "tag": "3.5.0-alpha",
-      "updated": "2026-11-20T23:53:04Z",
-      "url": "https://github.com/game1024/OpenSpeedy/releases/tag/3.5.0"
+      "etag": "W/\"d42906616aa15698496d04e54f2854e0\"",
+      "id": "tag:github.com,2008:Repository/984862298/3.5.1",
+      "tag": "3.5.1",
+      "updated": "2026-11-30T04:29:29Z",
+      "url": "https://github.com/game1024/OpenSpeedy/releases/tag/3.5.1"
     },
     "hmjz100/LinkSwift": {
       "etag": "W/\"79c6a4479a167bcb9ccf89d2c4548412\"",
@@ -169,7 +169,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"ae18ff89b647003d7b00791e2ec1ccac\"",
+      "etag": "W/\"bccc11781b67e26e7e97763162be13bc\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -239,17 +239,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"122bf163097ec8f39dd0ba92bb125953\"",
+      "etag": "W/\"d06deb97e90e5ff75fbdc0ac72943d70\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"5886c9906ab93f2291a79c9954fef95b\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.21",
-      "tag": "Aerial 2.21",
-      "updated": "2026-11-27T02:07:38Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.21"
+      "etag": "W/\"448b1a793d6b777fa67bf37011ae2ef5\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.22",
+      "tag": "Aerial 2.22",
+      "updated": "2026-11-30T01:57:57Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.22"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"6196b2a4f0d8fba5d7e9492662c774b8\"",
@@ -301,7 +301,7 @@
       "url": "https://github.com/twoyi/twoyi/releases/tag/0.5.4"
     },
     "w3ltyyy/lead": {
-      "etag": "W/\"ab21658e5d6df825234b52e1b6928126\"",
+      "etag": "W/\"714aaadf78deb69aa4f4bfed17b5aee4\"",
       "id": "tag:github.com,2008:Repository/1217318487/v2.0.3",
       "tag": "Lead 2.0.3",
       "updated": "2026-11-07T10:52:06Z",
