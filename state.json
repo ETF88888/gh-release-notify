@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-11-30T14:04:01Z",
+  "last_check": "2026-11-30T16:40:26Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"9115704c419e153518613b407dc59de5\"",
+      "etag": "W/\"dea3b294a056feb75ff7fe0cc6849bd6\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"73bd347c22ce369c8e3e5771fa0aefd0\"",
+      "etag": "W/\"03b78416eab40ccaa3ab7c0a3582f03f\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,11 +176,18 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"084a0dba4f30af02b637f0df6f74449a\"",
+      "etag": "W/\"b78ac16df3c49754da3b49a1b778cf6f\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
       "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
+    },
+    "imbbbbb/bb-cast": {
+      "etag": "W/\"7ec902a860f0e689cefdcd5aac404bd9\"",
+      "id": "tag:github.com,2008:Repository/1477622207/v1.0.0",
+      "tag": "BB Cast 1.0.0",
+      "updated": "2026-11-30T12:50:33Z",
+      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.0.0"
     },
     "imxieyi/Kernarium": {
       "etag": "W/\"41f1b9ea33e58bf5532e6b7790c4e0dd\"",
@@ -246,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"a3fa9f4481230c70fe9688130ee727d2\"",
+      "etag": "W/\"6c8c425d52207927dd80bb26915a8040\"",
       "tag": "",
       "updated": "",
       "url": ""
