@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-11-30T10:11:50Z",
+  "last_check": "2026-11-30T11:46:43Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"676969ea8f7fe5795055e0edd30635bf\"",
+      "etag": "W/\"ab73600b95e5890a9132e9e8f383799c\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -134,7 +134,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"0a016ce557ec7ba59651123abde5036e\"",
+      "etag": "W/\"17ebd9fb25a46cb985509427568d5384\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -169,7 +169,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"d3f95d53c9c7fc9db611137a823dbda2\"",
+      "etag": "W/\"cd70c0dbe3fc67ddb5524626826f23e9\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -204,11 +204,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"735afbb26c171d8d96dd41d5dc4c4bc2\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.31",
-      "tag": "Worse Query Files 0.9.31",
-      "updated": "2026-11-28T15:25:42Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.31"
+      "etag": "W/\"bad4b43e83978fc37ce036881afa026d\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.32",
+      "tag": "Worse Query Files 0.9.32",
+      "updated": "2026-11-30T11:23:15Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.32"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -239,7 +239,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"67179ea9a7a6f07b2ca54f20bf74fe4d\"",
+      "etag": "W/\"2a88b38b9ec31a5ca310c1409c889e6e\"",
       "tag": "",
       "updated": "",
       "url": ""
