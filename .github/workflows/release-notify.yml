@@ -41,8 +41,6 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TEST_PUSH: ${{ inputs.test_push && '1' || '' }}
           ROUNDS: ${{ inputs.rounds || '1' }}
-          QUIET_START: "1"
-          QUIET_END: "9"
         run: |
           set +e
           N=${ROUNDS:-1}
