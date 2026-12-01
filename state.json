@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-01T15:14:38Z",
+  "last_check": "2026-12-01T15:33:13Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"205678556211008b2e9f4d74684996ff\"",
+      "etag": "W/\"3c0b3a405bb2a35df8859e8b07b48735\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"7290a121ba358b5196261516a3f55b73\"",
+      "etag": "W/\"f03ae2a4d41ea18433a6f1f4ad73ba4e\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -155,11 +155,11 @@
       "url": "https://github.com/hmjz100/LinkSwift/releases/tag/v1.1.3"
     },
     "hseons/WQManager": {
-      "etag": "W/\"5a3a2f048a5c4fd8fa631b835e452bc1\"",
-      "id": "tag:github.com,2008:Repository/1453722575/v0.6.1",
-      "tag": "WQManager 0.6.1",
-      "updated": "2026-11-29T05:25:27Z",
-      "url": "https://github.com/hseons/WQManager/releases/tag/v0.6.1"
+      "etag": "W/\"91fdc760257012e821a6160993330c02\"",
+      "id": "tag:github.com,2008:Repository/1453722575/v0.6.2",
+      "tag": "WQManager 0.6.2",
+      "updated": "2026-12-01T15:15:00Z",
+      "url": "https://github.com/hseons/WQManager/releases/tag/v0.6.2"
     },
     "huami1314/DYYY": {
       "etag": "W/\"fea8b365834b70d3be02f5df7493879e\"",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"aede695e4a9ae627c609ad12cec5a09d\"",
+      "etag": "W/\"4ea12c04c8ae15e57b48daea0976f58c\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"0501548f89fb78ed5858cb73aa2ded1b\"",
+      "etag": "W/\"42ebd05f50e2dc02dfdfa4aa8d2ae366\"",
       "tag": "",
       "updated": "",
       "url": ""
