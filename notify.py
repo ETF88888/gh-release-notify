@@ -37,8 +37,6 @@ DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
 LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "48"))
 QUIET_START = int(os.environ.get("QUIET_START", "-1"))
 QUIET_END = int(os.environ.get("QUIET_END", "-1"))
-# 新版本少于等于这个数量时，一个仓库推一条（可点击直达）；超过则合并成一条
-BARK_SPLIT_MAX = int(os.environ.get("BARK_SPLIT_MAX", "4"))
 
 STATE_FILE = os.environ.get("STATE_FILE", "state.json")
 UA = (
@@ -216,6 +214,7 @@ def in_quiet_hours():
 
 
 def notify_fresh(fresh):
+    """每个新版本推一条，互不合并；点开直达仓库主页"""
     def fmt_time(s):
         try:
             ts = datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
@@ -223,7 +222,7 @@ def notify_fresh(fresh):
         except Exception:
             return s or ""
 
-    def short_tag(tag, limit=26):
+    def short_tag(tag, limit=30):
         """版本名截短：只留标题第一段，去掉长描述"""
         name = (tag or "").strip()
         for sep in (" · ", " - ", " ·", "（", " ("):
@@ -234,51 +233,29 @@ def notify_fresh(fresh):
             return "新版本"
         return name if len(name) <= limit else name[: limit - 1] + "…"
 
-    def repo_icon(repo):
-        owner = repo.split("/")[0]
-        return "https://github.com/%s.png?size=64" % owner
+    def repo_url(repo):
+        return "https://github.com/%s" % repo
 
-    def item_push(i):
-        repo = i["repo"]
-        name = short_tag(i["tag"])
-        title = "%s · %s" % (repo, name)
-        body = "发布于 %s" % fmt_time(i["updated"]) if i["updated"] else "新版本已发布"
-        push_bark(title, body, url=i.get("url") or "", group=repo, icon=repo_icon(repo))
-        push_ntfy(title, "%s\n%s" % (name, body), url=i.get("url") or "")
+    def repo_icon(repo):
+        return "https://github.com/%s.png?size=64" % repo.split("/")[0]
 
     log("---- 推送内容 ----")
-
-    if len(fresh) <= BARK_SPLIT_MAX:
-        # 少的时候一条一个仓库：带仓库头像，点开直达该版本页面
-        for i in fresh:
-            log("[单独] %s · %s" % (i["repo"], short_tag(i["tag"])))
-        if DRY_RUN:
-            log("(DRY_RUN，不实际推送)")
-            return 0
-        for i in fresh:
-            item_push(i)
-        return 0
-
-    # 多的时候合成一条，避免刷屏；点开直达 GitHub 收件箱
-    lines = []
-    for i in fresh[:10]:
-        lines.append("%s  %s  (%s)" % (i["repo"], short_tag(i["tag"], 26), fmt_time(i["updated"])))
-    if len(fresh) > 10:
-        lines.append("…… 另有 %d 个" % (len(fresh) - 10))
-
-    title = "GitHub 新版本 · %d 个仓库" % len(fresh)
-    body = "\n".join(lines)
-    log(title)
-    log(body)
-
+    for i in fresh:
+        log("[%d 条] %s · %s" % (len(fresh), i["repo"], short_tag(i["tag"])))
     if DRY_RUN:
         log("(DRY_RUN，不实际推送)")
         return 0
 
-    inbox = "https://github.com/notifications"
-    push_bark(title, body, url=inbox, group="github-release")
-    push_ntfy(title, body, url=inbox)
+    for i in fresh:
+        repo = i["repo"]
+        name = short_tag(i["tag"])
+        when = fmt_time(i["updated"]) or "刚刚"
+        title = "%s · %s" % (repo, name)
+        body = "%s\n\n发布于 %s" % (name, when)
+        push_bark(title, body, url=repo_url(repo), group=repo, icon=repo_icon(repo))
+        push_ntfy(title, body, url=repo_url(repo))
     return 0
+
 
 def main():
     if os.environ.get("TEST_PUSH") == "1":
