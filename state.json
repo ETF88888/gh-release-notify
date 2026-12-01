@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-01T13:42:22Z",
+  "last_check": "2026-12-01T14:07:07Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"243285e60bd619596e335b726b9ba07b\"",
+      "etag": "W/\"9e8851bf2a81d3f65f6f344462747d99\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"7e220958c61137fb54278cb950f45001\"",
+      "etag": "W/\"5282fc49da57bc6c63974657fb3574f5\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"7d2c531846b01a0988603d4b9f1be997\"",
+      "etag": "W/\"a429d0c21e5cbf2afc380b456c189024\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"2cec56b0be0aed914efc283d1519fe3c\"",
+      "etag": "W/\"e46387fdff50368f4228ead9845f8343\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -294,10 +294,10 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.22"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"9de7fcd38c0be0288b78a32304d812ad\"",
+      "etag": "W/\"83e68150cd3687c1e3b041fc9e19239a\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-11-28T11:10:52Z",
+      "updated": "2026-12-01T13:56:58Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tidain/YunX-Desktop": {
