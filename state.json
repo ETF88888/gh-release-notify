@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-01T11:32:29Z",
+  "last_check": "2026-12-01T13:42:22Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"a8c3f4a23eb1a167935585ba5ef29ec6\"",
+      "etag": "W/\"243285e60bd619596e335b726b9ba07b\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"92f358b65ec561d936a67ac5ed84778f\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v2.0.5-beta.4",
-      "tag": "DouDuo β 2.0.5-beta.4",
-      "updated": "2026-11-30T20:04:27Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.5-beta.4"
+      "etag": "W/\"3d7127fcae3206dd4cf16ca97b6886b1\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v2.0.5",
+      "tag": "DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕",
+      "updated": "2026-12-01T13:03:19Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.5"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"f3d9225ea7e1c86de8562cbf763cbeaf\"",
+      "etag": "W/\"7e220958c61137fb54278cb950f45001\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"2852aba6f2e5eb0bd477d8f38a0c7d90\"",
+      "etag": "W/\"7d2c531846b01a0988603d4b9f1be997\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"0007d8b1e83fc35abad7d9b8f63230b7\"",
+      "etag": "W/\"2cec56b0be0aed914efc283d1519fe3c\"",
       "tag": "",
       "updated": "",
       "url": ""
