@@ -16,8 +16,6 @@ GitHub star 仓库新 Release 推送
   NTFY_TOPIC  ntfy topic（不填则不发 ntfy）
   DRY_RUN     1 = 只打印不推送
   LOOKBACK_HOURS 首次基线后，只推最近 N 小时内发布的版本，默认 48
-  QUIET_START / QUIET_END  静默时段（本地小时，如 1 和 9 表示 01:00-09:00 不推送），
-              静默期内不推送也不落快照，等下一次运行把这段时间的版本合并成一条推出去
 """
 
 import json
@@ -35,8 +33,6 @@ BARK_KEY = os.environ.get("BARK_KEY", "").strip()
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
 LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "48"))
-QUIET_START = int(os.environ.get("QUIET_START", "-1"))
-QUIET_END = int(os.environ.get("QUIET_END", "-1"))
 
 STATE_FILE = os.environ.get("STATE_FILE", "state.json")
 UA = (
@@ -203,14 +199,6 @@ def push_ntfy(title, body, url=""):
         log("ntfy 失败:", e)
 
 
-def in_quiet_hours():
-    """静默时段判断，按运行环境本地时间（workflow 里设了 TZ=Asia/Shanghai）"""
-    if QUIET_START < 0 or QUIET_END < 0:
-        return False
-    h = datetime.now().hour
-    if QUIET_START < QUIET_END:
-        return QUIET_START <= h < QUIET_END
-    return h >= QUIET_START or h < QUIET_END
 
 
 
@@ -347,11 +335,6 @@ def main():
             time.sleep(1.0)
 
     log("检查完成：%d 个仓库，%d 个新版本，%d 个请求失败" % (len(repos), len(fresh), errors))
-
-    if fresh and in_quiet_hours():
-        log("当前处于静默时段（本地 %02d:00-%02d:00），本次不推送也不落快照；"
-            "%d 个新版本会在下一次运行合并推送" % (QUIET_START, QUIET_END, len(fresh)))
-        return 0
 
     state["repos"] = new_state
     save_state(state)
