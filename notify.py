@@ -265,21 +265,6 @@ def notify_fresh(fresh):
 
     log("---- 推送内容 ----")
 
-    if len(fresh) == 1:
-        i = fresh[0]
-        repo, name = i["repo"], short_tag(i["tag"])
-        title = "%s · %s" % (repo, version_of(i["tag"]))
-        body = "%s" % (fmt_time(i["updated"]) or "刚刚")
-        log(title)
-        log(body)
-        if DRY_RUN:
-            log("(DRY_RUN，不实际推送)")
-            return 0
-        push_bark(title, body, group=repo, icon=repo_icon(repo))
-        push_ntfy(title, body)
-        return 0
-
-    # 多个：合并一条，项目之间空一行，全部列出
     blocks = []
     for i in fresh:
         blocks.append("%s · %s\n%s" % (i["repo"], version_of(i["tag"]), fmt_time(i["updated"]) or "刚刚"))
