@@ -239,16 +239,18 @@ def notify_fresh(fresh):
     SUFFIX_RE = re.compile(r"\s*(正式版|测试版|预发布|稳定版|beta[.\d]*|alpha[.\d]*|rc[.\d]*)", re.I)
 
     def version_of(tag):
-        """从版本标题里抽出纯版本号，如 DouDuo 2.0.5 -> 2.0.5"""
+        """只保留版本号部分，尽量完整：DouDuo 2.0.5 · 直播更稳 -> 2.0.5；
+        Erosion-CN v1.0.8 (Build 33) -> v1.0.8 (Build 33)"""
         name = (tag or "").strip()
         m = VER_RE.search(name)
         if not m:
             return short_tag(name, 20)
-        ver = m.group(0)
-        sm = SUFFIX_RE.match(name[m.end():])
-        if sm:
-            ver = ver + " " + sm.group(1)
-        return ver.strip()
+        ver = name[m.start():]
+        for sep in (" · ", " — ", " – ", ". "):
+            if sep in ver:
+                ver = ver.split(sep)[0]
+        ver = re.sub(r"\s+", " ", ver).strip(" -·—")
+        return ver if len(ver) <= 44 else ver[:43] + "…"
 
     def repo_icon(repo):
         return "https://github.com/%s.png?size=64" % repo.split("/")[0]
@@ -266,8 +268,8 @@ def notify_fresh(fresh):
     if len(fresh) == 1:
         i = fresh[0]
         repo, name = i["repo"], short_tag(i["tag"])
-        title = "%s · %s" % (repo, name)
-        body = "%s\n\n发布于 %s" % (name, fmt_time(i["updated"]) or "刚刚")
+        title = "%s · %s" % (repo, version_of(i["tag"]))
+        body = "%s" % (fmt_time(i["updated"]) or "刚刚")
         log(title)
         log(body)
         if DRY_RUN:
