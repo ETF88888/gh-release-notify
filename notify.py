@@ -37,6 +37,8 @@ DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
 LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "48"))
 QUIET_START = int(os.environ.get("QUIET_START", "-1"))
 QUIET_END = int(os.environ.get("QUIET_END", "-1"))
+# 新版本少于等于这个数量时，一个仓库推一条（可点击直达）；超过则合并成一条
+BARK_SPLIT_MAX = int(os.environ.get("BARK_SPLIT_MAX", "4"))
 
 STATE_FILE = os.environ.get("STATE_FILE", "state.json")
 UA = (
@@ -160,17 +162,19 @@ def latest_release(session, owner, name, etag):
     }
 
 
-def push_bark(title, body):
+def push_bark(title, body, url="", group="github-release", icon=""):
     if not BARK_KEY:
         return
     data = {
         "title": title,
         "body": body,
-        "group": "github-release",
+        "group": group or "github-release",
         "level": "active",
         "sound": "bell",
-        "icon": "https://github.githubassets.com/favicons/favicon.png",
+        "icon": icon or "https://github.githubassets.com/favicons/favicon.png",
     }
+    if url:
+        data["url"] = url
     try:
         r = requests.post(
             "https://api.day.app/%s" % quote(BARK_KEY, safe=""),
@@ -182,14 +186,17 @@ def push_bark(title, body):
         log("Bark 失败:", e)
 
 
-def push_ntfy(title, body):
+def push_ntfy(title, body, url=""):
     if not NTFY_TOPIC:
         return
+    headers = {"Title": title, "Tags": "github"}
+    if url:
+        headers["Click"] = url
     try:
         r = requests.post(
             "https://ntfy.sh/%s" % quote(NTFY_TOPIC, safe=""),
             data=body.encode("utf-8"),
-            headers={"Title": title, "Tags": "github"},
+            headers=headers,
             timeout=TIMEOUT,
         )
         log("ntfy:", r.status_code, r.text[:120])
@@ -206,6 +213,72 @@ def in_quiet_hours():
         return QUIET_START <= h < QUIET_END
     return h >= QUIET_START or h < QUIET_END
 
+
+
+def notify_fresh(fresh):
+    def fmt_time(s):
+        try:
+            ts = datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            return ts.astimezone().strftime("%m-%d %H:%M")
+        except Exception:
+            return s or ""
+
+    def short_tag(tag, limit=26):
+        """版本名截短：只留标题第一段，去掉长描述"""
+        name = (tag or "").strip()
+        for sep in (" · ", " - ", " ·", "（", " ("):
+            if sep in name:
+                name = name.split(sep)[0]
+        name = re.sub(r"\s+", " ", name).strip()
+        if not name:
+            return "新版本"
+        return name if len(name) <= limit else name[: limit - 1] + "…"
+
+    def repo_icon(repo):
+        owner = repo.split("/")[0]
+        return "https://github.com/%s.png?size=64" % owner
+
+    def item_push(i):
+        repo = i["repo"]
+        name = short_tag(i["tag"])
+        title = "%s · %s" % (repo, name)
+        body = "发布于 %s" % fmt_time(i["updated"]) if i["updated"] else "新版本已发布"
+        push_bark(title, body, url=i.get("url") or "", group=repo, icon=repo_icon(repo))
+        push_ntfy(title, "%s\n%s" % (name, body), url=i.get("url") or "")
+
+    log("---- 推送内容 ----")
+
+    if len(fresh) <= BARK_SPLIT_MAX:
+        # 少的时候一条一个仓库：带仓库头像，点开直达该版本页面
+        for i in fresh:
+            log("[单独] %s · %s" % (i["repo"], short_tag(i["tag"])))
+        if DRY_RUN:
+            log("(DRY_RUN，不实际推送)")
+            return 0
+        for i in fresh:
+            item_push(i)
+        return 0
+
+    # 多的时候合成一条，避免刷屏；点开直达 GitHub 收件箱
+    lines = []
+    for i in fresh[:10]:
+        lines.append("%s  %s  (%s)" % (i["repo"], short_tag(i["tag"], 26), fmt_time(i["updated"])))
+    if len(fresh) > 10:
+        lines.append("…… 另有 %d 个" % (len(fresh) - 10))
+
+    title = "GitHub 新版本 · %d 个仓库" % len(fresh)
+    body = "\n".join(lines)
+    log(title)
+    log(body)
+
+    if DRY_RUN:
+        log("(DRY_RUN，不实际推送)")
+        return 0
+
+    inbox = "https://github.com/notifications"
+    push_bark(title, body, url=inbox, group="github-release")
+    push_ntfy(title, body, url=inbox)
+    return 0
 
 def main():
     if os.environ.get("TEST_PUSH") == "1":
@@ -286,34 +359,7 @@ def main():
     if not fresh:
         return 0
 
-    def fmt_time(s):
-        try:
-            ts = datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            return ts.astimezone().strftime("%m-%d %H:%M")
-        except Exception:
-            return s or ""
-
-    lines = []
-    for f in fresh[:12]:
-        line = "%s  %s  (%s)" % (f["repo"], f["tag"], fmt_time(f["updated"]))
-        lines.append(line.rstrip())
-    if len(fresh) > 12:
-        lines.append("…… 另有 %d 个" % (len(fresh) - 12))
-
-    title = "GitHub 新版本 %d 个" % len(fresh) if len(fresh) > 1 else "GitHub 新版本：%s" % fresh[0]["repo"]
-    body = "\n".join(lines)
-
-    log("---- 推送内容 ----")
-    log(title)
-    log(body)
-
-    if DRY_RUN:
-        log("(DRY_RUN，不实际推送)")
-        return 0
-
-    push_bark(title, body)
-    push_ntfy(title, body)
-    return 0
+    return notify_fresh(fresh)
 
 
 if __name__ == "__main__":
