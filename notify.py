@@ -226,19 +226,28 @@ def notify_fresh(fresh):
     VER_RE = re.compile(r"(?<![A-Za-z0-9])v?\d+(?:\.\d+)+(?:[._-][A-Za-z0-9]+)*")
     SUFFIX_RE = re.compile(r"\s*(正式版|测试版|预发布|稳定版|beta[.\d]*|alpha[.\d]*|rc[.\d]*)", re.I)
 
+    PAREN_RE = re.compile(r"\s*\(([^()]{1,24})\)")
+
     def version_of(tag):
-        """只保留版本号部分，尽量完整：DouDuo 2.0.5 · 直播更稳 -> 2.0.5；
-        Erosion-CN v1.0.8 (Build 33) -> v1.0.8 (Build 33)"""
+        """只留版本号本体：去掉项目名和描述性注释，但保留构建信息。
+        DouDuo 2.0.5 · 直播发言更稳 -> 2.0.5
+        Kernarium 1.2 IPA + Prebuilts -> 1.2
+        Erosion-CN v1.0.8 (Build 33) -> v1.0.8 (Build 33)
+        SimpleLive 1.13.4 正式版 -> 1.13.4 正式版
+        """
         name = (tag or "").strip()
         m = VER_RE.search(name)
         if not m:
             return short_tag(name, 20)
-        ver = name[m.start():]
-        for sep in (" · ", " — ", " – ", ". "):
-            if sep in ver:
-                ver = ver.split(sep)[0]
-        ver = re.sub(r"\s+", " ", ver).strip(" -·—")
-        return ver if len(ver) <= 44 else ver[:43] + "…"
+        ver = m.group(0)
+        tail = name[m.end():]
+        pm = PAREN_RE.match(tail)
+        if pm:
+            return (ver + " (" + pm.group(1).strip() + ")").strip()
+        sm = SUFFIX_RE.match(tail)
+        if sm:
+            return (ver + " " + sm.group(1)).strip()
+        return ver
 
     def repo_icon(repo):
         return "https://github.com/%s.png?size=64" % repo.split("/")[0]
