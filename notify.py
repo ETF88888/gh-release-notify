@@ -237,6 +237,14 @@ def notify_fresh(fresh):
     def repo_icon(repo):
         return "https://github.com/%s.png?size=64" % repo.split("/")[0]
 
+    def ts_key(i):
+        try:
+            return datetime.strptime(i["updated"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        except Exception:
+            return datetime.min.replace(tzinfo=timezone.utc)
+
+    fresh = sorted(fresh, key=ts_key, reverse=True)   # 新的在前
+
     log("---- 推送内容 ----")
 
     if len(fresh) == 1:
