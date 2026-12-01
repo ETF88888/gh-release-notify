@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-01T04:51:06Z",
+  "last_check": "2026-12-01T06:56:26Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"62bbead7364ddc3902aa66d9004498af\"",
+      "etag": "W/\"4c3258c52cbb5c9abd5ecc3df68f2535\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"3702ea193de0bbae7ddbcd5a039fa652\"",
+      "etag": "W/\"e561ff8ce7c9da0169498d0fd0c15d8c\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,18 +176,18 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"0a0328b6ed806b9e2d0c0e21ef641cd9\"",
+      "etag": "W/\"32f498b85141b1e715467982be093a06\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
       "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
     },
     "imbbbbb/bb-cast": {
-      "etag": "W/\"7ec902a860f0e689cefdcd5aac404bd9\"",
-      "id": "tag:github.com,2008:Repository/1477622207/v1.0.0",
-      "tag": "BB Cast 1.0.0",
-      "updated": "2026-11-30T12:50:33Z",
-      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.0.0"
+      "etag": "W/\"56826d9eb87ba6e5089ca050f00b6eb6\"",
+      "id": "tag:github.com,2008:Repository/1477622207/v1.1.0",
+      "tag": "BB Cast 1.1.0",
+      "updated": "2026-12-01T05:21:57Z",
+      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.0"
     },
     "imxieyi/Kernarium": {
       "etag": "W/\"41f1b9ea33e58bf5532e6b7790c4e0dd\"",
@@ -253,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"709030d59ad40bd87bb80367b6fc1cf5\"",
+      "etag": "W/\"e2b6c3e02b962b17e137c76777b0dfa3\"",
       "tag": "",
       "updated": "",
       "url": ""
