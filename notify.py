@@ -234,6 +234,22 @@ def notify_fresh(fresh):
             return "新版本"
         return name if len(name) <= limit else name[: limit - 1] + "…"
 
+
+    VER_RE = re.compile(r"(?<![A-Za-z0-9])v?\d+(?:\.\d+)+(?:[._-][A-Za-z0-9]+)*")
+    SUFFIX_RE = re.compile(r"\s*(正式版|测试版|预发布|稳定版|beta[.\d]*|alpha[.\d]*|rc[.\d]*)", re.I)
+
+    def version_of(tag):
+        """从版本标题里抽出纯版本号，如 DouDuo 2.0.5 -> 2.0.5"""
+        name = (tag or "").strip()
+        m = VER_RE.search(name)
+        if not m:
+            return short_tag(name, 20)
+        ver = m.group(0)
+        sm = SUFFIX_RE.match(name[m.end():])
+        if sm:
+            ver = ver + " " + sm.group(1)
+        return ver.strip()
+
     def repo_icon(repo):
         return "https://github.com/%s.png?size=64" % repo.split("/")[0]
 
@@ -264,7 +280,7 @@ def notify_fresh(fresh):
     # 多个：合并一条，项目之间空一行，全部列出
     blocks = []
     for i in fresh:
-        blocks.append("%s\n%s\n%s" % (i["repo"], short_tag(i["tag"]), fmt_time(i["updated"]) or "刚刚"))
+        blocks.append("%s · %s\n%s" % (i["repo"], version_of(i["tag"]), fmt_time(i["updated"]) or "刚刚"))
     title = "GitHub 新版本 · %d 个仓库" % len(fresh)
     body = "\n\n".join(blocks)
     log(title)
