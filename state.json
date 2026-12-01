@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-01T14:32:15Z",
+  "last_check": "2026-12-01T14:36:15Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"5411e6be369c5fd49b2440ecb5daf7d2\"",
+      "etag": "W/\"e2846f438852822ea6fc6180997f16fc\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -92,10 +92,10 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "SideloadLabs/EeveeSpotifyReincarnated": {
-      "etag": "W/\"5b54c3de4b698d1569040de3f145b8b6\"",
+      "etag": "W/\"81b6b81f71d06cd7664250e3055cb13b\"",
       "id": "tag:github.com,2008:Repository/1235653880/7.5.1",
       "tag": "7.5.1",
-      "updated": "2026-12-01T14:11:01Z",
+      "updated": "2026-12-01T14:36:04Z",
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "TG-Twilight/AWAvenue-Ads-Rule": {
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"4a803fcc51c6011a2977f96aeb470020\"",
+      "etag": "W/\"acf1d24121dc5810c2cc89fe27319f5a\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"5067435e5611a89edfbcb5ec0f0a6bbd\"",
+      "etag": "W/\"4c731a1bb82fa8173bd69d4403c0a1d1\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"318944539f078e7ac26c87c0028924f6\"",
+      "etag": "W/\"971b7e80b45d8ba67a55aa19f8fdc797\"",
       "tag": "",
       "updated": "",
       "url": ""
