@@ -45,8 +45,6 @@ UA = (
 )
 TIMEOUT = 25
 MAX_PAGES = 8
-INBOX_URL = "https://github.com/notifications"
-INBOX_HINT = "点开进入 GitHub 收件箱"
 
 
 REPO_ITEM_RE = re.compile(
@@ -245,14 +243,14 @@ def notify_fresh(fresh):
         i = fresh[0]
         repo, name = i["repo"], short_tag(i["tag"])
         title = "%s · %s" % (repo, name)
-        body = "%s\n\n%s\n\n发布于 %s" % (INBOX_HINT, name, fmt_time(i["updated"]) or "刚刚")
+        body = "%s\n\n发布于 %s" % (name, fmt_time(i["updated"]) or "刚刚")
         log(title)
         log(body)
         if DRY_RUN:
             log("(DRY_RUN，不实际推送)")
             return 0
-        push_bark(title, body, url=INBOX_URL, group=repo, icon=repo_icon(repo))
-        push_ntfy(title, body, url=INBOX_URL)
+        push_bark(title, body, group=repo, icon=repo_icon(repo))
+        push_ntfy(title, body)
         return 0
 
     # 多个：合并一条，项目之间空一行，全部列出
@@ -260,14 +258,14 @@ def notify_fresh(fresh):
     for i in fresh:
         blocks.append("%s · %s\n%s" % (i["repo"], short_tag(i["tag"]), fmt_time(i["updated"]) or "刚刚"))
     title = "GitHub 新版本 · %d 个仓库" % len(fresh)
-    body = INBOX_HINT + "\n\n" + "\n\n".join(blocks)
+    body = "\n\n".join(blocks)
     log(title)
     log(body)
     if DRY_RUN:
         log("(DRY_RUN，不实际推送)")
         return 0
-    push_bark(title, body, url=INBOX_URL, group="github-release")
-    push_ntfy(title, body, url=INBOX_URL)
+    push_bark(title, body, group="github-release")
+    push_ntfy(title, body)
     return 0
 
 
