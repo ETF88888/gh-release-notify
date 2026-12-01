@@ -264,7 +264,7 @@ def notify_fresh(fresh):
     # 多个：合并一条，项目之间空一行，全部列出
     blocks = []
     for i in fresh:
-        blocks.append("%s · %s\n%s" % (i["repo"], short_tag(i["tag"]), fmt_time(i["updated"]) or "刚刚"))
+        blocks.append("%s\n%s\n%s" % (i["repo"], short_tag(i["tag"]), fmt_time(i["updated"]) or "刚刚"))
     title = "GitHub 新版本 · %d 个仓库" % len(fresh)
     body = "\n\n".join(blocks)
     log(title)
