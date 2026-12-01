@@ -214,7 +214,7 @@ def in_quiet_hours():
 
 
 def notify_fresh(fresh):
-    """每个新版本推一条，互不合并；点开直达仓库主页"""
+    """单个版本推一条（点开直达仓库）；同时有多个时合并成一条，项目之间空一行"""
     def fmt_time(s):
         try:
             ts = datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
@@ -240,20 +240,36 @@ def notify_fresh(fresh):
         return "https://github.com/%s.png?size=64" % repo.split("/")[0]
 
     log("---- 推送内容 ----")
-    for i in fresh:
-        log("[%d 条] %s · %s" % (len(fresh), i["repo"], short_tag(i["tag"])))
+
+    if len(fresh) == 1:
+        i = fresh[0]
+        repo, name = i["repo"], short_tag(i["tag"])
+        title = "%s · %s" % (repo, name)
+        body = "%s\n\n发布于 %s" % (name, fmt_time(i["updated"]) or "刚刚")
+        log(title)
+        log(body)
+        if DRY_RUN:
+            log("(DRY_RUN，不实际推送)")
+            return 0
+        push_bark(title, body, url=repo_url(repo), group=repo, icon=repo_icon(repo))
+        push_ntfy(title, body, url=repo_url(repo))
+        return 0
+
+    # 多个：合并一条，项目之间空一行
+    blocks = []
+    for i in fresh[:8]:
+        blocks.append("%s · %s\n%s" % (i["repo"], short_tag(i["tag"]), fmt_time(i["updated"]) or "刚刚"))
+    if len(fresh) > 8:
+        blocks.append("…… 另有 %d 个" % (len(fresh) - 8))
+    title = "GitHub 新版本 · %d 个仓库" % len(fresh)
+    body = "\n\n".join(blocks)
+    log(title)
+    log(body)
     if DRY_RUN:
         log("(DRY_RUN，不实际推送)")
         return 0
-
-    for i in fresh:
-        repo = i["repo"]
-        name = short_tag(i["tag"])
-        when = fmt_time(i["updated"]) or "刚刚"
-        title = "%s · %s" % (repo, name)
-        body = "%s\n\n发布于 %s" % (name, when)
-        push_bark(title, body, url=repo_url(repo), group=repo, icon=repo_icon(repo))
-        push_ntfy(title, body, url=repo_url(repo))
+    push_bark(title, body, group="github-release")
+    push_ntfy(title, body)
     return 0
 
 
