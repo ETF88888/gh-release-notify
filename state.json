@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-02T05:50:57Z",
+  "last_check": "2026-12-02T07:38:29Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"dcc32cc0123fe177573304be57590c84\"",
+      "etag": "W/\"b955d55460da1d89df30f86848304a27\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"3d7127fcae3206dd4cf16ca97b6886b1\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v2.0.5",
-      "tag": "DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕",
-      "updated": "2026-12-01T13:03:19Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.5"
+      "etag": "W/\"5f0eed1449829f3178bfbd9167a9b13f\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v2.0.6",
+      "tag": "DouDuo 2.0.6 · 刷到直播更快出画面 · 评论验证后能正常关闭 · 播放时屏幕常亮",
+      "updated": "2026-12-02T07:09:34Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.6"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "RegramDev/Regram-ios": {
-      "etag": "W/\"d2d4f6fe5ae62f5c3d85c1bac6f08d24\"",
-      "id": "tag:github.com,2008:Repository/1372599469/v13.2-b34666",
-      "tag": "Reza 13.2 (b34666)",
-      "updated": "2026-11-22T09:07:16Z",
-      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.2-b34666"
+      "etag": "W/\"59a38f9591e74cad4b0662ce916b6151\"",
+      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34667",
+      "tag": "Reza 13.5 (b34667)",
+      "updated": "2026-12-02T07:01:03Z",
+      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34667"
     },
     "Reukix/Reloc": {
       "etag": "W/\"0e0ea1dc211dcbce43cd096d1c42b435\"",
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"b56a0ff444747f1a2a1338418e543df5\"",
+      "etag": "W/\"4a87dace9600ac951ec5348a884640d4\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"6f1132ae12ac64133a7a3771f02ae79b\"",
+      "etag": "W/\"1b6c3ad6ade78ef58aacfcbe297f4d1f\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"b79536970eb6a7d595471e721906ae7e\"",
+      "etag": "W/\"f0e4ffb2e54582815793b840ecdbc971\"",
       "tag": "",
       "updated": "",
       "url": ""
