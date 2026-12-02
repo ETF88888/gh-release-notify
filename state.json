@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-02T07:40:35Z",
+  "last_check": "2026-12-02T07:41:55Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"fde7a84c633cbe75afae9dfdf5458fda\"",
+      "etag": "W/\"f2e301ade11e065a677ed92f7cda3b09\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"00b177f82fff10053fcc017a6ecdd987\"",
+      "etag": "W/\"30c5b6d7731640efbfd0a136a9c62888\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"a66c1164c183ac67022da8e6c65d9940\"",
+      "etag": "W/\"92890dd2df3d293e75dc00c87f1b937b\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"dcb8d4dcb4d772e4a36d7a159fb84ce1\"",
+      "etag": "W/\"093bb8bbcf064ac5e424f520934697a4\"",
       "tag": "",
       "updated": "",
       "url": ""
