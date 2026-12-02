@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-02T12:15:04Z",
+  "last_check": "2026-12-02T16:00:43Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"02ed9d4ad848c8d2e4f68d2d54bf7100\"",
+      "etag": "W/\"b79c79eb032b84dc900fc6b07c79f1e4\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,7 +15,7 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"5f0eed1449829f3178bfbd9167a9b13f\"",
+      "etag": "W/\"1dd4e4b1582ecbd5328526e88faea9c4\"",
       "id": "tag:github.com,2008:Repository/1447016968/v2.0.6",
       "tag": "DouDuo 2.0.6 · 刷到直播更快出画面 · 评论验证后能正常关闭 · 播放时屏幕常亮",
       "updated": "2026-12-02T07:09:34Z",
@@ -112,6 +112,13 @@
       "updated": "2026-10-09T07:17:15Z",
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
+    "Wow-CaiCai/Coda": {
+      "etag": "W/\"f1146d2aa1f09a5e00b3c3e3955d896a\"",
+      "id": "tag:github.com,2008:Repository/1452639329/v0.1.4",
+      "tag": "Coda 0.1.4",
+      "updated": "2026-11-30T05:50:16Z",
+      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4"
+    },
     "Yu9191/wloc": {
       "etag": "W/\"fb928486401c5b7476edd789f19352c7\"",
       "id": "tag:github.com,2008:Repository/1278830624/v1.1.0",
@@ -141,7 +148,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"cf8520767acb48120e990046fc45963c\"",
+      "etag": "W/\"9d9dcac6802fa8f097e8a05001c9036d\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,7 +183,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"db80a61b0440b0ed05c4843df554368d\"",
+      "etag": "W/\"85ff6a8a3fe2195454075b05fd235659\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,7 +260,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"4c3b73b61e0b42048a84a7fbb5e50529\"",
+      "etag": "W/\"f7bc8d1109045c0eee257e52353fd393\"",
       "tag": "",
       "updated": "",
       "url": ""
