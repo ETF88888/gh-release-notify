@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-02T07:41:55Z",
+  "last_check": "2026-12-02T12:15:04Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"f2e301ade11e065a677ed92f7cda3b09\"",
+      "etag": "W/\"02ed9d4ad848c8d2e4f68d2d54bf7100\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "RegramDev/Regram-ios": {
-      "etag": "W/\"59a38f9591e74cad4b0662ce916b6151\"",
-      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34667",
-      "tag": "Reza 13.5 (b34667)",
-      "updated": "2026-12-02T07:01:03Z",
-      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34667"
+      "etag": "W/\"53702d1c22d5bc0cd1901da1ed72c253\"",
+      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34668",
+      "tag": "Reza 13.5 (b34668)",
+      "updated": "2026-12-02T11:56:04Z",
+      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34668"
     },
     "Reukix/Reloc": {
       "etag": "W/\"0e0ea1dc211dcbce43cd096d1c42b435\"",
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"30c5b6d7731640efbfd0a136a9c62888\"",
+      "etag": "W/\"cf8520767acb48120e990046fc45963c\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"92890dd2df3d293e75dc00c87f1b937b\"",
+      "etag": "W/\"db80a61b0440b0ed05c4843df554368d\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,7 +253,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"093bb8bbcf064ac5e424f520934697a4\"",
+      "etag": "W/\"4c3b73b61e0b42048a84a7fbb5e50529\"",
       "tag": "",
       "updated": "",
       "url": ""
