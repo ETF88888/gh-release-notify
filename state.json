@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-02T07:39:31Z",
+  "last_check": "2026-12-02T07:40:35Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"6f0122529d24afdcb56a89c1c3581316\"",
+      "etag": "W/\"fde7a84c633cbe75afae9dfdf5458fda\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -141,7 +141,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"7f4e2c2121a235ba22c6e1249e684401\"",
+      "etag": "W/\"00b177f82fff10053fcc017a6ecdd987\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -176,7 +176,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"dbc2c9dcdf6d5691106db1ee52561aa1\"",
+      "etag": "W/\"a66c1164c183ac67022da8e6c65d9940\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -253,17 +253,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"a6be1312301122164d21cd2e1f008a3d\"",
+      "etag": "W/\"dcb8d4dcb4d772e4a36d7a159fb84ce1\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"448b1a793d6b777fa67bf37011ae2ef5\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.22",
-      "tag": "Aerial 2.22",
-      "updated": "2026-11-30T01:57:57Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.22"
+      "etag": "W/\"312f1bce3b124ebf852ea17d46fcd7a9\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.23",
+      "tag": "Aerial 2.23",
+      "updated": "2026-12-02T07:39:43Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.23"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"6196b2a4f0d8fba5d7e9492662c774b8\"",
