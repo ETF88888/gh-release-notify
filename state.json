@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-02T16:00:43Z",
+  "last_check": "2026-12-03T00:00:39Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"b79c79eb032b84dc900fc6b07c79f1e4\"",
+      "etag": "W/\"bc6da4388a660493ca1c6fe10278181e\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"1dd4e4b1582ecbd5328526e88faea9c4\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v2.0.6",
-      "tag": "DouDuo 2.0.6 · 刷到直播更快出画面 · 评论验证后能正常关闭 · 播放时屏幕常亮",
-      "updated": "2026-12-02T07:09:34Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.6"
+      "etag": "W/\"52da09684c627f2e00b9fcc1d1865684\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v2.0.7",
+      "tag": "DouDuo 2.0.7 · 作者页跟着视频换人 · 下播的直播自动跳过 · 更省电",
+      "updated": "2026-12-02T17:30:57Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.7"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -148,7 +148,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"9d9dcac6802fa8f097e8a05001c9036d\"",
+      "etag": "W/\"235c8f54b077af2befb4f5e5b9f1903e\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -183,7 +183,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"85ff6a8a3fe2195454075b05fd235659\"",
+      "etag": "W/\"dcccad91f966b674985000287b8d1253\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -260,7 +260,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"f7bc8d1109045c0eee257e52353fd393\"",
+      "etag": "W/\"dad4f3f3891a923131f36a849b35ba49\"",
       "tag": "",
       "updated": "",
       "url": ""
