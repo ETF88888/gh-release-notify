@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-03T16:00:42Z",
+  "last_check": "2026-12-04T00:00:47Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"dc0a87be14bd149ac2b20f6cbcfd6e64\"",
+      "etag": "W/\"eb18e60579e47a1a2fd7f209f38ff407\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"52da09684c627f2e00b9fcc1d1865684\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v2.0.7",
-      "tag": "DouDuo 2.0.7 · 作者页跟着视频换人 · 下播的直播自动跳过 · 更省电",
-      "updated": "2026-12-02T17:30:57Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.7"
+      "etag": "W/\"19b17905c32b78b82dec1dd574092d70\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v2.0.8",
+      "tag": "DouDuo 2.0.8 · 长视频快进修复 · 点赞同步 · 沉浸播放优化",
+      "updated": "2026-12-03T17:05:00Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.8"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -140,6 +140,13 @@
       "updated": "2025-10-21T16:37:27Z",
       "url": "https://github.com/aiyakuaile/easy_tv_live/releases/tag/2.9.9"
     },
+    "dulaiduwang003/Pavise-Game": {
+      "etag": "W/\"9cc5339d582229b3dde28deab7fc6a92\"",
+      "id": "tag:github.com,2008:Repository/1320258866/v3.3.1.7",
+      "tag": "Pavise 3.3.1.7",
+      "updated": "2026-11-29T18:13:56Z",
+      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.3.1.7"
+    },
     "frs0n/GestaltEdit": {
       "etag": "W/\"1b8e1022d43a498f99a52b05820c4669\"",
       "id": "tag:github.com,2008:Repository/1330536356/v2.3.1",
@@ -148,7 +155,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"b7ae01c77d0a827a29c3260f35a3a6bf\"",
+      "etag": "W/\"49a684e52b31874a19f127de4d260eac\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -183,7 +190,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"bd666ad65664435bac08d26e1e951d0c\"",
+      "etag": "W/\"c2d02095bb72c21948ea4c28b2fc04ba\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -260,7 +267,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"580869077b655b1a56d8bbd1f0819e28\"",
+      "etag": "W/\"e83bd81224293a1ca383b4d5ee99408e\"",
       "tag": "",
       "updated": "",
       "url": ""
