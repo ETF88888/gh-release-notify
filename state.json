@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-04T08:00:42Z",
+  "last_check": "2026-12-04T12:00:40Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"fb7c6f7243421e920c80f17c5ddf9891\"",
+      "etag": "W/\"364d791c402a9a9facfacabe726cd17e\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -36,7 +36,7 @@
       "url": "https://github.com/FongMi/Release/releases/tag/5.9.1"
     },
     "Gathin23/cleanyourtv": {
-      "etag": "W/\"b80c2309b12801a6502ce103571cebdd\"",
+      "etag": "W/\"ce21e7e7206ecd8d5c1f31758d16d3c1\"",
       "id": "tag:github.com,2008:Repository/1423101235/v3.6.0",
       "tag": "CleanYourTV 3.6: 500+ TV models and three new add-ons",
       "updated": "2026-11-20T12:55:09Z",
@@ -141,10 +141,10 @@
       "url": "https://github.com/aiyakuaile/easy_tv_live/releases/tag/2.9.9"
     },
     "dulaiduwang003/Pavise-Game": {
-      "etag": "W/\"490680d3e83e8b9929352fa1760b44b3\"",
+      "etag": "W/\"95119979b540020e0f0ded2c3a987c49\"",
       "id": "tag:github.com,2008:Repository/1320258866/v3.3.2.0",
       "tag": "Pavise 3.3.2.0",
-      "updated": "2026-12-04T07:33:48Z",
+      "updated": "2026-12-04T08:48:12Z",
       "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.3.2.0"
     },
     "frs0n/GestaltEdit": {
@@ -155,7 +155,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"f261b2ab75a03ae51264887af506321a\"",
+      "etag": "W/\"c1239fe649bcb96be7844d77fb8ba954\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -190,7 +190,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"5469713e6d0d5b1fc7ce3c1cb7860def\"",
+      "etag": "W/\"7d15534c0dc4f519677755f260a7f80b\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -267,17 +267,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"39e5036a7fd67ec3328a73b5b0384fe9\"",
+      "etag": "W/\"df910b25673616fe61b3e7cfbd57e89a\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"312f1bce3b124ebf852ea17d46fcd7a9\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.23",
-      "tag": "Aerial 2.23",
-      "updated": "2026-12-02T07:39:43Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.23"
+      "etag": "W/\"6c77627622aeb344962821898a976400\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.24",
+      "tag": "Aerial 2.24",
+      "updated": "2026-12-04T09:02:26Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.24"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"6196b2a4f0d8fba5d7e9492662c774b8\"",
@@ -287,7 +287,7 @@
       "url": "https://github.com/rddmwmddr/android-ad-cleaner/releases/tag/v0.4.5"
     },
     "shihabal3amri/DiPlay": {
-      "etag": "W/\"eec2294a1592356ba0ad276a41f97daa\"",
+      "etag": "W/\"a159a804d5a4afc7f64297085fbc2e1c\"",
       "id": "tag:github.com,2008:Repository/1385817306/v0.2.22",
       "tag": "DiPlay 0.2.22 — public preview",
       "updated": "2026-10-28T08:51:23Z",
