@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-04T12:00:40Z",
+  "last_check": "2026-12-04T16:00:38Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"364d791c402a9a9facfacabe726cd17e\"",
+      "etag": "W/\"5ef0480eb37fa72a8185aa4e7d6936f0\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -76,6 +76,13 @@
       "tag": "AirBeep v2.5.2",
       "updated": "2026-10-19T11:39:01Z",
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
+    },
+    "Nwflower/Reims-Go": {
+      "etag": "W/\"2326f2b08ee435b1612e4470eda039b8\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.2.13",
+      "tag": "Reims-Go v0.2.13",
+      "updated": "2026-12-04T14:04:47Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.2.13"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"52274866964b13f29e2ae0dcf39e5001\"",
@@ -155,7 +162,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"c1239fe649bcb96be7844d77fb8ba954\"",
+      "etag": "W/\"657cf92109e807800cc334c93228eef7\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -190,7 +197,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"7d15534c0dc4f519677755f260a7f80b\"",
+      "etag": "W/\"939ead51c809d201947844cc0f9fc251\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -267,7 +274,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"df910b25673616fe61b3e7cfbd57e89a\"",
+      "etag": "W/\"736a3816a5583543ad30d6478358f57e\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -287,10 +294,10 @@
       "url": "https://github.com/rddmwmddr/android-ad-cleaner/releases/tag/v0.4.5"
     },
     "shihabal3amri/DiPlay": {
-      "etag": "W/\"a159a804d5a4afc7f64297085fbc2e1c\"",
+      "etag": "W/\"81936d893167b924740097f5a07d97fc\"",
       "id": "tag:github.com,2008:Repository/1385817306/v0.2.22",
       "tag": "DiPlay 0.2.22 — public preview",
-      "updated": "2026-10-28T08:51:23Z",
+      "updated": "2026-12-04T15:41:49Z",
       "url": "https://github.com/shihabal3amri/DiPlay/releases/tag/v0.2.22"
     },
     "shy3130/tick-stock-panel": {
@@ -308,10 +315,10 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.22"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"9c77460b83f12dc5e3f6445533b62a87\"",
+      "etag": "W/\"b81b633575a95c390f71d6d64e66965c\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-12-03T10:25:21Z",
+      "updated": "2026-12-04T15:02:27Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tidain/YunX-Desktop": {
