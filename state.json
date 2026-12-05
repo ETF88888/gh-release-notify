@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-04T16:00:38Z",
+  "last_check": "2026-12-05T00:00:36Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"5ef0480eb37fa72a8185aa4e7d6936f0\"",
+      "etag": "W/\"c52b787c61a88963d416db49ea435d61\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"2326f2b08ee435b1612e4470eda039b8\"",
-      "id": "tag:github.com,2008:Repository/1475466497/v0.2.13",
-      "tag": "Reims-Go v0.2.13",
-      "updated": "2026-12-04T14:04:47Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.2.13"
+      "etag": "W/\"ded155a5a4eaf39f42f79ed8870edde8\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.2.14-alpha.1",
+      "tag": "Reims-Go v0.2.14-alpha.1 (Alpha)",
+      "updated": "2026-12-04T23:06:56Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.2.14-alpha.1"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"52274866964b13f29e2ae0dcf39e5001\"",
@@ -162,7 +162,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"657cf92109e807800cc334c93228eef7\"",
+      "etag": "W/\"cfeb301bbb7b4f7c9e4b3a44f8ecd904\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -197,18 +197,18 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"939ead51c809d201947844cc0f9fc251\"",
+      "etag": "W/\"c780b98fb20ec1b6e6ffb4a366cceea8\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
       "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
     },
     "imbbbbb/bb-cast": {
-      "etag": "W/\"07f5330cf368b205df9e8a5653c0ab5e\"",
-      "id": "tag:github.com,2008:Repository/1477622207/v1.1.1",
-      "tag": "BB Cast 1.1.1",
-      "updated": "2026-12-01T16:01:44Z",
-      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.1"
+      "etag": "W/\"0d2bc7a7cf780fc07a93816acc963a19\"",
+      "id": "tag:github.com,2008:Repository/1477622207/v1.1.2",
+      "tag": "BB Cast 1.1.2",
+      "updated": "2026-12-04T18:39:33Z",
+      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.2"
     },
     "imxieyi/Kernarium": {
       "etag": "W/\"aa636770dcf2517b6ef922bd1f1adb23\"",
@@ -239,11 +239,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"6ee08c2e6412a466842d9af5eae004c7\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.32",
-      "tag": "Worse Query Files 0.9.32",
-      "updated": "2026-11-30T11:23:15Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.32"
+      "etag": "W/\"d8df5575face3c7780aed4de844b30a7\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.40",
+      "tag": "Worse Query Files 0.9.40",
+      "updated": "2026-12-04T19:39:34Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -274,7 +274,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"736a3816a5583543ad30d6478358f57e\"",
+      "etag": "W/\"25c4fc86560c3967a3bc95e5f9bc36a7\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -315,10 +315,10 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.22"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"b81b633575a95c390f71d6d64e66965c\"",
+      "etag": "W/\"a6ce20c3b47e0557ca72e9404aadf461\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-12-04T15:02:27Z",
+      "updated": "2026-12-04T16:37:53Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tidain/YunX-Desktop": {
