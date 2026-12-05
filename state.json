@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-05T08:00:46Z",
+  "last_check": "2026-12-05T12:00:31Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"fc020cc8c366d234f2f895ab3cc1f3fa\"",
+      "etag": "W/\"5f2396eebf7afc199e85eeb04f8094f7\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"ba3f8577f55ba21b255bc9e9462c97bc\"",
-      "id": "tag:github.com,2008:Repository/1475466497/runtime-6a1f03f",
-      "tag": "Portable Runtime 6a1f03f (stable)",
-      "updated": "2026-12-05T07:52:19Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/runtime-6a1f03f"
+      "etag": "W/\"744990b3eb74cc102f858d558441f75d\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.2.15",
+      "tag": "Reims-Go v0.2.15",
+      "updated": "2026-12-05T09:29:28Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.2.15"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"f6cebb60d2643b87517ce5c55e517b14\"",
@@ -162,7 +162,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"e21273a75e27aa7a9535c5fe6b6a35df\"",
+      "etag": "W/\"67e71bd18ec0956743ab0228877aded5\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -197,7 +197,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"337c249d22a9b28f928fd993cee8d67c\"",
+      "etag": "W/\"0d1f431de9bc1dcdfd6d84ffbcb0bfcd\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -239,11 +239,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"d8df5575face3c7780aed4de844b30a7\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.40",
-      "tag": "Worse Query Files 0.9.40",
-      "updated": "2026-12-04T19:39:34Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40"
+      "etag": "W/\"34783ff2276ae4ef03cba99678a01632\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.40-test1",
+      "tag": "Worse Query Files 0.9.40 test 1 (build 123)",
+      "updated": "2026-12-05T11:53:14Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40-test1"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -274,7 +274,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"dc792f64060a9fdc06cc502c4daad2a8\"",
+      "etag": "W/\"bd146143868757dee20460a394c92877\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -336,18 +336,18 @@
       "url": "https://github.com/twoyi/twoyi/releases/tag/0.5.4"
     },
     "w3ltyyy/lead": {
-      "etag": "W/\"714aaadf78deb69aa4f4bfed17b5aee4\"",
-      "id": "tag:github.com,2008:Repository/1217318487/v2.0.3",
-      "tag": "Lead 2.0.3",
-      "updated": "2026-11-07T10:52:06Z",
-      "url": "https://github.com/w3ltyyy/lead/releases/tag/v2.0.3"
+      "etag": "W/\"3a450e2f8e859d53d15e849f8aeb78fa\"",
+      "id": "tag:github.com,2008:Repository/1217318487/v2.0.4",
+      "tag": "Lead 2.0.4",
+      "updated": "2026-12-05T11:45:36Z",
+      "url": "https://github.com/w3ltyyy/lead/releases/tag/v2.0.4"
     },
     "z7786/wenxi": {
-      "etag": "W/\"37373e3843b7b028426a8eee09c2f71a\"",
-      "id": "tag:github.com,2008:Repository/1376787191/v2.4.5+245",
-      "tag": "文析助手 2.4.5",
-      "updated": "2026-11-27T15:09:29Z",
-      "url": "https://github.com/z7786/wenxi/releases/tag/v2.4.5%2B245"
+      "etag": "W/\"789dd167117059934561a4d8713edef9\"",
+      "id": "tag:github.com,2008:Repository/1376787191/v2.6.0+260",
+      "tag": "文析助手 2.6.0",
+      "updated": "2026-12-05T09:08:01Z",
+      "url": "https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260"
     }
   },
   "version": 1
