@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-05T12:00:31Z",
+  "last_check": "2026-12-05T16:00:35Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"5f2396eebf7afc199e85eeb04f8094f7\"",
+      "etag": "W/\"7e83ed84faa4a71a198a6af7a5cfc0c4\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -29,11 +29,11 @@
       "url": "https://github.com/Amadeus1P048596/zhihu-plus-plus-swift/releases/tag/v0.3.1"
     },
     "FongMi/Release": {
-      "etag": "W/\"067baced3f720200366c7671c911a7ca\"",
-      "id": "tag:github.com,2008:Repository/677296170/5.9.1",
-      "tag": "5.9.1",
-      "updated": "2026-12-04T05:12:58Z",
-      "url": "https://github.com/FongMi/Release/releases/tag/5.9.1"
+      "etag": "W/\"3f62c3ba53678678c0e150d07e89ad53\"",
+      "id": "tag:github.com,2008:Repository/677296170/5.9.2",
+      "tag": "5.9.2",
+      "updated": "2026-12-05T14:25:17Z",
+      "url": "https://github.com/FongMi/Release/releases/tag/5.9.2"
     },
     "Gathin23/cleanyourtv": {
       "etag": "W/\"05c37c91926992a6f05a50cb54d1931a\"",
@@ -78,7 +78,7 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"744990b3eb74cc102f858d558441f75d\"",
+      "etag": "W/\"063a254cfd19169682e45d5eb2995922\"",
       "id": "tag:github.com,2008:Repository/1475466497/v0.2.15",
       "tag": "Reims-Go v0.2.15",
       "updated": "2026-12-05T09:29:28Z",
@@ -120,10 +120,10 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"5e8345ee147a753a5e715177b048aedf\"",
+      "etag": "W/\"4cc2bfc01e8ad0038d1b03ded216e8f9\"",
       "id": "tag:github.com,2008:Repository/1452639329/v0.1.5",
       "tag": "Coda 0.1.5",
-      "updated": "2026-12-05T07:44:51Z",
+      "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
     },
     "Yu9191/wloc": {
@@ -162,7 +162,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"67e71bd18ec0956743ab0228877aded5\"",
+      "etag": "W/\"1e3a31de0ffb3c782510515c74492696\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -197,7 +197,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"0d1f431de9bc1dcdfd6d84ffbcb0bfcd\"",
+      "etag": "W/\"39aa02ed168c8f9332331f911da3a8f9\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -274,7 +274,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"bd146143868757dee20460a394c92877\"",
+      "etag": "W/\"fdacf60ca4a997164181f2dba72e54cb\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -336,10 +336,10 @@
       "url": "https://github.com/twoyi/twoyi/releases/tag/0.5.4"
     },
     "w3ltyyy/lead": {
-      "etag": "W/\"3a450e2f8e859d53d15e849f8aeb78fa\"",
+      "etag": "W/\"b9e961b648a3fffef1c94066f3f67480\"",
       "id": "tag:github.com,2008:Repository/1217318487/v2.0.4",
       "tag": "Lead 2.0.4",
-      "updated": "2026-12-05T11:45:36Z",
+      "updated": "2026-12-05T14:35:58Z",
       "url": "https://github.com/w3ltyyy/lead/releases/tag/v2.0.4"
     },
     "z7786/wenxi": {
