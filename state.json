@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-05T16:00:35Z",
+  "last_check": "2026-12-06T00:00:33Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"7e83ed84faa4a71a198a6af7a5cfc0c4\"",
+      "etag": "W/\"91ba38a96322072938f73b9456213edb\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"19b17905c32b78b82dec1dd574092d70\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v2.0.8",
-      "tag": "DouDuo 2.0.8 · 长视频快进修复 · 点赞同步 · 沉浸播放优化",
-      "updated": "2026-12-03T17:05:00Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.8"
+      "etag": "W/\"d6d74bfe3e709306acac63ff9db306fb\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v2.1.0",
+      "tag": "抖多 2.1.0 · DouDuo 正式更名抖多 · 删除聊天更稳 · 右侧栏恢复整齐",
+      "updated": "2026-12-05T20:20:10Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.1.0"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -78,7 +78,7 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"063a254cfd19169682e45d5eb2995922\"",
+      "etag": "W/\"286b0531fa69cfb61fe26356a0e29489\"",
       "id": "tag:github.com,2008:Repository/1475466497/v0.2.15",
       "tag": "Reims-Go v0.2.15",
       "updated": "2026-12-05T09:29:28Z",
@@ -162,7 +162,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"1e3a31de0ffb3c782510515c74492696\"",
+      "etag": "W/\"f0745a1532cda0f7e90c04eb92f7e4a2\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -197,7 +197,7 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"39aa02ed168c8f9332331f911da3a8f9\"",
+      "etag": "W/\"2a32601114df628dabad98357d243e2c\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -274,7 +274,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"fdacf60ca4a997164181f2dba72e54cb\"",
+      "etag": "W/\"f72829fa7767664f3e7fc0dc4b71e437\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -336,10 +336,10 @@
       "url": "https://github.com/twoyi/twoyi/releases/tag/0.5.4"
     },
     "w3ltyyy/lead": {
-      "etag": "W/\"b9e961b648a3fffef1c94066f3f67480\"",
+      "etag": "W/\"60806f677244aad0b5f831c681eec1ae\"",
       "id": "tag:github.com,2008:Repository/1217318487/v2.0.4",
       "tag": "Lead 2.0.4",
-      "updated": "2026-12-05T14:35:58Z",
+      "updated": "2026-12-05T18:45:06Z",
       "url": "https://github.com/w3ltyyy/lead/releases/tag/v2.0.4"
     },
     "z7786/wenxi": {
