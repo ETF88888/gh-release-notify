@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-06T12:00:33Z",
+  "last_check": "2026-12-06T16:00:33Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"8bd3789606705ebe953f8df16fc59af6\"",
+      "etag": "W/\"c3a77b54413bbd55e286ad4b93d4d974\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -134,11 +134,11 @@
       "url": "https://github.com/Yu9191/wloc/releases/tag/v1.1.0"
     },
     "ZhuLinsen/daily_stock_analysis": {
-      "etag": "W/\"8f7d198729bab2cfbdaeeab17e6686a8\"",
-      "id": "tag:github.com,2008:Repository/1131513930/v3.35.0",
-      "tag": "v3.35.0",
-      "updated": "2026-11-16T13:47:57Z",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.35.0"
+      "etag": "W/\"81eea636c5493ba6e5dbd55a64230c2d\"",
+      "id": "tag:github.com,2008:Repository/1131513930/v3.36.0",
+      "tag": "v3.36.0",
+      "updated": "2026-12-06T15:20:03Z",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.36.0"
     },
     "aiyakuaile/easy_tv_live": {
       "etag": "W/\"782fed14c96c8b0efaf577cc30dcf71c\"",
@@ -162,7 +162,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"ebf08b4e2db868b1fc91a1d23e3eda43\"",
+      "etag": "W/\"756c10d3610e6410bd7896da1e2861b0\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -197,14 +197,14 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huami1314/WCLab": {
-      "etag": "W/\"208e238e835817b0a7410e36301a1cbc\"",
+      "etag": "W/\"368fce5f827af83855b90ec6c024611a\"",
       "id": "tag:github.com,2008:Repository/1485575531/v1.0.2",
       "tag": "WCLab v1.0.2",
-      "updated": "2026-12-06T10:03:30Z",
+      "updated": "2026-12-06T12:48:30Z",
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.2"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"777c7561439a5066dc1d134e784069dc\"",
+      "etag": "W/\"6981d9169f2071c324917ce11d144f49\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -281,10 +281,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"21e533b651a5625a9a7f109f1d1dda83\"",
+      "etag": "W/\"845716c9d635ffb4ba819325a98b2f8a\"",
       "tag": "",
       "updated": "",
       "url": ""
+    },
+    "pcgger/alink-apps-plus": {
+      "etag": "W/\"4a394fc470658789ce01a2d4d4f1bb0b\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.1.3-build227",
+      "tag": "ALink Apps+ 1.1.3 (227)",
+      "updated": "2026-12-06T04:32:45Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.3-build227"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"d6de73566b959127090ede57663b909c\"",
@@ -308,11 +315,11 @@
       "url": "https://github.com/shihabal3amri/DiPlay/releases/tag/v0.2.22"
     },
     "shy3130/tick-stock-panel": {
-      "etag": "W/\"ffcd017f3d2edac273daf264c7096825\"",
-      "id": "tag:github.com,2008:Repository/1273015953/v0.4.3",
-      "tag": "v0.4.3",
-      "updated": "2026-11-28T08:02:38Z",
-      "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.4.3"
+      "etag": "W/\"e3db238cba8b66bac48888e9b6a5d13a\"",
+      "id": "tag:github.com,2008:Repository/1273015953/v0.4.4",
+      "tag": "v0.4.4",
+      "updated": "2026-12-06T15:34:28Z",
+      "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.4.4"
     },
     "simonlin1212/TradingAgents-astock": {
       "etag": "W/\"1f803fb5bc947b93dbbfee7a109c0648\"",
