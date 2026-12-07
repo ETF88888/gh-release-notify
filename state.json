@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-07T08:00:36Z",
+  "last_check": "2026-12-07T12:00:44Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"ceed55003f19f4b23c540bf730a727e3\"",
+      "etag": "W/\"77539a7a1ad4c2da22bd48184f4737b5\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"0576b94d8485bc058c3c06d131802316\"",
-      "id": "tag:github.com,2008:Repository/1475466497/dev",
-      "tag": "Reims-Go Dev (v0.2.16-dev-f080c63)",
-      "updated": "2026-12-07T00:09:35Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
+      "etag": "W/\"51c421ec08b4b6f6361366212268976c\"",
+      "id": "tag:github.com,2008:Repository/1475466497/runtime-ddb1e2b",
+      "tag": "Portable Runtime ddb1e2b (alpha) · Windows x64 · OpenGL 与 Metal 兼容修复",
+      "updated": "2026-12-07T08:34:07Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/runtime-ddb1e2b"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"f6cebb60d2643b87517ce5c55e517b14\"",
@@ -120,7 +120,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"56033b1c3592bb8243f4fc0ff138f9ae\"",
+      "etag": "W/\"679ea2fb559657c3de194cd5a91135de\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -161,7 +161,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"d820f94079093231b6b54a2e310b95e9\"",
+      "etag": "W/\"25bf138766d8aa16bb5b1e25ea4aed75\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -203,7 +203,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.3"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"872e100e9f8dc1859158aea85cb25117\"",
+      "etag": "W/\"f0a2d6f708e09cc76154b58202c87445\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -280,7 +280,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"62a2719577204a4d90e195206f7e8f43\"",
+      "etag": "W/\"d177cf6fcdbb8c2d47b284b22a48f083\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -328,10 +328,10 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.22"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"caed39551b1fe6cfd4b5ff1fcacbd45e\"",
+      "etag": "W/\"f35a91e83eeb4a9a34633485bc7cf7da\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-12-07T02:17:05Z",
+      "updated": "2026-12-07T10:51:27Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tidain/YunX-Desktop": {
