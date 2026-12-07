@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-07T12:00:44Z",
+  "last_check": "2026-12-07T16:00:43Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"77539a7a1ad4c2da22bd48184f4737b5\"",
+      "etag": "W/\"4dc39accc325f8885c6d0d704f44add3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"51c421ec08b4b6f6361366212268976c\"",
-      "id": "tag:github.com,2008:Repository/1475466497/runtime-ddb1e2b",
-      "tag": "Portable Runtime ddb1e2b (alpha) · Windows x64 · OpenGL 与 Metal 兼容修复",
-      "updated": "2026-12-07T08:34:07Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/runtime-ddb1e2b"
+      "etag": "W/\"3d684f7ec3a20c6e232f7e9cdaa2d3e6\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.2.16",
+      "tag": "Reims-Go v0.2.16",
+      "updated": "2026-12-07T13:58:35Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.2.16"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"f6cebb60d2643b87517ce5c55e517b14\"",
@@ -120,7 +120,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"679ea2fb559657c3de194cd5a91135de\"",
+      "etag": "W/\"ab438fbb543e23d85d446398617b17be\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -161,7 +161,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"25bf138766d8aa16bb5b1e25ea4aed75\"",
+      "etag": "W/\"6fb9978859e357ad3137a3c15641a15a\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -196,14 +196,14 @@
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
     },
     "huami1314/WCLab": {
-      "etag": "W/\"c4eb9c4a9b23696d079913e4d9c8f61a\"",
-      "id": "tag:github.com,2008:Repository/1485575531/v1.0.3",
-      "tag": "WCLab v1.0.3",
-      "updated": "2026-12-06T16:31:08Z",
-      "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.3"
+      "etag": "W/\"85bf9157b8328577e6e33666feaa272d\"",
+      "id": "tag:github.com,2008:Repository/1485575531/v1.0.4",
+      "tag": "WCLab v1.0.4",
+      "updated": "2026-12-07T12:03:01Z",
+      "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"f0a2d6f708e09cc76154b58202c87445\"",
+      "etag": "W/\"84a4ba11f7caa7826825f2e273f8ae08\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -280,7 +280,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"d177cf6fcdbb8c2d47b284b22a48f083\"",
+      "etag": "W/\"e2ed0bc34ec9bc67999f94a7f7fe2ab2\"",
       "tag": "",
       "updated": "",
       "url": ""
