@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-08T12:00:51Z",
+  "last_check": "2026-12-08T16:00:46Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"75d36470fd976578baf5686b759530d4\"",
+      "etag": "W/\"454c00d76875bba4c52c92122f64cf1f\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -36,11 +36,11 @@
       "url": "https://github.com/FongMi/Release/releases/tag/5.9.3"
     },
     "Gathin23/cleanyourtv": {
-      "etag": "W/\"05c37c91926992a6f05a50cb54d1931a\"",
-      "id": "tag:github.com,2008:Repository/1423101235/v3.6.0",
-      "tag": "CleanYourTV 3.6: 500+ TV models and three new add-ons",
-      "updated": "2026-11-20T12:55:09Z",
-      "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0"
+      "etag": "W/\"9a4035e8a6b5197647ff1926d156eb88\"",
+      "id": "tag:github.com,2008:Repository/1423101235/v3.7.0",
+      "tag": "CleanYourTV 3.7: 36 languages and 542 TV models",
+      "updated": "2026-12-08T14:46:08Z",
+      "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0"
     },
     "June6699/dart_simple_live": {
       "etag": "W/\"811d6487f3b99ca486e5449ca35d6d84\"",
@@ -78,7 +78,7 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"3dbfcc287b0772cae615a21767180414\"",
+      "etag": "W/\"e7e7b9392b85f370354d2df2da338fa7\"",
       "id": "tag:github.com,2008:Repository/1475466497/v0.2.17-alpha.1",
       "tag": "Reims-Go v0.2.17-alpha.1 (Alpha)",
       "updated": "2026-12-08T04:56:17Z",
@@ -120,7 +120,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"273ce902e5da16a110e7196f364cea82\"",
+      "etag": "W/\"de2d76c8fa5f7c8ebd968ceb0c470dfe\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -161,7 +161,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"cc89da2aa1c6a789ef3c44fbcbd23787\"",
+      "etag": "W/\"a730a6f8e19050b4a67356bbaa1bd2b3\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -203,7 +203,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"4a900c729908ea019ec84d252a22f953\"",
+      "etag": "W/\"da334bca19640bfe181fb76120e13b0e\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -280,7 +280,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"9c0bcfe7efe605ff09dac2498d6d7774\"",
+      "etag": "W/\"9b86351c770ef63a02197d969b3311dc\"",
       "tag": "",
       "updated": "",
       "url": ""
