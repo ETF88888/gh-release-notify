@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-07T16:00:43Z",
+  "last_check": "2026-12-08T00:58:43Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"4dc39accc325f8885c6d0d704f44add3\"",
+      "etag": "W/\"c04bced1729434d4c953c1d15f40f80d\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,7 +78,7 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"3d684f7ec3a20c6e232f7e9cdaa2d3e6\"",
+      "etag": "W/\"4661fb3de45762b9e60b221174bd73e6\"",
       "id": "tag:github.com,2008:Repository/1475466497/v0.2.16",
       "tag": "Reims-Go v0.2.16",
       "updated": "2026-12-07T13:58:35Z",
@@ -120,7 +120,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"ab438fbb543e23d85d446398617b17be\"",
+      "etag": "W/\"081a944a9997842dd9751da566d28e11\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -147,11 +147,11 @@
       "url": "https://github.com/aiyakuaile/easy_tv_live/releases/tag/2.9.9"
     },
     "dulaiduwang003/Pavise-Game": {
-      "etag": "W/\"95119979b540020e0f0ded2c3a987c49\"",
-      "id": "tag:github.com,2008:Repository/1320258866/v3.3.2.0",
-      "tag": "Pavise 3.3.2.0",
-      "updated": "2026-12-04T08:48:12Z",
-      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.3.2.0"
+      "etag": "W/\"697db20be8a8d861a8979eaa599abd0a\"",
+      "id": "tag:github.com,2008:Repository/1320258866/v3.3.2.1",
+      "tag": "Pavise 3.3.2.1",
+      "updated": "2026-12-07T16:25:02Z",
+      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.3.2.1"
     },
     "frs0n/GestaltEdit": {
       "etag": "W/\"1b8e1022d43a498f99a52b05820c4669\"",
@@ -161,7 +161,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"6fb9978859e357ad3137a3c15641a15a\"",
+      "etag": "W/\"cb1d930af3ce6d01efcef2486e8a037f\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -203,7 +203,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"84a4ba11f7caa7826825f2e273f8ae08\"",
+      "etag": "W/\"09d155e2500cc77163435afe52925a56\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -245,11 +245,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"34783ff2276ae4ef03cba99678a01632\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.40-test1",
-      "tag": "Worse Query Files 0.9.40 test 1 (build 123)",
-      "updated": "2026-12-05T11:53:14Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40-test1"
+      "etag": "W/\"f9eef58ad82eb81acaa16feabf59652b\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.50",
+      "tag": "Worse Query Files 0.9.50",
+      "updated": "2026-12-07T19:05:23Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.50"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -280,7 +280,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"e2ed0bc34ec9bc67999f94a7f7fe2ab2\"",
+      "etag": "W/\"18d8057f62c66ea49a2c34e142160872\"",
       "tag": "",
       "updated": "",
       "url": ""
