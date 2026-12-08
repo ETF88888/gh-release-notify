@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-08T04:00:40Z",
+  "last_check": "2026-12-08T08:00:45Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"41075edf3d9cf9ad4192221b677aae96\"",
+      "etag": "W/\"805fb630d83a4862bebac0e94c45e2d1\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"3f938c1d19cab5bd2e245f3593b491b5\"",
-      "id": "tag:github.com,2008:Repository/1475466497/dev",
-      "tag": "Reims-Go Dev (v0.2.17-dev-4e56978)",
-      "updated": "2026-12-08T03:55:38Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
+      "etag": "W/\"b6107c430ff3075b90c9ad465229014e\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.2.17-alpha.1",
+      "tag": "Reims-Go v0.2.17-alpha.1 (Alpha)",
+      "updated": "2026-12-08T04:56:17Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.2.17-alpha.1"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"f6cebb60d2643b87517ce5c55e517b14\"",
@@ -120,7 +120,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"a81a73277b0f07422225690af2391bc8\"",
+      "etag": "W/\"42c06031ab3c6ff134918f7f6d826aee\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -161,7 +161,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"2f65467541223360a2a5e400e25451a8\"",
+      "etag": "W/\"e0736ac51b2fa8dd87ce4010debf4329\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -203,7 +203,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"bb4a561ddd591b4a2ea499cbabb08d30\"",
+      "etag": "W/\"2f80cab48098193af80c0a9384e28f99\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -280,17 +280,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"fb59cb25bcb7fd1b669d49605dcb1f43\"",
+      "etag": "W/\"168b1de08c715bca89037a6911effe00\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"f3a481c07b2a83cfc482bcc733d63e6a\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.1.4-build230",
-      "tag": "ALink Apps+ 1.1.4 (230)",
-      "updated": "2026-12-07T05:16:58Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.4-build230"
+      "etag": "W/\"900fa8a051f13575e404d999b23e1946\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.1.5-build231",
+      "tag": "ALink Apps+ 1.1.5 (231)",
+      "updated": "2026-12-08T07:58:37Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.5-build231"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"8ff0f15a54d8f87a9dc942dd2f6f58c1\"",
@@ -335,7 +335,7 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tidain/YunX-Desktop": {
-      "etag": "W/\"18a9e99359bfdfda2a3ab6eabfee4209\"",
+      "etag": "W/\"a4ec9c8e86b31d725f8c94e718f68cd7\"",
       "id": "tag:github.com,2008:Repository/1358237117/v1.3.4",
       "tag": "v1.3.4",
       "updated": "2026-11-13T11:44:07Z",
