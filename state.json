@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-09T04:00:33Z",
+  "last_check": "2026-12-09T08:00:37Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"75174cdcbb166b97b94ba9e8e133e290\"",
+      "etag": "W/\"3310249de75735f22bacea67af130b2f\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -120,7 +120,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"79772eebecdf6c812ef9396757c7419d\"",
+      "etag": "W/\"fcb7f3734774d44431e58be47a3c2eae\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -161,7 +161,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"48a672e3a78aaf369c71f151b281c4e0\"",
+      "etag": "W/\"688ad48c2db634412ae2355258cca7f4\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -203,7 +203,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"38dca9ef717b48c33c3ffffa4d12fd00\"",
+      "etag": "W/\"f0a3f2cdb0c80dcf7c6b9d225601c39b\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -280,17 +280,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"ccd78740ce7722bf4787f8e4323003a7\"",
+      "etag": "W/\"73526da61695dc02894d1d3d9fb6b044\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"2df8926b58cf6feb6e0db03bdc02fde0\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.1.5-build231",
-      "tag": "ALink Apps+ 1.1.5 (231)",
-      "updated": "2026-12-08T07:58:37Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.5-build231"
+      "etag": "W/\"8ec9f3fb4b7dd5a093d706133ab07a54\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.1.6-build232",
+      "tag": "ALink Apps+ 1.1.6 (232)",
+      "updated": "2026-12-09T04:21:01Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.6-build232"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"8ff0f15a54d8f87a9dc942dd2f6f58c1\"",
