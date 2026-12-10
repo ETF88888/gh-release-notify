@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-10T12:00:34Z",
+  "last_check": "2026-12-10T16:00:48Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"798ad504a436ef49c324f23dd4172ff2\"",
+      "etag": "W/\"56cfc846112a45e623533fef541ee659\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -127,7 +127,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"cf513aa93dd05670d4bc6b1c8c7be74a\"",
+      "etag": "W/\"4e62942720abcc27e60f697cbcdd0fc8\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"42286c58b5645dab6a504e36c417e2d6\"",
+      "etag": "W/\"deac3b949411f2844d73d43c0e4e0fc6\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"6a0c25d5c241b9241a6ebc351426d918\"",
+      "etag": "W/\"0fb42e81fb99e9cbe427315e252eca47\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -287,7 +287,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"8a29ec2f7716521deeb11f33e2c1788a\"",
+      "etag": "W/\"155a514d664d152d2e55012beffad0cb\"",
       "tag": "",
       "updated": "",
       "url": ""
