@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-10T08:00:32Z",
+  "last_check": "2026-12-10T12:00:34Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"2992407e9ea2791faf2690a5523a3459\"",
+      "etag": "W/\"798ad504a436ef49c324f23dd4172ff2\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,10 +78,10 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"5b7384a4a4a9101ce737ccf467f4cb17\"",
+      "etag": "W/\"edd25078a69a1c2a55edf5abb94fdc24\"",
       "id": "tag:github.com,2008:Repository/1475466497/dev",
-      "tag": "Reims-Go Dev (v0.2.17-dev-423f8eb)",
-      "updated": "2026-12-10T04:11:16Z",
+      "tag": "Reims-Go Dev (v0.2.17-dev-9e393a0)",
+      "updated": "2026-12-10T11:43:57Z",
       "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
     },
     "PIE-xu/WCDuoGlass": {
@@ -127,7 +127,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"6b744d63bd9a1ed316f192702963ebd2\"",
+      "etag": "W/\"cf513aa93dd05670d4bc6b1c8c7be74a\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"a1c5b59bb1bbe1d44b4412b58d9c6a26\"",
+      "etag": "W/\"42286c58b5645dab6a504e36c417e2d6\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -182,11 +182,11 @@
       "url": "https://github.com/hmjz100/LinkSwift/releases/tag/v1.1.3"
     },
     "hseons/WQManager": {
-      "etag": "W/\"c647a89abc292215f6ec1e77b59d9494\"",
-      "id": "tag:github.com,2008:Repository/1453722575/v0.7.0",
-      "tag": "WQManager 0.7.0",
-      "updated": "2026-12-08T09:50:08Z",
-      "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.0"
+      "etag": "W/\"4c13b49877a90dbc8c10606f7173226b\"",
+      "id": "tag:github.com,2008:Repository/1453722575/v0.7.1",
+      "tag": "WQManager 0.7.1",
+      "updated": "2026-12-10T10:02:06Z",
+      "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.1"
     },
     "huami1314/DYYY": {
       "etag": "W/\"fea8b365834b70d3be02f5df7493879e\"",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"c5fca1f5e06d419f99c55f1a8ef20712\"",
+      "etag": "W/\"6a0c25d5c241b9241a6ebc351426d918\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -287,7 +287,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"e2d5531b2c1b39e0e5e2ac60659f0474\"",
+      "etag": "W/\"8a29ec2f7716521deeb11f33e2c1788a\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -300,11 +300,11 @@
       "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.8-build243"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"8ff0f15a54d8f87a9dc942dd2f6f58c1\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.27",
-      "tag": "Aerial 2.27",
-      "updated": "2026-12-08T03:18:13Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.27"
+      "etag": "W/\"9aac90bfbccb83782d0e8df1717cf704\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.28",
+      "tag": "Aerial 2.28",
+      "updated": "2026-12-10T11:08:22Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.28"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"6196b2a4f0d8fba5d7e9492662c774b8\"",
