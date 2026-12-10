@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-09T16:00:40Z",
+  "last_check": "2026-12-10T00:47:07Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"d4dafa5a6af70a20758d56bbf848f629\"",
+      "etag": "W/\"331af0f7ea185a4648589151471287c3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -127,7 +127,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"9ed43f173e79b3546fe72d700e443eb2\"",
+      "etag": "W/\"06e972e6bdac3ba307490ee049a732dd\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"09407c3bcb1df3da70c06987ee374c1b\"",
+      "etag": "W/\"54f6f0f2f2219efbc61259d3611d0ef0\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"7275755f2962ba6067b866ce79cfbce6\"",
+      "etag": "W/\"762a6f67f4515d5a20970b1ba0427a83\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -287,7 +287,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"606966931712ab936765724c97fd6afd\"",
+      "etag": "W/\"63138428fc514a8baf2a2ef7a32282b8\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -335,10 +335,10 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.22"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"14fb61f86deb45dfba68f1e07b1fdb2f\"",
+      "etag": "W/\"6b59949cb14507c71568ffd21b4d0ebe\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-12-09T03:49:12Z",
+      "updated": "2026-12-09T23:21:53Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tidain/YunX-Desktop": {
