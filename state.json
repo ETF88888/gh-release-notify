@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-10T00:47:07Z",
+  "last_check": "2026-12-10T04:00:37Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"331af0f7ea185a4648589151471287c3\"",
+      "etag": "W/\"9bcfdf927351a238ef683a4d01b20fb6\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -127,7 +127,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"06e972e6bdac3ba307490ee049a732dd\"",
+      "etag": "W/\"e9cc478645e5cec05fc123b3f4b760bd\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"54f6f0f2f2219efbc61259d3611d0ef0\"",
+      "etag": "W/\"e3adf183252fdf07c297d2dd05080d98\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -210,18 +210,18 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"762a6f67f4515d5a20970b1ba0427a83\"",
+      "etag": "W/\"459f587b8e22bb76c0426d2c7af86bfd\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
       "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
     },
     "imbbbbb/bb-cast": {
-      "etag": "W/\"0d2bc7a7cf780fc07a93816acc963a19\"",
-      "id": "tag:github.com,2008:Repository/1477622207/v1.1.2",
-      "tag": "BB Cast 1.1.2",
-      "updated": "2026-12-04T18:39:33Z",
-      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.2"
+      "etag": "W/\"2807b9e0c328488d020687c1385819ac\"",
+      "id": "tag:github.com,2008:Repository/1477622207/v1.1.3",
+      "tag": "BB Cast 1.1.3",
+      "updated": "2026-12-10T03:20:42Z",
+      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.3"
     },
     "imxieyi/Kernarium": {
       "etag": "W/\"aa636770dcf2517b6ef922bd1f1adb23\"",
@@ -287,17 +287,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"63138428fc514a8baf2a2ef7a32282b8\"",
+      "etag": "W/\"5785d428be3916e1ee0d26ed90f81725\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"eb5fdbaaca6c04aeeda69fbc00613cba\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.1.6-build236",
-      "tag": "ALink Apps+ 1.1.6 (236)",
-      "updated": "2026-12-09T08:44:16Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.6-build236"
+      "etag": "W/\"4fe0e936878f14bf5e34c023ad45d534\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.1.7-build240",
+      "tag": "ALink Apps+ 1.1.7 (240)",
+      "updated": "2026-12-10T01:36:51Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.7-build240"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"8ff0f15a54d8f87a9dc942dd2f6f58c1\"",
