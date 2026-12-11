@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-11T08:00:41Z",
+  "last_check": "2026-12-11T12:00:39Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"6e890f16627b3362ea8e59788203f9a5\"",
+      "etag": "W/\"c61ec78c1cbd44b005fdf49a0db98fa3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,10 +78,10 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"edd25078a69a1c2a55edf5abb94fdc24\"",
+      "etag": "W/\"22b118ba4ec9665a4ff90262e489d881\"",
       "id": "tag:github.com,2008:Repository/1475466497/dev",
-      "tag": "Reims-Go Dev (v0.2.17-dev-9e393a0)",
-      "updated": "2026-12-10T11:43:57Z",
+      "tag": "Reims-Go Dev (v0.2.17-dev-d978789)",
+      "updated": "2026-12-11T11:38:24Z",
       "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
     },
     "PIE-xu/WCDuoGlass": {
@@ -127,7 +127,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"773d3c79154289de708f60cbffe75fcc\"",
+      "etag": "W/\"d8a301585269f0d2c0e288d57029688a\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -161,11 +161,11 @@
       "url": "https://github.com/copymuse/iReloc/releases/tag/1.1.0"
     },
     "dulaiduwang003/Pavise-Game": {
-      "etag": "W/\"697db20be8a8d861a8979eaa599abd0a\"",
-      "id": "tag:github.com,2008:Repository/1320258866/v3.3.2.1",
-      "tag": "Pavise 3.3.2.1",
-      "updated": "2026-12-07T16:25:02Z",
-      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.3.2.1"
+      "etag": "W/\"4ebaf288ab2a11bec9f61ae2cd493a87\"",
+      "id": "tag:github.com,2008:Repository/1320258866/v3.3.2.2",
+      "tag": "Pavise v3.3.2.2",
+      "updated": "2026-12-11T10:40:11Z",
+      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.3.2.2"
     },
     "frs0n/GestaltEdit": {
       "etag": "W/\"1b8e1022d43a498f99a52b05820c4669\"",
@@ -175,7 +175,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"0fcb9cd552ae1fbefb6234ad6a11ce8e\"",
+      "etag": "W/\"d6749a84a07019eb471f6bb978da5fcc\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -217,7 +217,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"17bb84e106a1b66833600ac294c57915\"",
+      "etag": "W/\"5928d095a3400e23a4bde218feb2c345\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -301,7 +301,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"907ce39d6cc44b065d36c8a94d5f9566\"",
+      "etag": "W/\"c288e37ed24bbc49786534c0d062016d\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -314,11 +314,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0-beta3"
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"8a4492ab14c8cb33323b318433c9b3eb\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.2.0-build246",
-      "tag": "ALink Apps+ 1.2.0 (246)",
-      "updated": "2026-12-11T06:46:54Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.0-build246"
+      "etag": "W/\"a74849b850581070104d45773fecb0d8\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.2.1-build247",
+      "tag": "ALink Apps+ 1.2.1 (247)",
+      "updated": "2026-12-11T10:20:52Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.1-build247"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"9aac90bfbccb83782d0e8df1717cf704\"",
@@ -361,6 +361,13 @@
       "tag": "Nightly build",
       "updated": "2026-12-09T23:21:53Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
+    },
+    "tiann/iDroid": {
+      "etag": "W/\"fa20c1a91b8b7dbb63d062879f84933f\"",
+      "id": "tag:github.com,2008:Repository/1489890511/v0.4",
+      "tag": "iDroid 0.4",
+      "updated": "2026-12-11T06:09:33Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/v0.4"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"a4ec9c8e86b31d725f8c94e718f68cd7\"",
