@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-11T00:00:35Z",
+  "last_check": "2026-12-11T04:00:37Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"d0759c99c67dee09670fd8fddb1a12a3\"",
+      "etag": "W/\"ac99128edc676683bbff613041dd23aa\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -127,7 +127,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"be6a20d64c1889c41f0fe1ed53a4e3c6\"",
+      "etag": "W/\"c9c70bc1914996c34bc8fe46bed7bf49\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"2f1fa9cd0dcfa2e6c271a206cdb346eb\"",
+      "etag": "W/\"ba3ffb068003ba81b13574ebbf8bce50\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"cb3cf583a0619c000fc2a6e94592cb90\"",
+      "etag": "W/\"e9fb2604339e2778eb05b9a93c95b6ed\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -287,7 +287,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"59df5ba283ab747b34bdbea440f5094a\"",
+      "etag": "W/\"833aa9c1685c869f7534ad823861513a\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -300,11 +300,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0-beta3"
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"ff98e416bf90b9dbbf587b7e0e375577\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.1.8-build243",
-      "tag": "ALink Apps+ 1.1.8 (243)",
-      "updated": "2026-12-10T06:57:25Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.8-build243"
+      "etag": "W/\"ac92da401074bad6e4d4ab2dff4465ca\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.1.9-build245",
+      "tag": "ALink Apps+ 1.1.9 (245)",
+      "updated": "2026-12-11T01:01:25Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.1.9-build245"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"9aac90bfbccb83782d0e8df1717cf704\"",
@@ -314,7 +314,7 @@
       "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.28"
     },
     "rddmwmddr/android-ad-cleaner": {
-      "etag": "W/\"6196b2a4f0d8fba5d7e9492662c774b8\"",
+      "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
       "id": "tag:github.com,2008:Repository/1431851693/v0.4.5",
       "tag": "0.4.5",
       "updated": "2026-11-18T13:06:13Z",
