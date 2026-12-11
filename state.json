@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-10T16:00:48Z",
+  "last_check": "2026-12-11T00:00:35Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"56cfc846112a45e623533fef541ee659\"",
+      "etag": "W/\"d0759c99c67dee09670fd8fddb1a12a3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"14519aa60d2844bdedce0af1ee0474e3\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v2.2.0",
-      "tag": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线",
-      "updated": "2026-12-08T08:39:25Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.2.0"
+      "etag": "W/\"e4f130f569740b761528e84bf9174f5a\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v2.3.0",
+      "tag": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义",
+      "updated": "2026-12-10T19:23:09Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.3.0"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -92,11 +92,11 @@
       "url": "https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.2"
     },
     "RegramDev/Regram-ios": {
-      "etag": "W/\"f6cebb60d2643b87517ce5c55e517b14\"",
-      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34670",
-      "tag": "Reza 13.5 (b34670)",
-      "updated": "2026-12-05T02:35:25Z",
-      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34670"
+      "etag": "W/\"81c3674f8ed2d64dce4ef35a5934a3e8\"",
+      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34671",
+      "tag": "Reza 13.5 (b34671)",
+      "updated": "2026-12-10T16:56:41Z",
+      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34671"
     },
     "Reukix/Reloc": {
       "etag": "W/\"0e0ea1dc211dcbce43cd096d1c42b435\"",
@@ -127,7 +127,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"4e62942720abcc27e60f697cbcdd0fc8\"",
+      "etag": "W/\"be6a20d64c1889c41f0fe1ed53a4e3c6\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"deac3b949411f2844d73d43c0e4e0fc6\"",
+      "etag": "W/\"2f1fa9cd0dcfa2e6c271a206cdb346eb\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"0fb42e81fb99e9cbe427315e252eca47\"",
+      "etag": "W/\"cb3cf583a0619c000fc2a6e94592cb90\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -252,11 +252,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"f9eef58ad82eb81acaa16feabf59652b\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.50",
-      "tag": "Worse Query Files 0.9.50",
-      "updated": "2026-12-07T19:05:23Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.50"
+      "etag": "W/\"98539241d4dbdfd1c185fed3cf4d62c8\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.51",
+      "tag": "Worse Query Files 0.9.51",
+      "updated": "2026-12-10T17:56:22Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.51"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -287,10 +287,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"155a514d664d152d2e55012beffad0cb\"",
+      "etag": "W/\"59df5ba283ab747b34bdbea440f5094a\"",
       "tag": "",
       "updated": "",
       "url": ""
+    },
+    "pcccccc/AngelLive": {
+      "etag": "W/\"1dbc2e39b62fbe68c62666cbd35f0c8c\"",
+      "id": "tag:github.com,2008:Repository/661651510/v2.4.0-beta3",
+      "tag": "Angel Live 2.4.0 Beta 3 (Build 35)",
+      "updated": "2026-12-09T07:31:57Z",
+      "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0-beta3"
     },
     "pcgger/alink-apps-plus": {
       "etag": "W/\"ff98e416bf90b9dbbf587b7e0e375577\"",
