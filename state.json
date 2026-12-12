@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-11T16:00:40Z",
+  "last_check": "2026-12-12T00:00:32Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"b31164d45f19ea3b95dd47533c4e4ebe\"",
+      "etag": "W/\"79211eda1512abb84e92b6c33b23c3f4\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,10 +78,10 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v2.5.2"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"033ff01fe247ae4ed9589853eeccd5ee\"",
+      "etag": "W/\"040d16877fa680499127770d1b7ecf33\"",
       "id": "tag:github.com,2008:Repository/1475466497/dev",
-      "tag": "Reims-Go Dev (v0.2.17-dev-4bc20ec)",
-      "updated": "2026-12-11T14:10:03Z",
+      "tag": "Reims-Go Dev (v0.2.17-dev-2c722f5)",
+      "updated": "2026-12-11T22:31:49Z",
       "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
     },
     "PIE-xu/WCDuoGlass": {
@@ -127,7 +127,7 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"ddac921cdedc5a127b1c1112b51a7825\"",
+      "etag": "W/\"b8f9f16227f48e25687eda375fda7df7\"",
       "tag": "Coda 0.1.5",
       "updated": "2026-12-05T12:33:57Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
@@ -175,7 +175,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"662341b99b8afdc8676789ac80bc908d\"",
+      "etag": "W/\"ea00345da8b8e8629a1090691d423fe4\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -217,7 +217,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"6760c078a3455586b849fbcb7d2d56e1\"",
+      "etag": "W/\"45a3e360b10de09e5b5a352f741b399d\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -301,7 +301,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"1168a2948c02910c3d060a58e21426b2\"",
+      "etag": "W/\"11feac983148fa42704092712fd16d99\"",
       "tag": "",
       "updated": "",
       "url": ""
