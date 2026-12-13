@@ -223,10 +223,10 @@ def notify_fresh(fresh):
         return name if len(name) <= limit else name[: limit - 1] + "…"
 
 
-    VER_RE = re.compile(r"(?<![A-Za-z0-9])v?\d+(?:\.\d+)+(?:[._-][A-Za-z0-9]+)*")
-    SUFFIX_RE = re.compile(r"\s*(正式版|测试版|预发布|稳定版|beta[.\d]*|alpha[.\d]*|rc[.\d]*)", re.I)
+    VER_RE = re.compile(r"(?<![A-Za-z0-9])(?:[vV])?\d+(?:\.\d+)+(?:[._-][A-Za-z0-9]+)*")
+    SUFFIX_RE = re.compile(r"\s*(正式版本|正式版|测试版本|测试版|预发布|预览版本|预览版|开发版本|开发版|稳定版本|稳定版|beta[.\d]*|alpha[.\d]*|rc[.\d]*)", re.I)
 
-    PAREN_RE = re.compile(r"\s*\(([^()]{1,24})\)")
+    PAREN_RE = re.compile(r"\s*[（(]([^()（）]{1,24})[）)]")
 
     def version_of(tag):
         """只留版本号本体：去掉项目名和描述性注释，但保留构建信息。
@@ -234,6 +234,7 @@ def notify_fresh(fresh):
         Kernarium 1.2 IPA + Prebuilts -> 1.2
         Erosion-CN v1.0.8 (Build 33) -> v1.0.8 (Build 33)
         SimpleLive 1.13.4 正式版 -> 1.13.4 正式版
+        mytv V3.1.0.254 预览版本 -> V3.1.0.254 预览版本
         """
         name = (tag or "").strip()
         m = VER_RE.search(name)
@@ -241,7 +242,7 @@ def notify_fresh(fresh):
             return short_tag(name, 20)
         ver = m.group(0)
         tail = name[m.end():]
-        pm = PAREN_RE.match(tail)
+        pm = PAREN_RE.search(tail)
         if pm:
             return (ver + " (" + pm.group(1).strip() + ")").strip()
         sm = SUFFIX_RE.match(tail)
