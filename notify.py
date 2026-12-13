@@ -31,6 +31,7 @@ import requests
 GH_USER = os.environ.get("GH_USER", "ETF88888").strip()
 BARK_KEY = os.environ.get("BARK_KEY", "").strip()
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+SERVERCHAN_KEY = os.environ.get("SERVERCHAN_SENDKEY", "").strip()
 DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
 LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "48"))
 
@@ -199,6 +200,28 @@ def push_ntfy(title, body, url=""):
         log("ntfy 失败:", e)
 
 
+def push_serverchan(title, desp):
+    """Server酱³（sctp 开头，push.ft07.com）或 Turbo（SCT 开头，sctapi.ftqq.com）。"""
+    if not SERVERCHAN_KEY:
+        return
+    key = SERVERCHAN_KEY
+    url = ""
+    if key.startswith("sctp"):
+        m = re.match(r"sctp(\d+)", key)
+        if m:
+            url = "https://%s.push.ft07.com/send/%s.send" % (m.group(1), key)
+    else:
+        url = "https://sctapi.ftqq.com/%s.send" % key
+    if not url:
+        log("Serverchan: SendKey 格式无法识别")
+        return
+    try:
+        r = requests.post(url, data={"title": title, "desp": desp}, timeout=TIMEOUT)
+        log("Serverchan:", r.status_code, r.text[:120])
+    except Exception as e:
+        log("Serverchan 失败:", e)
+
+
 
 
 
@@ -263,11 +286,17 @@ def notify_fresh(fresh):
 
     log("---- 推送内容 ----")
 
-    blocks = []
+    blocks, md_blocks = [], []
     for i in fresh:
-        blocks.append("%s · %s\n%s" % (i["repo"], version_of(i["tag"]), fmt_time(i["updated"]) or "刚刚"))
+        ver = version_of(i["tag"])
+        time_s = fmt_time(i["updated"]) or "刚刚"
+        repo = i["repo"]
+        url = i.get("url") or "https://github.com/%s/releases" % repo
+        blocks.append("%s · %s\n%s" % (repo, ver, time_s))
+        md_blocks.append("[%s · %s](%s)\n%s" % (repo, ver, url, time_s))
     title = "GitHub 新版本 · %d 个仓库" % len(fresh)
     body = "\n\n".join(blocks)
+    md_body = "\n\n".join(md_blocks)
     log(title)
     log(body)
     if DRY_RUN:
@@ -275,18 +304,20 @@ def notify_fresh(fresh):
         return 0
     push_bark(title, body, group="github-release")
     push_ntfy(title, body)
+    push_serverchan(title, md_body)
     return 0
 
 
 def main():
     if os.environ.get("TEST_PUSH") == "1":
         title = "GitHub Actions 测试推送"
-        body = "来自 Actions 运行环境（%s），收到说明 GitHub 服务器能直连 Bark。" % datetime.now().strftime("%Y-%m-%d %H:%M")
+        body = "来自 Actions 运行环境（%s），收到说明推送链路正常。" % datetime.now().strftime("%Y-%m-%d %H:%M")
         log("---- 测试推送 ----")
         log(title)
         log(body)
         push_bark(title, body)
         push_ntfy(title, body)
+        push_serverchan(title, body)
         return 0
 
     session = requests.Session()
