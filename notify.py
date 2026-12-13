@@ -7,13 +7,12 @@ GitHub star 仓库新 Release 推送
 1. 抓取 https://github.com/<user>?tab=stars 的公开星标列表（HTML，多页，走 Next 链接）。
 2. 每个仓库读 https://github.com/<owner>/<repo>/releases.atom（公开 Atom，不走 API，不消耗 API 配额）。
    带 If-None-Match 条件请求，没变就是 304，省流量。
-3. 和 state.json 里的快照比对，有新的 release 就汇总成一条推送（Bark / ntfy）。
+3. 和 state.json 里的快照比对，有新的 release 就汇总成一条推送到 Server酱。
 4. 首次运行只建基线，不推送（避免把历史版本全刷一遍）。
 
 环境变量：
   GH_USER     星标账号，默认 ETF88888
-  BARK_KEY    Bark 设备 key（不填则不发 Bark）
-  NTFY_TOPIC  ntfy topic（不填则不发 ntfy）
+  SERVERCHAN_SENDKEY  Server酱 SendKey（不填则不推送）
   DRY_RUN     1 = 只打印不推送
   LOOKBACK_HOURS 首次基线后，只推最近 N 小时内发布的版本，默认 48
 """
@@ -29,7 +28,6 @@ from urllib.parse import quote
 import requests
 
 GH_USER = os.environ.get("GH_USER", "ETF88888").strip()
-BARK_KEY = os.environ.get("BARK_KEY", "").strip()
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 SERVERCHAN_KEY = os.environ.get("SERVERCHAN_SENDKEY", "").strip()
 DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
@@ -158,30 +156,6 @@ def latest_release(session, owner, name, etag):
     }
 
 
-def push_bark(title, body, url="", group="github-release", icon=""):
-    if not BARK_KEY:
-        return
-    data = {
-        "title": title,
-        "body": body,
-        "group": group or "github-release",
-        "level": "active",
-        "sound": "bell",
-        "icon": icon or "https://github.githubassets.com/favicons/favicon.png",
-    }
-    if url:
-        data["url"] = url
-    try:
-        r = requests.post(
-            "https://api.day.app/%s" % quote(BARK_KEY, safe=""),
-            json=data,
-            timeout=TIMEOUT,
-        )
-        log("Bark:", r.status_code, r.text[:120])
-    except Exception as e:
-        log("Bark 失败:", e)
-
-
 def push_ntfy(title, body, url=""):
     if not NTFY_TOPIC:
         return
@@ -226,7 +200,7 @@ def push_serverchan(title, desp):
 
 
 def notify_fresh(fresh):
-    """单个版本推一条；多个仓库同时发版合并一条，项目之间空一行；全部列出，不截断；不带链接"""
+    """多个仓库同时发版合并一条，项目之间空一行；全部列出，不截断；正文带 Release 链接"""
     def fmt_time(s):
         try:
             ts = datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
@@ -302,7 +276,6 @@ def notify_fresh(fresh):
     if DRY_RUN:
         log("(DRY_RUN，不实际推送)")
         return 0
-    push_bark(title, body, group="github-release")
     push_ntfy(title, body)
     push_serverchan(title, md_body)
     return 0
@@ -315,7 +288,6 @@ def main():
         log("---- 测试推送 ----")
         log(title)
         log(body)
-        push_bark(title, body)
         push_ntfy(title, body)
         push_serverchan(title, body)
         return 0
