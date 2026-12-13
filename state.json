@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-13T10:00:41Z",
+  "last_check": "2026-12-13T16:00:40Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"b645c79a547d6fa929ffb343dceb4207\"",
+      "etag": "W/\"7eba6d479508b75de5be372e50fa7e58\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,10 +78,10 @@
       "url": "https://github.com/LibreSpark/LibreTV/releases/tag/v2.24.3"
     },
     "LinkPass888/AirBeep": {
-      "etag": "W/\"673133acc2210a16998a4a5a03918370\"",
+      "etag": "W/\"fa87157249d7b0e9d7d0b4298caf4d48\"",
       "id": "tag:github.com,2008:Repository/1408149548/v3.0.5",
       "tag": "AirBeep v3.0.5",
-      "updated": "2026-12-12T16:11:47Z",
+      "updated": "2026-12-13T15:25:36Z",
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.5"
     },
     "MetaCubeX/ClashMetaForAndroid": {
@@ -197,7 +197,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"195030cd41032bf75dce528d0b6f315d\"",
+      "etag": "W/\"125984494c0ed411658b0107ecba5f57\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -225,11 +225,11 @@
       "url": "https://github.com/huami1314/DYYY/releases/tag/v3.0"
     },
     "huami1314/Facet": {
-      "etag": "W/\"57478af5810684c08ea9940b6535d3b4\"",
-      "id": "tag:github.com,2008:Repository/1493835409/v0.1.8",
-      "tag": "Facet v0.1.8",
-      "updated": "2026-12-12T18:53:32Z",
-      "url": "https://github.com/huami1314/Facet/releases/tag/v0.1.8"
+      "etag": "W/\"608b69527927fd8fbc49c3308be10d49\"",
+      "id": "tag:github.com,2008:Repository/1493835409/v0.1.10",
+      "tag": "Facet v0.1.10",
+      "updated": "2026-12-13T14:11:16Z",
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.1.10"
     },
     "huami1314/GestaltX": {
       "etag": "W/\"b953ab0c600157ea43c0127adb2b9c5c\"",
@@ -246,7 +246,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"7de15a47cf7c174526e6dbe6fa690e05\"",
+      "etag": "W/\"348d7491963c3375cf8de1a77da406e9\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -295,11 +295,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"064caaffb336857e7bf679a9d9be1d86\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.63",
-      "tag": "Worse Query Files 0.9.63",
-      "updated": "2026-12-12T20:11:37Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63"
+      "etag": "W/\"80254acf1deaa4140cc2d3b2a987c9cd\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.70",
+      "tag": "Worse Query Files 0.9.70",
+      "updated": "2026-12-13T15:49:44Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -330,7 +330,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"ffc20dea09caa6b19c82e6c4725328af\"",
+      "etag": "W/\"4df0075e16965ecb6d10e85705823b7c\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -357,18 +357,18 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0-beta3"
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"762f8dc51139920c6f31c4493a9f5cd3\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.2.3-build251",
-      "tag": "ALink Apps+ 1.2.3 (251)",
-      "updated": "2026-12-13T05:56:12Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.3-build251"
+      "etag": "W/\"59697141a11424afb6be5684dedc634c\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.2.4-build252",
+      "tag": "ALink Apps+ 1.2.4 (252)",
+      "updated": "2026-12-13T15:51:51Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.4-build252"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"9aac90bfbccb83782d0e8df1717cf704\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.28",
-      "tag": "Aerial 2.28",
-      "updated": "2026-12-10T11:08:22Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.28"
+      "etag": "W/\"396ed987e7ea1caf9c0cc1472c669c70\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.29",
+      "tag": "Aerial 2.29",
+      "updated": "2026-12-13T11:40:58Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.29"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
@@ -406,11 +406,11 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"9266c59a055ca63ba720f8aa93b745d6\"",
-      "id": "tag:github.com,2008:Repository/1489890511/v0.6",
-      "tag": "iDroid 0.6",
-      "updated": "2026-12-12T13:22:45Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/v0.6"
+      "etag": "W/\"3c00bbe9b1dda7a5b79511e6b46dafb5\"",
+      "id": "tag:github.com,2008:Repository/1489890511/v0.7.1",
+      "tag": "iDroid 0.7.1",
+      "updated": "2026-12-13T14:25:48Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/v0.7.1"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"a4ec9c8e86b31d725f8c94e718f68cd7\"",
@@ -418,6 +418,13 @@
       "tag": "v1.3.4",
       "updated": "2026-11-13T11:44:07Z",
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
+    },
+    "twobirdsfly/Hentai-Park": {
+      "etag": "W/\"dcf00648cc9aeac31ea7be5980577d17\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.16.1",
+      "tag": "HentaiPark v0.16.1",
+      "updated": "2026-12-08T15:43:31Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.16.1"
     },
     "twoyi/twoyi": {
       "etag": "W/\"b8818770dcef58d1b10dd07cc5b895f0\"",
