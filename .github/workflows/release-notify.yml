@@ -39,6 +39,7 @@ jobs:
           GH_USER: ETF88888
           BARK_KEY: ${{ secrets.BARK_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
           TEST_PUSH: ${{ inputs.test_push && '1' || '' }}
           ROUNDS: ${{ inputs.rounds || '1' }}
         run: |
