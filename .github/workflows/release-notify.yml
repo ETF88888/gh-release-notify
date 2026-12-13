@@ -8,7 +8,7 @@ on:
         type: string
         default: "1"
       test_push:
-        description: "发一条测试推送（验证 Actions 到 Bark 的链路）"
+        description: "发一条测试推送（验证 Actions 到 Server酱 的链路）"
         type: boolean
         default: false
 
@@ -37,7 +37,6 @@ jobs:
         env:
           TZ: Asia/Shanghai
           GH_USER: ETF88888
-          BARK_KEY: ${{ secrets.BARK_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
           TEST_PUSH: ${{ inputs.test_push && '1' || '' }}
