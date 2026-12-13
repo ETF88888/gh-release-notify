@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-12T16:00:37Z",
+  "last_check": "2026-12-13T00:00:32Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"efce92a2ea81f112d212cfc8e43c3ec7\"",
+      "etag": "W/\"09da633e7ac5c0edb6e780f89680590a\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -71,11 +71,11 @@
       "url": "https://github.com/LibreSpark/LibreTV/releases/tag/v2.24.3"
     },
     "LinkPass888/AirBeep": {
-      "etag": "W/\"3ad767f092dc18794903b1735d732223\"",
-      "id": "tag:github.com,2008:Repository/1408149548/v3.0.4",
-      "tag": "AirBeep v3.0.4",
-      "updated": "2026-12-12T12:27:35Z",
-      "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.4"
+      "etag": "W/\"673133acc2210a16998a4a5a03918370\"",
+      "id": "tag:github.com,2008:Repository/1408149548/v3.0.5",
+      "tag": "AirBeep v3.0.5",
+      "updated": "2026-12-12T16:11:47Z",
+      "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.5"
     },
     "Nwflower/Reims-Go": {
       "etag": "W/\"c67e124bbf10a428bdb8e95a307debe4\"",
@@ -127,10 +127,11 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "Wow-CaiCai/Coda": {
-      "etag": "W/\"06e336efbd4d082f973d1125839ddf44\"",
-      "tag": "Coda 0.1.5",
-      "updated": "2026-12-05T12:33:57Z",
-      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
+      "etag": "W/\"43599343186ba614b961662ee287c437\"",
+      "id": "tag:github.com,2008:Repository/1452639329/v0.1.6",
+      "tag": "Coda 0.1.6",
+      "updated": "2026-12-12T19:46:02Z",
+      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.6"
     },
     "Yu9191/wloc": {
       "etag": "W/\"fb928486401c5b7476edd789f19352c7\"",
@@ -175,7 +176,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"927e4d34920550fe0a9ae972ce283bc0\"",
+      "etag": "W/\"c13cceb58ff8a3310b02252302eab159\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -203,11 +204,11 @@
       "url": "https://github.com/huami1314/DYYY/releases/tag/v3.0"
     },
     "huami1314/Facet": {
-      "etag": "W/\"1ea6ceef4dfb947b0ba074036e9ced46\"",
-      "id": "tag:github.com,2008:Repository/1493835409/v0.1.7",
-      "tag": "Facet v0.1.7",
-      "updated": "2026-12-12T14:17:08Z",
-      "url": "https://github.com/huami1314/Facet/releases/tag/v0.1.7"
+      "etag": "W/\"57478af5810684c08ea9940b6535d3b4\"",
+      "id": "tag:github.com,2008:Repository/1493835409/v0.1.8",
+      "tag": "Facet v0.1.8",
+      "updated": "2026-12-12T18:53:32Z",
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.1.8"
     },
     "huami1314/GestaltX": {
       "etag": "W/\"b953ab0c600157ea43c0127adb2b9c5c\"",
@@ -224,7 +225,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"2e9ec4256058cd24bd0d90d2bb7ca2af\"",
+      "etag": "W/\"06605412af72b8cbc426c70014155f3b\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -273,11 +274,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"63a9f5bc5b98216edb838ae7832a67a9\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.61",
-      "tag": "Worse Query Files 0.9.61",
-      "updated": "2026-12-12T15:02:23Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.61"
+      "etag": "W/\"064caaffb336857e7bf679a9d9be1d86\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.63",
+      "tag": "Worse Query Files 0.9.63",
+      "updated": "2026-12-12T20:11:37Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -308,10 +309,24 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"5c0dd7d2753723d6d488e84eb07103c7\"",
+      "etag": "W/\"33beacafa4b1724f6b179adfc71504b8\"",
       "tag": "",
       "updated": "",
       "url": ""
+    },
+    "mytv-android/mytv-android": {
+      "etag": "W/\"e6d1925c132749ff1ed1c2abff6fe6c4\"",
+      "id": "tag:github.com,2008:Repository/935880908/V3.0.0.253",
+      "tag": "V3.0.0.253 开发版本",
+      "updated": "2026-12-12T02:14:26Z",
+      "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.0.0.253"
+    },
+    "pangtugg/easytv-partner": {
+      "etag": "W/\"58b9ef81b5fdddab4380e2b02eeae47c\"",
+      "id": "tag:github.com,2008:Repository/1427524777/89",
+      "tag": "易用TV助手 1.5.7",
+      "updated": "2026-12-09T07:27:11Z",
+      "url": "https://github.com/pangtugg/easytv-partner/releases/tag/89"
     },
     "pcccccc/AngelLive": {
       "etag": "W/\"1dbc2e39b62fbe68c62666cbd35f0c8c\"",
