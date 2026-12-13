@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-13T00:00:32Z",
+  "last_check": "2026-12-13T04:00:33Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"09da633e7ac5c0edb6e780f89680590a\"",
+      "etag": "W/\"19950b74e1679f297fd7f1f5ef7ba7ee\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -176,7 +176,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"c13cceb58ff8a3310b02252302eab159\"",
+      "etag": "W/\"5a1813af9411020fed1ecbdb93b135dc\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -225,7 +225,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"06605412af72b8cbc426c70014155f3b\"",
+      "etag": "W/\"86288015c74072a8c7c78096715321f3\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -309,17 +309,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"33beacafa4b1724f6b179adfc71504b8\"",
+      "etag": "W/\"310f1ef4f828ccb7a8a03b62ec46467d\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "mytv-android/mytv-android": {
-      "etag": "W/\"e6d1925c132749ff1ed1c2abff6fe6c4\"",
-      "id": "tag:github.com,2008:Repository/935880908/V3.0.0.253",
-      "tag": "V3.0.0.253 开发版本",
-      "updated": "2026-12-12T02:14:26Z",
-      "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.0.0.253"
+      "etag": "W/\"a8c6dfe730568cfcd093cc6a9571d0d6\"",
+      "id": "tag:github.com,2008:Repository/935880908/V3.1.0.254",
+      "tag": "V3.1.0.254 预览版本",
+      "updated": "2026-12-13T02:38:47Z",
+      "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.254"
     },
     "pangtugg/easytv-partner": {
       "etag": "W/\"58b9ef81b5fdddab4380e2b02eeae47c\"",
@@ -336,11 +336,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0-beta3"
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"55c8ee8f5921915de7987dd806ee0ff1\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.2.2-build248",
-      "tag": "ALink Apps+ 1.2.2 (248)",
-      "updated": "2026-12-11T15:53:11Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.2-build248"
+      "etag": "W/\"dc1ad42c31f8a9f9da8a70b5493c0e03\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.2.3-build250",
+      "tag": "ALink Apps+ 1.2.3 (250)",
+      "updated": "2026-12-13T03:37:45Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.3-build250"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"9aac90bfbccb83782d0e8df1717cf704\"",
@@ -378,10 +378,10 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.22"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"a91287c1ab9e92a0b8f58c2b1c443eee\"",
+      "etag": "W/\"07a7f68b5d8153341eac99ef0758b647\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-12-12T02:51:08Z",
+      "updated": "2026-12-13T01:25:46Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
