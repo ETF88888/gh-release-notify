@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-14T16:00:42Z",
+  "last_check": "2026-12-14T22:00:45Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"1f2c99c764528718d5968897f308aff1\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.5-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"c997836ae1a1dcf3b54e47a3a1d6409b\"",
+      "etag": "W/\"3a7b9b7afac83dac04b01ca6747ae743\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -22,11 +22,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"16b5fe0509b249ea9b7988b6b220c14c\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v2.3.0",
-      "tag": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义",
-      "updated": "2026-12-10T19:23:09Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.3.0"
+      "etag": "W/\"76d15f7d96cbc960a776c215097db06b\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v3.0.2",
+      "tag": "抖多 3.0.2 · 灵动岛进度圈",
+      "updated": "2026-12-14T19:19:30Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.2"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -211,7 +211,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"e0b5883b0daff69132a11ba9e30e6731\"",
+      "etag": "W/\"8236f6a70ad225bb052d2260ad8a2bef\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -260,7 +260,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"d7da481ce6009cd6168316dbc16fdcdb\"",
+      "etag": "W/\"2e739274438c63048efacfcb449e91ad\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -344,7 +344,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"79f0314858a0911c2d8bfc900b026052\"",
+      "etag": "W/\"ac41a957cf7f54a0a63a781b114ce9ee\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -364,18 +364,18 @@
       "url": "https://github.com/pangtugg/easytv-partner/releases/tag/89"
     },
     "pcccccc/AngelLive": {
-      "etag": "W/\"072c0c9a619fe71aa9f6a6ad3cf3b0b8\"",
-      "id": "tag:github.com,2008:Repository/661651510/v2.4.0-beta4",
-      "tag": "Angel Live 2.4.0 Beta 4 (Build 36)",
-      "updated": "2026-12-14T04:02:29Z",
-      "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0-beta4"
+      "etag": "W/\"bc5389d8d08f76447508d05a5ce6a6a1\"",
+      "id": "tag:github.com,2008:Repository/661651510/v2.4.0",
+      "tag": "Angel Live 2.4.0 (Build 38)",
+      "updated": "2026-12-14T16:18:45Z",
+      "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0"
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"59697141a11424afb6be5684dedc634c\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.2.4-build252",
-      "tag": "ALink Apps+ 1.2.4 (252)",
-      "updated": "2026-12-13T15:51:51Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.4-build252"
+      "etag": "W/\"52c88ebf26b410200812d9a25b3c9b8f\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.2.5-build253",
+      "tag": "ALink Apps+ 1.2.5 (253)",
+      "updated": "2026-12-14T16:09:04Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.5-build253"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"396ed987e7ea1caf9c0cc1472c669c70\"",
@@ -420,7 +420,7 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"43067e8471e79c2152514769e038e323\"",
+      "etag": "W/\"a0944c48aabc2b6a8c2113b7232de9d4\"",
       "id": "tag:github.com,2008:Repository/1489890511/v0.8",
       "tag": "iDroid 0.8",
       "updated": "2026-12-14T10:24:39Z",
