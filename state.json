@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-14T22:00:45Z",
+  "last_check": "2026-12-15T04:00:43Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"1f2c99c764528718d5968897f308aff1\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.5-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"3a7b9b7afac83dac04b01ca6747ae743\"",
+      "etag": "W/\"f1f736ee7c2c82e0488dcbc2228dfd89\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -85,11 +85,11 @@
       "url": "https://github.com/LibreSpark/LibreTV/releases/tag/v2.24.3"
     },
     "LinkPass888/AirBeep": {
-      "etag": "W/\"fba502d548586e7dd59f5dc34c0f84f1\"",
-      "id": "tag:github.com,2008:Repository/1408149548/v3.0.7",
-      "tag": "AirBeep v3.0.7",
-      "updated": "2026-12-14T07:31:27Z",
-      "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.7"
+      "etag": "W/\"715e32a5df9a2cc50d5588a55fd74c10\"",
+      "id": "tag:github.com,2008:Repository/1408149548/v3.0.8",
+      "tag": "AirBeep v3.0.8",
+      "updated": "2026-12-15T01:38:34Z",
+      "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.8"
     },
     "MchinaMd57764/version-safe-erase": {
       "etag": "W/\"28f8fbcb1328613153b3640a42da48f4\"",
@@ -211,7 +211,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"8236f6a70ad225bb052d2260ad8a2bef\"",
+      "etag": "W/\"863b7796f4ea8b64df18eb212bf846c1\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -260,7 +260,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"2e739274438c63048efacfcb449e91ad\"",
+      "etag": "W/\"9229862faf77d7033a393f66fc675d18\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
       "tag": "v0.10.1",
       "updated": "2026-11-25T07:00:41Z",
@@ -281,11 +281,11 @@
       "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.3"
     },
     "imxieyi/Kernarium": {
-      "etag": "W/\"aa636770dcf2517b6ef922bd1f1adb23\"",
-      "id": "tag:github.com,2008:Repository/1449421218/andarium-1.2",
-      "tag": "Andarium 1.2 IPA + Prebuilts",
-      "updated": "2026-12-01T15:01:20Z",
-      "url": "https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.2"
+      "etag": "W/\"f828ea2bdc852284a8e2809ca48a1fba\"",
+      "id": "tag:github.com,2008:Repository/1449421218/andarium-1.3",
+      "tag": "Andarium 1.3 IPA + Prebuilts",
+      "updated": "2026-12-15T00:13:32Z",
+      "url": "https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.3"
     },
     "infinityf4p/TiebaPure-iOS": {
       "etag": "W/\"e309b3eb49c1cff7be913ea3b1d425de\"",
@@ -344,7 +344,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"ac41a957cf7f54a0a63a781b114ce9ee\"",
+      "etag": "W/\"8eb4d354fd591555742161bf9cc06029\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -420,11 +420,11 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"a0944c48aabc2b6a8c2113b7232de9d4\"",
-      "id": "tag:github.com,2008:Repository/1489890511/v0.8",
-      "tag": "iDroid 0.8",
-      "updated": "2026-12-14T10:24:39Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/v0.8"
+      "etag": "W/\"022364f6869608cf675814fee6306dd7\"",
+      "id": "tag:github.com,2008:Repository/1489890511/beta",
+      "tag": "iDroid beta 0.8-115-g9d2171f",
+      "updated": "2026-12-15T03:59:28Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"a4ec9c8e86b31d725f8c94e718f68cd7\"",
@@ -434,11 +434,11 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"2838ae4cc1a5a660517d180ed1e1e734\"",
-      "id": "tag:github.com,2008:Repository/1413906275/v0.17.0",
-      "tag": "HentaiPark v0.17.0",
-      "updated": "2026-12-14T12:56:02Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.0"
+      "etag": "W/\"af6622975b090f4c36fc01d9325e241a\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.17.1",
+      "tag": "v0.17.1",
+      "updated": "2026-12-15T01:39:55Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1"
     },
     "twoyi/twoyi": {
       "etag": "W/\"b8818770dcef58d1b10dd07cc5b895f0\"",
