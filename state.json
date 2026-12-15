@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-15T04:00:43Z",
+  "last_check": "2026-12-15T10:01:54Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"1f2c99c764528718d5968897f308aff1\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.5-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"f1f736ee7c2c82e0488dcbc2228dfd89\"",
+      "etag": "W/\"bbf33ca96a8d576c352c765eaba49cd2\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -22,11 +22,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"76d15f7d96cbc960a776c215097db06b\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v3.0.2",
-      "tag": "抖多 3.0.2 · 灵动岛进度圈",
-      "updated": "2026-12-14T19:19:30Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.2"
+      "etag": "W/\"721f4be734e50f4d1039382db7f5ed77\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v3.0.3",
+      "tag": "DouDuo 3.0.3",
+      "updated": "2026-12-15T07:56:48Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.3"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -64,11 +64,11 @@
       "url": "https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003"
     },
     "Kianuni/Erosion-CN": {
-      "etag": "W/\"3ab9e583b0d76da46f7317946459e6c2\"",
-      "id": "tag:github.com,2008:Repository/1452123445/v1.0.9",
-      "tag": "Erosion-CN v1.0.9 (Build 34)",
-      "updated": "2026-12-12T13:21:44Z",
-      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9"
+      "etag": "W/\"34936deae5f7d2d817e2f44127983a3f\"",
+      "id": "tag:github.com,2008:Repository/1452123445/v1.0.10",
+      "tag": "Erosion-CN v1.0.10 (Build 35)",
+      "updated": "2026-12-15T08:44:23Z",
+      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.10"
     },
     "Kianuni/WQGuard": {
       "etag": "W/\"07b2cb0542e63218e84ffc0a62c1df37\"",
@@ -90,6 +90,13 @@
       "tag": "AirBeep v3.0.8",
       "updated": "2026-12-15T01:38:34Z",
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.8"
+    },
+    "LinkPass888/LiveContainer": {
+      "etag": "W/\"6f160caf8e100bf8129385a91d623d28\"",
+      "id": "tag:github.com,2008:Repository/1496078980/v1.0.0",
+      "tag": "LiveContainer 1.0.0",
+      "updated": "2026-12-15T07:49:07Z",
+      "url": "https://github.com/LinkPass888/LiveContainer/releases/tag/v1.0.0"
     },
     "MchinaMd57764/version-safe-erase": {
       "etag": "W/\"28f8fbcb1328613153b3640a42da48f4\"",
@@ -161,13 +168,6 @@
       "updated": "2026-12-14T04:15:17Z",
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7"
     },
-    "Yu9191/wloc": {
-      "etag": "W/\"fb928486401c5b7476edd789f19352c7\"",
-      "id": "tag:github.com,2008:Repository/1278830624/v1.1.0",
-      "tag": "v1.1.0",
-      "updated": "2026-08-08T13:49:42Z",
-      "url": "https://github.com/Yu9191/wloc/releases/tag/v1.1.0"
-    },
     "ZhuLinsen/daily_stock_analysis": {
       "etag": "W/\"81eea636c5493ba6e5dbd55a64230c2d\"",
       "id": "tag:github.com,2008:Repository/1131513930/v3.36.0",
@@ -211,7 +211,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"863b7796f4ea8b64df18eb212bf846c1\"",
+      "etag": "W/\"673f8c70a37c7eeaa0b3fe80143c3c0d\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -260,11 +260,11 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"9229862faf77d7033a393f66fc675d18\"",
-      "id": "tag:github.com,2008:Repository/1173187102/v0.10.1",
-      "tag": "v0.10.1",
-      "updated": "2026-11-25T07:00:41Z",
-      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
+      "etag": "W/\"cbe3c095daf994b83479dd8bbc73e85b\"",
+      "id": "tag:github.com,2008:Repository/1173187102/v0.10.2",
+      "tag": "v0.10.2",
+      "updated": "2026-12-15T09:47:58Z",
+      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.2"
     },
     "iiranlin/CatLoc": {
       "etag": "W/\"342e657ec10112ace6851bc91a806aa3\"",
@@ -293,13 +293,6 @@
       "tag": "TiebaPure-iOS v1.4.15",
       "updated": "2026-10-10T06:07:37Z",
       "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.4.15"
-    },
-    "ios151/Scripting": {
-      "etag": "W/\"0e4f04d47c97986c8a214595635511bd\"",
-      "id": "tag:github.com,2008:Repository/1420185699/v2.7.5",
-      "tag": "WLOC 虚拟定位 2.7.5",
-      "updated": "2026-10-17T07:24:23Z",
-      "url": "https://github.com/ios151/Scripting/releases/tag/v2.7.5"
     },
     "jayjd/HuYaTv": {
       "etag": "W/\"ae742adccfac863ca6563207f2701979\"",
@@ -344,7 +337,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"8eb4d354fd591555742161bf9cc06029\"",
+      "etag": "W/\"313e01f2ced16c764504f2b6951762b5\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -378,11 +371,11 @@
       "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.5-build253"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"396ed987e7ea1caf9c0cc1472c669c70\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.29",
-      "tag": "Aerial 2.29",
-      "updated": "2026-12-13T11:40:58Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.29"
+      "etag": "W/\"d778979b0572d67839012b04ca8089c0\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.31",
+      "tag": "Aerial 2.31",
+      "updated": "2026-12-15T09:30:41Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.31"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
@@ -399,11 +392,11 @@
       "url": "https://github.com/shihabal3amri/DiPlay/releases/tag/v0.2.22"
     },
     "shy3130/tick-stock-panel": {
-      "etag": "W/\"1925436880ebeeaed72001e23cfda5ec\"",
-      "id": "tag:github.com,2008:Repository/1273015953/v0.5.1",
-      "tag": "v0.5.1",
-      "updated": "2026-12-13T08:18:32Z",
-      "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.5.1"
+      "etag": "W/\"a583e40698688261b7044b230732ddf2\"",
+      "id": "tag:github.com,2008:Repository/1273015953/v0.5.2",
+      "tag": "v0.5.2",
+      "updated": "2026-12-15T08:28:16Z",
+      "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.5.2"
     },
     "simonlin1212/TradingAgents-astock": {
       "etag": "W/\"d84bd245811e1eaee8f0bfcd612b5538\"",
@@ -420,10 +413,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"022364f6869608cf675814fee6306dd7\"",
+      "etag": "W/\"6298eca5dce00afe13c0f7ac45a48080\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.8-115-g9d2171f",
-      "updated": "2026-12-15T03:59:28Z",
+      "tag": "iDroid beta 0.8-159-gafb3600",
+      "updated": "2026-12-15T09:54:20Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
@@ -434,10 +427,10 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"af6622975b090f4c36fc01d9325e241a\"",
+      "etag": "W/\"ffcf7e9e28ed97e79efd8a273ff6b78a\"",
       "id": "tag:github.com,2008:Repository/1413906275/v0.17.1",
-      "tag": "v0.17.1",
-      "updated": "2026-12-15T01:39:55Z",
+      "tag": "HentaiPark v0.17.1",
+      "updated": "2026-12-15T05:45:09Z",
       "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1"
     },
     "twoyi/twoyi": {
