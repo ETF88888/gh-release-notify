@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-15T16:00:49Z",
+  "last_check": "2026-12-15T22:00:39Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"1f2c99c764528718d5968897f308aff1\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.5-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"40b691a6188ad55f78a869cc61259103\"",
+      "etag": "W/\"18b351e7295f13b730fc33519eddbb3c\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -211,7 +211,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"76bb54df76d6bae3a2bed290be52fbe6\"",
+      "etag": "W/\"b6c992b8dda9a3ce399033d4e44efb08\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -260,7 +260,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"10a69e37e684953ea350cf082708ff4d\"",
+      "etag": "W/\"a9775ef7118e621782cdd29707522df7\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.2",
       "tag": "v0.10.2",
       "updated": "2026-12-15T09:47:58Z",
@@ -281,10 +281,10 @@
       "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.3"
     },
     "imxieyi/Kernarium": {
-      "etag": "W/\"f828ea2bdc852284a8e2809ca48a1fba\"",
+      "etag": "W/\"220545b3cab1a42ed7c777de90a39d5f\"",
       "id": "tag:github.com,2008:Repository/1449421218/andarium-1.3",
       "tag": "Andarium 1.3 IPA + Prebuilts",
-      "updated": "2026-12-15T00:13:32Z",
+      "updated": "2026-12-15T16:58:56Z",
       "url": "https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.3"
     },
     "infinityf4p/TiebaPure-iOS": {
@@ -337,7 +337,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"25ae444903e6552b5445f9a0e5c7b47f\"",
+      "etag": "W/\"413dd95476e363691a6e68926e11455d\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -399,7 +399,7 @@
       "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.5.2"
     },
     "simonlin1212/TradingAgents-astock": {
-      "etag": "W/\"d84bd245811e1eaee8f0bfcd612b5538\"",
+      "etag": "W/\"1aefe2a48e794726d06d40c45c965199\"",
       "id": "tag:github.com,2008:Repository/1237174940/v0.5.23",
       "tag": "v0.5.23",
       "updated": "2026-12-14T14:29:29Z",
@@ -413,7 +413,7 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"94f0ff8c6ee6f7a79b25bd31cee02cf3\"",
+      "etag": "W/\"6bf18cfe785dbbafb3f83dab358469ec\"",
       "id": "tag:github.com,2008:Repository/1489890511/v0.9",
       "tag": "iDroid 0.9",
       "updated": "2026-12-15T12:51:34Z",
