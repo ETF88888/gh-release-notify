@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T16:03:14Z",
+  "last_check": "2026-12-16T22:00:49Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"21058f80287cf37ca6d2c48f8634e090\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.6-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"da01f9ad8a5c4266fb8b12d06f5f10e6\"",
+      "etag": "W/\"6fab00105965867f78346c55cdd92daa\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -211,7 +211,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"b96626bc7e81c23278c1ad3df314d74b\"",
+      "etag": "W/\"60a97349fbd47aa7a1c8055da85033ee\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -260,7 +260,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"b53b86ed8c71860eff6e16ef98ebd785\"",
+      "etag": "W/\"f78f7fd3954853a0b53fc47bf16c919a\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -302,7 +302,7 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"0fca15aa1e9315373fa28d442eb5e28b\"",
+      "etag": "W/\"e84863e82466590850d8a0f8040296ed\"",
       "id": "tag:github.com,2008:Repository/1451419767/v0.9.73",
       "tag": "Worse Query Files 0.9.73",
       "updated": "2026-12-16T11:50:24Z",
@@ -336,7 +336,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"a5b211d15c5312a0fd46b6a3a12a92d8\"",
+      "etag": "W/\"7a60f86646d12aa74b242d48ecb496a6\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -363,11 +363,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0"
     },
     "pcgger/alink-apps-plus": {
-      "etag": "W/\"52c88ebf26b410200812d9a25b3c9b8f\"",
-      "id": "tag:github.com,2008:Repository/1485265046/v1.2.5-build253",
-      "tag": "ALink Apps+ 1.2.5 (253)",
-      "updated": "2026-12-14T16:09:04Z",
-      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.5-build253"
+      "etag": "W/\"1b9647a8a59e353e6d099b3253d86cfb\"",
+      "id": "tag:github.com,2008:Repository/1485265046/v1.2.6-build255",
+      "tag": "ALink Apps+ 1.2.6 (255)",
+      "updated": "2026-12-16T17:53:39Z",
+      "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.6-build255"
     },
     "pengchujin/aerial-tv": {
       "etag": "W/\"5722939c2c35e6b6ccb2f231dce17cef\"",
@@ -411,10 +411,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"53e661bc9cca67ff145635d395217501\"",
+      "etag": "W/\"253f51ca6a57045c4ddd752f596008ba\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.9-86-gb8ea481",
-      "updated": "2026-12-16T09:54:22Z",
+      "tag": "iDroid beta 0.9-102-gb085237",
+      "updated": "2026-12-16T21:26:37Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
