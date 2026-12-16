@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T10:04:54Z",
+  "last_check": "2026-12-16T16:03:14Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"21058f80287cf37ca6d2c48f8634e090\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.6-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"cdc00b292e5a87ca6a5626d9d8ec486b\"",
+      "etag": "W/\"da01f9ad8a5c4266fb8b12d06f5f10e6\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -113,11 +113,11 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"8c3df95403e70579d905ce635343950e\"",
-      "id": "tag:github.com,2008:Repository/1475466497/v0.3.1-alpha.2",
-      "tag": "Reims-Go v0.3.1-alpha.2 (Alpha)",
-      "updated": "2026-12-14T06:15:31Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.1-alpha.2"
+      "etag": "W/\"7c0bfe87abac3fa02106e10792dee805\"",
+      "id": "tag:github.com,2008:Repository/1475466497/dev",
+      "tag": "Reims-Go Dev (v0.3.1-dev-b3429dc)",
+      "updated": "2026-12-16T15:25:28Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
     },
     "PIE-xu/WCDuoGlass": {
       "etag": "W/\"e08a65751364e8e64658bb5169a25f8e\"",
@@ -211,7 +211,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"df918a8549f1e7788a9116cb8f625e98\"",
+      "etag": "W/\"b96626bc7e81c23278c1ad3df314d74b\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -260,11 +260,11 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"bfd9ec3be1535fa658b6302785269dd7\"",
-      "id": "tag:github.com,2008:Repository/1173187102/v0.10.2",
-      "tag": "v0.10.2",
-      "updated": "2026-12-16T03:43:32Z",
-      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.2"
+      "etag": "W/\"b53b86ed8c71860eff6e16ef98ebd785\"",
+      "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
+      "tag": "v0.10.3",
+      "updated": "2026-12-16T15:01:43Z",
+      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.3"
     },
     "iiranlin/CatLoc": {
       "etag": "W/\"342e657ec10112ace6851bc91a806aa3\"",
@@ -302,11 +302,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"20aaa8cc8f7f0639395d1d1763ccb9e2\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.72",
-      "tag": "Worse Query Files 0.9.72",
-      "updated": "2026-12-14T12:59:46Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.72"
+      "etag": "W/\"0fca15aa1e9315373fa28d442eb5e28b\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.73",
+      "tag": "Worse Query Files 0.9.73",
+      "updated": "2026-12-16T11:50:24Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.73"
     },
     "liuchuancong/pure_live": {
       "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
@@ -336,7 +336,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"829ccc51be81b7eacad908c7d2a092c6\"",
+      "etag": "W/\"a5b211d15c5312a0fd46b6a3a12a92d8\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -370,11 +370,11 @@
       "url": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.2.5-build253"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"d778979b0572d67839012b04ca8089c0\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.31",
-      "tag": "Aerial 2.31",
-      "updated": "2026-12-15T09:30:41Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.31"
+      "etag": "W/\"5722939c2c35e6b6ccb2f231dce17cef\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.32",
+      "tag": "Aerial 2.32",
+      "updated": "2026-12-16T14:17:57Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.32"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
@@ -425,11 +425,11 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"ba93e7244a7a9b58a84472f2b10bbad1\"",
-      "id": "tag:github.com,2008:Repository/1413906275/v0.17.1",
-      "tag": "HentaiPark v0.17.1",
-      "updated": "2026-12-15T12:53:14Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1"
+      "etag": "W/\"07c60afe70d0e4b17ca678be8e6eef3b\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.17.2",
+      "tag": "HentaiPark v0.17.2",
+      "updated": "2026-12-16T10:14:06Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.2"
     },
     "twoyi/twoyi": {
       "etag": "W/\"b8818770dcef58d1b10dd07cc5b895f0\"",
