@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T22:00:49Z",
+  "last_check": "2026-12-17T04:00:45Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"21058f80287cf37ca6d2c48f8634e090\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.6-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"6fab00105965867f78346c55cdd92daa\"",
+      "etag": "W/\"01bfbf2176a80b0be82258de321049c4\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -92,11 +92,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.8"
     },
     "LinkPass888/LiveContainer": {
-      "etag": "W/\"25808ea5d8404a46ea7c57f255f62e45\"",
-      "id": "tag:github.com,2008:Repository/1496078980/v1.0.1",
-      "tag": "LiveContainer 1.0.1",
-      "updated": "2026-12-15T10:03:41Z",
-      "url": "https://github.com/LinkPass888/LiveContainer/releases/tag/v1.0.1"
+      "etag": "W/\"415cbaab13752c97634a51ab57fb4fdd\"",
+      "id": "tag:github.com,2008:Repository/1496078980/v1.0.2",
+      "tag": "LiveContainer 1.0.2",
+      "updated": "2026-12-17T02:03:32Z",
+      "url": "https://github.com/LinkPass888/LiveContainer/releases/tag/v1.0.2"
     },
     "MchinaMd57764/version-safe-erase": {
       "etag": "W/\"28f8fbcb1328613153b3640a42da48f4\"",
@@ -113,11 +113,11 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"7c0bfe87abac3fa02106e10792dee805\"",
-      "id": "tag:github.com,2008:Repository/1475466497/dev",
-      "tag": "Reims-Go Dev (v0.3.1-dev-b3429dc)",
-      "updated": "2026-12-16T15:25:28Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
+      "etag": "W/\"c5e6f0148615e2c0255014d1964e499a\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.3.1-alpha.3",
+      "tag": "v0.3.1-alpha.3",
+      "updated": "2026-12-16T15:25:34Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.1-alpha.3"
     },
     "PIE-xu/WCDuoGlass": {
       "etag": "W/\"e08a65751364e8e64658bb5169a25f8e\"",
@@ -211,7 +211,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"60a97349fbd47aa7a1c8055da85033ee\"",
+      "etag": "W/\"72aec93d8f59ed2daacfeb4f184216c1\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -260,7 +260,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"f78f7fd3954853a0b53fc47bf16c919a\"",
+      "etag": "W/\"3f7eeb228d56ef88798e8a28a851ed29\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -336,17 +336,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"7a60f86646d12aa74b242d48ecb496a6\"",
+      "etag": "W/\"1d3ca58c1227479d678b39ed8bb9618a\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "mytv-android/mytv-android": {
-      "etag": "W/\"a6fb0c8a6f429e9aea88fdf8cc514378\"",
-      "id": "tag:github.com,2008:Repository/935880908/V3.1.0.254",
-      "tag": "V3.1.0.254 预览版本",
-      "updated": "2026-12-13T05:01:53Z",
-      "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.254"
+      "etag": "W/\"5c19e69b52e36bb288b8181c54199cb5\"",
+      "id": "tag:github.com,2008:Repository/935880908/V3.1.0.255",
+      "tag": "V3.1.0.255 预览版本",
+      "updated": "2026-12-17T03:22:22Z",
+      "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.255"
     },
     "pangtugg/easytv-partner": {
       "etag": "W/\"58b9ef81b5fdddab4380e2b02eeae47c\"",
@@ -411,10 +411,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"253f51ca6a57045c4ddd752f596008ba\"",
+      "etag": "W/\"a55019933deae237fbdbeda393566387\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.9-102-gb085237",
-      "updated": "2026-12-16T21:26:37Z",
+      "tag": "iDroid beta 0.9-207-g085f686",
+      "updated": "2026-12-17T03:58:40Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
