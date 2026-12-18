@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-18T10:00:52Z",
+  "last_check": "2026-12-18T16:00:49Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"21058f80287cf37ca6d2c48f8634e090\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.6-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"e7231c7d7d5c6576f48be00c27f5ee19\"",
+      "etag": "W/\"1a08cd456a9f590e109f817191fcbe2b\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -36,11 +36,11 @@
       "url": "https://github.com/Amadeus1P048596/zhihu-plus-plus-swift/releases/tag/v0.3.1"
     },
     "FongMi/Release": {
-      "etag": "W/\"f23ebcfe71da8e3b3c3043b07d69df0b\"",
-      "id": "tag:github.com,2008:Repository/677296170/5.9.5",
-      "tag": "5.9.5",
-      "updated": "2026-12-18T04:39:49Z",
-      "url": "https://github.com/FongMi/Release/releases/tag/5.9.5"
+      "etag": "W/\"a3d2eee74396af1aa30088b5c2b58d7e\"",
+      "id": "tag:github.com,2008:Repository/677296170/5.9.6",
+      "tag": "5.9.6",
+      "updated": "2026-12-18T13:44:19Z",
+      "url": "https://github.com/FongMi/Release/releases/tag/5.9.6"
     },
     "Gathin23/cleanyourtv": {
       "etag": "W/\"9a4035e8a6b5197647ff1926d156eb88\"",
@@ -148,7 +148,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"80e15371cfe61af47ba828d4e08c3851\"",
+      "etag": "W/\"bf8443546524a02e1e401b659b986f66\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -217,7 +217,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"be66a5fea1feafcff20e53e8a9fdced3\"",
+      "etag": "W/\"a7358bb0c73c26855f9f73fb821d7441\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
@@ -273,7 +273,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"b945277c9838dac17e020c1bd3415eb2\"",
+      "etag": "W/\"f9705fc8d7ebc127cb3ff44af78ca5d5\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -315,7 +315,7 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"61714202263a4a39397f479cdf170954\"",
+      "etag": "W/\"1edc65cc2648e1107bdaa3022b27be6c\"",
       "id": "tag:github.com,2008:Repository/1451419767/v0.9.74",
       "tag": "Worse Query Files 0.9.74",
       "updated": "2026-12-17T12:20:40Z",
@@ -349,7 +349,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"c4a84818a34e3c46f217c79f2d054fa0\"",
+      "etag": "W/\"1b1824d7d56b95f825dab3e8fb335a4b\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -362,11 +362,11 @@
       "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.255"
     },
     "pangtugg/easytv-partner": {
-      "etag": "W/\"3d791d217ff06b351079d1b9ef9491e1\"",
-      "id": "tag:github.com,2008:Repository/1427524777/90",
-      "tag": "易用TV助手 1.5.8",
-      "updated": "2026-12-18T09:32:05Z",
-      "url": "https://github.com/pangtugg/easytv-partner/releases/tag/90"
+      "etag": "W/\"2a7be653dbbf1b552c4a820e257d2896\"",
+      "id": "tag:github.com,2008:Repository/1427524777/91",
+      "tag": "v1.5.9",
+      "updated": "2026-12-18T15:30:56Z",
+      "url": "https://github.com/pangtugg/easytv-partner/releases/tag/91"
     },
     "pcccccc/AngelLive": {
       "etag": "W/\"3f7d301e39341e4517a71021ba3b6add\"",
@@ -410,11 +410,11 @@
       "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.5.2"
     },
     "simonlin1212/TradingAgents-astock": {
-      "etag": "W/\"1aefe2a48e794726d06d40c45c965199\"",
-      "id": "tag:github.com,2008:Repository/1237174940/v0.5.23",
-      "tag": "v0.5.23",
-      "updated": "2026-12-14T14:29:29Z",
-      "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.23"
+      "etag": "W/\"d74874cab54865370504d6e34407cb05\"",
+      "id": "tag:github.com,2008:Repository/1237174940/v0.5.24",
+      "tag": "v0.5.24",
+      "updated": "2026-12-18T14:36:17Z",
+      "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.24"
     },
     "sngxpro3/Getipa": {
       "etag": "W/\"4f87a8581fa97ff950a0f7da0a7864d6\"",
@@ -431,10 +431,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"81f3f4bf89011e25f5b40e2f52455b91\"",
+      "etag": "W/\"b11ca333cc212830fafdc189004049f2\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.10-180-g3f05391",
-      "updated": "2026-12-18T09:37:13Z",
+      "tag": "iDroid beta 0.10-193-gab9709a",
+      "updated": "2026-12-18T13:38:21Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
@@ -445,10 +445,10 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"b1102882b29169ada9d4b74bf23188ed\"",
+      "etag": "W/\"2835afc063a2f5a7ffe2249a6c7a0a24\"",
       "id": "tag:github.com,2008:Repository/1413906275/v0.17.4",
-      "tag": "v0.17.4",
-      "updated": "2026-12-18T09:23:41Z",
+      "tag": "HentaiPark v0.17.4",
+      "updated": "2026-12-18T10:06:04Z",
       "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.4"
     },
     "twoyi/twoyi": {
