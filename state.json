@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-19T04:01:09Z",
+  "last_check": "2026-12-19T10:04:26Z",
   "repos": {
     "123huaiyy/LiveContainer-Ultimate": {
       "etag": "W/\"21058f80287cf37ca6d2c48f8634e090\"",
@@ -9,7 +9,7 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.6-ultimate"
     },
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"fe3eaca6cc7bcff3e5d5026e4eaa5f8b\"",
+      "etag": "W/\"685f66e0be61aea19459e0f8aedeb38f\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -22,11 +22,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"05b2c8679471c9988b327346d1a74766\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v3.0.5",
-      "tag": "DouDuo 3.0.5",
-      "updated": "2026-12-18T07:58:08Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.5"
+      "etag": "W/\"ee1ddb2fdb81b210e29cac3d7f747772\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v3.0.6",
+      "tag": "DouDuo 3.0.6",
+      "updated": "2026-12-19T04:23:30Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.6"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -48,13 +48,6 @@
       "tag": "CleanYourTV 3.7: 36 languages and 542 TV models",
       "updated": "2026-12-08T14:46:08Z",
       "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0"
-    },
-    "June6699/dart_simple_live": {
-      "etag": "W/\"012c2778cbdbf21d37dcd92a8e9bed6a\"",
-      "id": "tag:github.com,2008:Repository/1228150420/v1.13.4",
-      "tag": "SimpleLive 1.13.4 正式版",
-      "updated": "2026-11-29T14:13:42Z",
-      "url": "https://github.com/June6699/dart_simple_live/releases/tag/v1.13.4"
     },
     "KaringX/clashmi": {
       "etag": "W/\"60ebf3b1d27b51aee43b855c06a6bf03\"",
@@ -98,13 +91,6 @@
       "updated": "2026-12-19T02:31:19Z",
       "url": "https://github.com/LinkPass888/LiveContainer/releases/tag/v1.0.3"
     },
-    "MchinaMd57764/version-safe-erase": {
-      "etag": "W/\"28f8fbcb1328613153b3640a42da48f4\"",
-      "id": "tag:github.com,2008:Repository/1483284979/v1.0",
-      "tag": "v1.0 — erase in place, keep iOS version",
-      "updated": "2026-12-04T10:10:41Z",
-      "url": "https://github.com/MchinaMd57764/version-safe-erase/releases/tag/v1.0"
-    },
     "MetaCubeX/ClashMetaForAndroid": {
       "etag": "W/\"379d717f1dafeff118497e7d119b1548\"",
       "id": "tag:github.com,2008:Repository/500719319/v2.11.38",
@@ -118,13 +104,6 @@
       "tag": "Reims-Go v0.3.1-alpha.3 (Alpha)",
       "updated": "2026-12-18T20:28:30Z",
       "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.1-alpha.3"
-    },
-    "PIE-xu/WCDuoGlass": {
-      "etag": "W/\"e08a65751364e8e64658bb5169a25f8e\"",
-      "id": "tag:github.com,2008:Repository/1484841136/v1.0.2",
-      "tag": "WCDuoGlass v1.0.2",
-      "updated": "2026-12-07T13:02:01Z",
-      "url": "https://github.com/PIE-xu/WCDuoGlass/releases/tag/v1.0.2"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"ed0461ce2b0b52d947844851e649fabf\"",
@@ -148,7 +127,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"4657f69aaa2ae6ba7e3e447bb233e5a0\"",
+      "etag": "W/\"87880d1fbec6b4d8db85d4ffedb9c91f\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -167,26 +146,12 @@
       "updated": "2026-10-09T07:17:15Z",
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
-    "Wow-CaiCai/Coda": {
-      "etag": "W/\"c204768e806e5fa686524bcd24fb26c2\"",
-      "id": "tag:github.com,2008:Repository/1452639329/v0.1.7",
-      "tag": "Coda 0.1.7",
-      "updated": "2026-12-14T04:15:17Z",
-      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7"
-    },
     "ZhuLinsen/daily_stock_analysis": {
       "etag": "W/\"81eea636c5493ba6e5dbd55a64230c2d\"",
       "id": "tag:github.com,2008:Repository/1131513930/v3.36.0",
       "tag": "v3.36.0",
       "updated": "2026-12-06T15:20:03Z",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.36.0"
-    },
-    "aiyakuaile/easy_tv_live": {
-      "etag": "W/\"782fed14c96c8b0efaf577cc30dcf71c\"",
-      "id": "tag:github.com,2008:Repository/468307627/2.9.9",
-      "tag": "2.9.9",
-      "updated": "2025-10-21T16:37:27Z",
-      "url": "https://github.com/aiyakuaile/easy_tv_live/releases/tag/2.9.9"
     },
     "concord-net/FlClash": {
       "etag": "W/\"dce221f736b3913c46d8c66e17d82e3b\"",
@@ -217,18 +182,18 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"90b0ae417b2fef9b77b3e18cec6a84c2\"",
+      "etag": "W/\"23b90b20b5db05f25a9e6e3e4afaae8d\"",
       "id": "tag:github.com,2008:Repository/984862298/3.5.1",
       "tag": "3.5.1",
       "updated": "2026-11-30T04:29:29Z",
       "url": "https://github.com/game1024/OpenSpeedy/releases/tag/3.5.1"
     },
     "githubdulong/LCUpdateChecker": {
-      "etag": "W/\"9a3123850d687f3e7ae3bd66156a6e45\"",
-      "id": "tag:github.com,2008:Repository/1501538280/v0.7.30",
-      "tag": "v0.7.30",
-      "updated": "2026-12-19T03:29:44Z",
-      "url": "https://github.com/githubdulong/LCUpdateChecker/releases/tag/v0.7.30"
+      "etag": "W/\"35d5e2312c3f285bd6fedfffb8ff32e9\"",
+      "id": "tag:github.com,2008:Repository/1501538280/v0.9.1",
+      "tag": "v0.9.1",
+      "updated": "2026-12-19T09:23:49Z",
+      "url": "https://github.com/githubdulong/LCUpdateChecker/releases/tag/v0.9.1"
     },
     "hmjz100/LinkSwift": {
       "etag": "W/\"79c6a4479a167bcb9ccf89d2c4548412\"",
@@ -243,13 +208,6 @@
       "tag": "WQManager 0.7.1",
       "updated": "2026-12-10T10:02:06Z",
       "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.1"
-    },
-    "huami1314/DYYY": {
-      "etag": "W/\"fea8b365834b70d3be02f5df7493879e\"",
-      "id": "tag:github.com,2008:Repository/868405584/v3.0",
-      "tag": "v3.0",
-      "updated": "2026-11-20T11:54:18Z",
-      "url": "https://github.com/huami1314/DYYY/releases/tag/v3.0"
     },
     "huami1314/Facet": {
       "etag": "W/\"6489404433cee7820b9db366e0a3c12e\"",
@@ -273,7 +231,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"907d55853c8e0f8a28c1414165c1df24\"",
+      "etag": "W/\"942a2f8bbbf0be895ff363a672b08b6c\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -321,13 +279,6 @@
       "updated": "2026-12-18T17:02:04Z",
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75"
     },
-    "liuchuancong/pure_live": {
-      "etag": "W/\"d4dc75d1cd0f3b15fff5029781b887bc\"",
-      "id": "tag:github.com,2008:Repository/672516847/v3.1.19",
-      "tag": "v3.1.19",
-      "updated": "2026-10-10T04:32:55Z",
-      "url": "https://github.com/liuchuancong/pure_live/releases/tag/v3.1.19"
-    },
     "lystv/fmapp": {
       "etag": "W/\"ce65e4ea30c1bc260dd0d014571ffa0c\"",
       "id": "tag:github.com,2008:Repository/738937940/5.2.1-pro",
@@ -349,7 +300,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"65790aa4fccf69d06cd037faf45ae298\"",
+      "etag": "W/\"0482528e2fa2c22c6396be152339f6ca\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -360,13 +311,6 @@
       "tag": "V3.1.0.255 预览版本",
       "updated": "2026-12-17T03:22:22Z",
       "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.255"
-    },
-    "pangtugg/easytv-partner": {
-      "etag": "W/\"5fff9521514e5cc1df139bd9a1e67e0c\"",
-      "id": "tag:github.com,2008:Repository/1427524777/91",
-      "tag": "v1.5.9",
-      "updated": "2026-12-18T20:18:08Z",
-      "url": "https://github.com/pangtugg/easytv-partner/releases/tag/91"
     },
     "pcccccc/AngelLive": {
       "etag": "W/\"3f7d301e39341e4517a71021ba3b6add\"",
@@ -410,18 +354,18 @@
       "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.5.2"
     },
     "simonlin1212/TradingAgents-astock": {
-      "etag": "W/\"d74874cab54865370504d6e34407cb05\"",
-      "id": "tag:github.com,2008:Repository/1237174940/v0.5.24",
-      "tag": "v0.5.24",
-      "updated": "2026-12-18T14:36:17Z",
-      "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.24"
+      "etag": "W/\"62ca3e1684b415354b4a7a43deba25f1\"",
+      "id": "tag:github.com,2008:Repository/1237174940/v0.5.25",
+      "tag": "v0.5.25",
+      "updated": "2026-12-19T08:32:31Z",
+      "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.25"
     },
     "sngxpro3/Getipa": {
-      "etag": "W/\"5d66bd91cf48848e4095042732671923\"",
-      "id": "tag:github.com,2008:Repository/1494756511/v1.4.3",
-      "tag": "Getipa v1.4.3",
-      "updated": "2026-12-19T02:57:14Z",
-      "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.4.3"
+      "etag": "W/\"bbad9c684c4d36914b95c6bc16eabd81\"",
+      "id": "tag:github.com,2008:Repository/1494756511/v1.5.1",
+      "tag": "Getipa v1.5.1",
+      "updated": "2026-12-19T08:09:43Z",
+      "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.1"
     },
     "swipt-automation/swipt": {
       "etag": "W/\"07a7f68b5d8153341eac99ef0758b647\"",
@@ -431,10 +375,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"3fbf403b5c505d44aaaad127e7a55daf\"",
+      "etag": "W/\"7a199fe4e316ff122b8e3d809d599676\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.10-218-g7d733b6",
-      "updated": "2026-12-19T02:54:30Z",
+      "tag": "iDroid beta 0.10-277-gacd4dec5",
+      "updated": "2026-12-19T09:22:24Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
@@ -464,13 +408,6 @@
       "tag": "Lead 2.0.4",
       "updated": "2026-12-05T18:45:06Z",
       "url": "https://github.com/w3ltyyy/lead/releases/tag/v2.0.4"
-    },
-    "wangshaojie/LibreTV-App": {
-      "etag": "W/\"d67620bb0315fe89770e22c84eca366d\"",
-      "id": "tag:github.com,2008:Repository/1427064146/v2.19.3-desktop.11",
-      "tag": "静观 TV Windows 免安装版 v2.19.3-desktop.11 · 搜索框清除按钮配色",
-      "updated": "2026-11-14T07:09:47Z",
-      "url": "https://github.com/wangshaojie/LibreTV-App/releases/tag/v2.19.3-desktop.11"
     },
     "z7786/wenxi": {
       "etag": "W/\"789dd167117059934561a4d8713edef9\"",
