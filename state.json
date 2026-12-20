@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-20T10:00:39Z",
+  "last_check": "2026-12-20T16:00:55Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"f20165c51767eee601fa909f788148a1\"",
+      "etag": "W/\"1384a5106eb5c6a563aa5629d83e2407\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -78,18 +78,18 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.8"
     },
     "MetaCubeX/ClashMetaForAndroid": {
-      "etag": "W/\"379d717f1dafeff118497e7d119b1548\"",
-      "id": "tag:github.com,2008:Repository/500719319/v2.11.38",
-      "tag": "v2.11.38",
-      "updated": "2026-12-12T09:38:44Z",
-      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38"
+      "etag": "W/\"8cb42d64a046326c2750f271c7192286\"",
+      "id": "tag:github.com,2008:Repository/500719319/Prerelease-alpha",
+      "tag": "Prerelease-alpha",
+      "updated": "2026-12-20T11:35:50Z",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/Prerelease-alpha"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"9082005942fe29c1c3475ab5d68381eb\"",
-      "id": "tag:github.com,2008:Repository/1475466497/v0.3.1-alpha.4",
-      "tag": "Reims-Go v0.3.1-alpha.4 (Alpha)",
-      "updated": "2026-12-19T19:40:38Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.1-alpha.4"
+      "etag": "W/\"5ac8167118efa5fec78d40439d278cd8\"",
+      "id": "tag:github.com,2008:Repository/1475466497/dev",
+      "tag": "Reims-Go Dev (v0.3.1-dev-bbabc43)",
+      "updated": "2026-12-20T14:36:44Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"5f3717ac9721ae9e83b0b3fc709b647c\"",
@@ -113,7 +113,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"940b0d98f525a5840d696945928883cd\"",
+      "etag": "W/\"86e2115b95b78745c5ace25a79375b3b\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -133,11 +133,11 @@
       "url": "https://github.com/Usagi-org/ai-goofish-monitor/releases/tag/2.5"
     },
     "ZhuLinsen/daily_stock_analysis": {
-      "etag": "W/\"81eea636c5493ba6e5dbd55a64230c2d\"",
-      "id": "tag:github.com,2008:Repository/1131513930/v3.36.0",
-      "tag": "v3.36.0",
-      "updated": "2026-12-06T15:20:03Z",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.36.0"
+      "etag": "W/\"4db3689d481ec4043e2efe2a428b9200\"",
+      "id": "tag:github.com,2008:Repository/1131513930/v3.37.0",
+      "tag": "v3.37.0",
+      "updated": "2026-12-20T14:25:03Z",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0"
     },
     "concord-net/FlClash": {
       "etag": "W/\"47c5ef08e0af6adc504815ab98d69827\"",
@@ -154,11 +154,11 @@
       "url": "https://github.com/copymuse/iReloc/releases/tag/1.1.0"
     },
     "dulaiduwang003/Pavise-Game": {
-      "etag": "W/\"05d4d243e0bec7df4db495f4b7544ecf\"",
-      "id": "tag:github.com,2008:Repository/1320258866/v3.4.0.0",
-      "tag": "v3.4.0.0: release: 同步 Pavise 3.4.0.0 开源源码",
-      "updated": "2026-12-17T14:58:27Z",
-      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.0"
+      "etag": "W/\"6022e618167c771b6a4bff66390ff234\"",
+      "id": "tag:github.com,2008:Repository/1320258866/v3.4.0.1",
+      "tag": "Pavise v3.4.0.1",
+      "updated": "2026-12-20T13:45:10Z",
+      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.1"
     },
     "frs0n/GestaltEdit": {
       "etag": "W/\"1b8e1022d43a498f99a52b05820c4669\"",
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"6aaad5d7820367922d0e28d7bd32c6c9\"",
+      "etag": "W/\"95f38bb44ef4d636c1455ee516829b4e\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"034474d68b620f2441ead1181bdb9d0d\"",
+      "etag": "W/\"e8561d37068d7df86501684be0d7d45d\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -224,11 +224,11 @@
       "url": "https://github.com/iiranlin/CatLoc/releases/tag/v1.0.0-build.7"
     },
     "imbbbbb/bb-cast": {
-      "etag": "W/\"2807b9e0c328488d020687c1385819ac\"",
-      "id": "tag:github.com,2008:Repository/1477622207/v1.1.3",
-      "tag": "BB Cast 1.1.3",
-      "updated": "2026-12-10T03:20:42Z",
-      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.3"
+      "etag": "W/\"89028f69e31b169b5f9558f37a2c80a9\"",
+      "id": "tag:github.com,2008:Repository/1477622207/v1.1.4",
+      "tag": "BB Cast 1.1.4",
+      "updated": "2026-12-20T14:20:34Z",
+      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.4"
     },
     "infinityf4p/TiebaPure-iOS": {
       "etag": "W/\"e309b3eb49c1cff7be913ea3b1d425de\"",
@@ -245,11 +245,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"487c34639171660b582deecdf6132730\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.75",
-      "tag": "Worse Query Files 0.9.75",
-      "updated": "2026-12-18T17:02:04Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75"
+      "etag": "W/\"f30df0cf90737671f14c18710d2c4f80\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.80",
+      "tag": "Worse Query Files 0.9.80",
+      "updated": "2026-12-20T15:32:46Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.80"
     },
     "lystv/fmapp": {
       "etag": "W/\"ce65e4ea30c1bc260dd0d014571ffa0c\"",
@@ -272,7 +272,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"aa94c51c379528fdceb9233d522101c7\"",
+      "etag": "W/\"f454cc8b58940efbb6a184d7ec654a6f\"",
       "tag": "",
       "updated": "",
       "url": ""
