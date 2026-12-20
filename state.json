@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-20T04:00:45Z",
+  "last_check": "2026-12-20T10:00:39Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"e53ec74ed6c13556a51a699f05f6c490\"",
+      "etag": "W/\"f20165c51767eee601fa909f788148a1\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"ee1ddb2fdb81b210e29cac3d7f747772\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v3.0.6",
-      "tag": "DouDuo 3.0.6",
-      "updated": "2026-12-19T04:23:30Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.6"
+      "etag": "W/\"913ee3da893827faa5cac3c6e2e62e3f\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v3.1.0",
+      "tag": "DouDuo 3.1.0",
+      "updated": "2026-12-20T07:32:37Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.0"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -64,11 +64,11 @@
       "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.3.7"
     },
     "LibreSpark/LibreTV": {
-      "etag": "W/\"c5329c600b680313a4abdfdd0bfd2a31\"",
-      "id": "tag:github.com,2008:Repository/961357433/v2.24.3",
-      "tag": "v2.24.3",
-      "updated": "2026-12-06T03:09:58Z",
-      "url": "https://github.com/LibreSpark/LibreTV/releases/tag/v2.24.3"
+      "etag": "W/\"d2836276ddaef80b2f1d1d6d38cd3a02\"",
+      "id": "tag:github.com,2008:Repository/961357433/v2.24.4",
+      "tag": "v2.24.4",
+      "updated": "2026-12-20T08:51:37Z",
+      "url": "https://github.com/LibreSpark/LibreTV/releases/tag/v2.24.4"
     },
     "LinkPass888/AirBeep": {
       "etag": "W/\"715e32a5df9a2cc50d5588a55fd74c10\"",
@@ -113,7 +113,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"fdb245a9eb05fdbe81ddb01abf4cd4ef\"",
+      "etag": "W/\"940b0d98f525a5840d696945928883cd\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -168,11 +168,11 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"8983274aa51448c471672b086a1457a4\"",
-      "id": "tag:github.com,2008:Repository/984862298/3.5.1",
-      "tag": "3.5.1",
-      "updated": "2026-11-30T04:29:29Z",
-      "url": "https://github.com/game1024/OpenSpeedy/releases/tag/3.5.1"
+      "etag": "W/\"6aaad5d7820367922d0e28d7bd32c6c9\"",
+      "id": "tag:github.com,2008:Repository/984862298/3.6.1",
+      "tag": "3.6.1",
+      "updated": "2026-12-20T04:53:33Z",
+      "url": "https://github.com/game1024/OpenSpeedy/releases/tag/3.6.1"
     },
     "hmjz100/LinkSwift": {
       "etag": "W/\"79c6a4479a167bcb9ccf89d2c4548412\"",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"1d82785623c3779e4d4b7964860c446b\"",
+      "etag": "W/\"034474d68b620f2441ead1181bdb9d0d\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -272,7 +272,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"6ab4470501a33dcdf7120a6ece72bf7d\"",
+      "etag": "W/\"aa94c51c379528fdceb9233d522101c7\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -348,14 +348,14 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"42d99ed6682b1cbc01f6feab953d0a4e\"",
+      "etag": "W/\"4b8abd168a29051ce37315aaddd08196\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.11.0-33-g28f0e57",
-      "updated": "2026-12-20T02:25:32Z",
+      "tag": "iDroid beta 0.11.0-41-g6071077",
+      "updated": "2026-12-20T07:05:48Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
-      "etag": "W/\"a4ec9c8e86b31d725f8c94e718f68cd7\"",
+      "etag": "W/\"f83f3384ecc6936d7ac03b6fc0654da2\"",
       "id": "tag:github.com,2008:Repository/1358237117/v1.3.4",
       "tag": "v1.3.4",
       "updated": "2026-11-13T11:44:07Z",
