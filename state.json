@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-20T22:00:55Z",
+  "last_check": "2026-12-21T04:00:57Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"564df7c055aa578df8bca07145195c97\"",
+      "etag": "W/\"83e257e1a125e69f5e3094db7fb91afe\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -113,7 +113,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"335ebcf992b3086dcaa224cb443d1294\"",
+      "etag": "W/\"b325a5392453a8f08bdf22c240621660\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"d9f0c0d8e8f1e149efa2be8e558cacfd\"",
+      "etag": "W/\"2f1d53c28cea76948365e65d1f8e45b2\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"8ca7618ffb50709ab68fe7cd6aedbab9\"",
+      "etag": "W/\"45472b490ed3b19910ab1e3cba0fbc9f\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -272,17 +272,17 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"08f202915a1cec762a7c15479efd0880\"",
+      "etag": "W/\"63000fa5f7d75df1a8301e7007c56815\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "mytv-android/mytv-android": {
-      "etag": "W/\"5c19e69b52e36bb288b8181c54199cb5\"",
-      "id": "tag:github.com,2008:Repository/935880908/V3.1.0.255",
-      "tag": "V3.1.0.255 预览版本",
-      "updated": "2026-12-17T03:22:22Z",
-      "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.255"
+      "etag": "W/\"b06a9e722e3d182be140557ac0f9c28d\"",
+      "id": "tag:github.com,2008:Repository/935880908/V3.1.0.256",
+      "tag": "V3.1.0.256 预览版本",
+      "updated": "2026-12-21T01:44:32Z",
+      "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.256"
     },
     "owngoal-dev/AutoRun": {
       "etag": "W/\"95f88d45597723db6b3c3e15c72c26d9\"",
@@ -299,11 +299,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"5a6c25103b3b13426e7972c26f7a7be0\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.33",
-      "tag": "Aerial 2.33",
-      "updated": "2026-12-18T08:10:16Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.33"
+      "etag": "W/\"0192cd81582bb3fa9ee86dd5d0d390ee\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.34",
+      "tag": "2.34",
+      "updated": "2026-12-21T01:52:07Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.34"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
@@ -348,10 +348,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"ce0899d674e1fe051392cf27d2dd4d72\"",
+      "etag": "W/\"84ee332f586e909cc4514c91bc64924a\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.11.0-43-gb40e40f",
-      "updated": "2026-12-20T18:05:28Z",
+      "tag": "iDroid beta 0.11.0-149-gd10d0d8f",
+      "updated": "2026-12-21T02:15:19Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
