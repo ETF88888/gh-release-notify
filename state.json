@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-21T10:03:02Z",
+  "last_check": "2026-12-21T16:00:44Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"7e62277eec5380ded063ff5593e17f50\"",
+      "etag": "W/\"00b3fcfd2f1b5d4e4273ea3bfdff93f5\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"913ee3da893827faa5cac3c6e2e62e3f\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v3.1.0",
-      "tag": "DouDuo 3.1.0",
-      "updated": "2026-12-20T07:32:37Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.0"
+      "etag": "W/\"2e1bb3cb7921cdbe61feaa6adc458235\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v3.1.1",
+      "tag": "DouDuo 3.1.1",
+      "updated": "2026-12-21T13:11:08Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.1"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -36,11 +36,11 @@
       "url": "https://github.com/FongMi/Release/releases/tag/5.9.8"
     },
     "Gathin23/cleanyourtv": {
-      "etag": "W/\"9a4035e8a6b5197647ff1926d156eb88\"",
-      "id": "tag:github.com,2008:Repository/1423101235/v3.7.0",
-      "tag": "CleanYourTV 3.7: 36 languages and 542 TV models",
-      "updated": "2026-12-08T14:46:08Z",
-      "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0"
+      "etag": "W/\"a53ae67f811159a21ac73b546b3bddcc\"",
+      "id": "tag:github.com,2008:Repository/1423101235/v3.8.0",
+      "tag": "CleanYourTV 3.8: the holiday edition",
+      "updated": "2026-12-21T14:39:35Z",
+      "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0"
     },
     "KaringX/clashmi": {
       "etag": "W/\"9a1d0a3ed445330d84b074b2ef0c5ba2\"",
@@ -113,7 +113,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"86b4d64ae5ac6d29ce5656806bd9cc73\"",
+      "etag": "W/\"652ffa19574e7d5061acad1ada1a4346\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"2135c00629b0b51c7e3f15af41588ca7\"",
+      "etag": "W/\"147e13d0927c76f9046a78604f96af4d\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"8e8d095469f2c5f40026ecdd5bf0d342\"",
+      "etag": "W/\"c471c26a58b43aaa3ccf70449c918428\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -272,7 +272,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"f8c8a560d38da3308d35bd8e25173cf3\"",
+      "etag": "W/\"5f3ee59475c09928d7af5477df9cf489\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -348,10 +348,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"1c376e8a719da30b0c379154e184e57d\"",
+      "etag": "W/\"57c3fb7a902db468fae39a1869e33f25\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.11.0-152-g2a991cbc",
-      "updated": "2026-12-21T07:35:39Z",
+      "tag": "iDroid beta 0.11.0-183-g40914818",
+      "updated": "2026-12-21T15:26:36Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
@@ -381,6 +381,13 @@
       "tag": "文析助手 2.6.0",
       "updated": "2026-12-05T09:08:01Z",
       "url": "https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260"
+    },
+    "zxsos/HGhubX": {
+      "etag": "W/\"26adc9309051b9cefa4e5d4452810640\"",
+      "id": "tag:github.com,2008:Repository/1451397905/v3.9.2",
+      "tag": "v3.9.2",
+      "updated": "2026-12-21T13:01:23Z",
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.9.2"
     }
   },
   "version": 1
