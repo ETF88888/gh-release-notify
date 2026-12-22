@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-22T04:00:52Z",
+  "last_check": "2026-12-22T10:00:43Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"f3d1a0a140d32a8c500a9c5ac60e4177\"",
+      "etag": "W/\"25a73fc9ad7c7d49489dc5dafb3d2cc9\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -113,7 +113,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"25c027d52d1ce0a25d34e71df681bde2\"",
+      "etag": "W/\"3a5a2c7f348af5a5642192e0bd3b2c66\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"f4e318bd1c3105848f8bbcf5542f2117\"",
+      "etag": "W/\"763ca487a5380ded527b2bc69574544a\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -182,11 +182,11 @@
       "url": "https://github.com/hmjz100/LinkSwift/releases/tag/v1.1.3"
     },
     "hseons/WQManager": {
-      "etag": "W/\"4c13b49877a90dbc8c10606f7173226b\"",
-      "id": "tag:github.com,2008:Repository/1453722575/v0.7.1",
-      "tag": "WQManager 0.7.1",
-      "updated": "2026-12-10T10:02:06Z",
-      "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.1"
+      "etag": "W/\"e626e40714dd267ed5d8da5e885e2e29\"",
+      "id": "tag:github.com,2008:Repository/1453722575/v0.7.2",
+      "tag": "0.7.2",
+      "updated": "2026-12-22T04:30:47Z",
+      "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.2"
     },
     "huami1314/Facet": {
       "etag": "W/\"b9ed0171106c7c113bd8cc0de0c9ba10\"",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"8fba4ceae677954920b3828e117cfdbd\"",
+      "etag": "W/\"8a4bc9cf54ca67c46415a9f2837cbfad\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -272,7 +272,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"23e43d069ade817882e4d7695e7db34e\"",
+      "etag": "W/\"87ff1bd44b1a3425c16700178f506402\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -313,11 +313,11 @@
       "url": "https://github.com/rddmwmddr/android-ad-cleaner/releases/tag/v0.4.5"
     },
     "shihabal3amri/DiPlay": {
-      "etag": "W/\"81936d893167b924740097f5a07d97fc\"",
-      "id": "tag:github.com,2008:Repository/1385817306/v0.2.22",
-      "tag": "DiPlay 0.2.22 — public preview",
-      "updated": "2026-12-04T15:41:49Z",
-      "url": "https://github.com/shihabal3amri/DiPlay/releases/tag/v0.2.22"
+      "etag": "W/\"89bd4bce209e36d5429db0a9c1ed2cf5\"",
+      "id": "tag:github.com,2008:Repository/1385817306/v0.2.23",
+      "tag": "DiPlay 0.2.23 — public preview",
+      "updated": "2026-12-22T09:00:54Z",
+      "url": "https://github.com/shihabal3amri/DiPlay/releases/tag/v0.2.23"
     },
     "shy3130/tick-stock-panel": {
       "etag": "W/\"72b2389f92a8c4035afdb5c3f69407f5\"",
@@ -348,10 +348,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"dc160e8d0b0dc45d3023562d8c8b892b\"",
+      "etag": "W/\"fd33ff85875b86ad5ec1ce4007ef3ba6\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.11.0-225-g215a3b8e",
-      "updated": "2026-12-22T03:26:28Z",
+      "tag": "iDroid beta 0.11.0-228-g4e0982a3",
+      "updated": "2026-12-22T09:29:38Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
@@ -362,11 +362,11 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"65ab82b525e1f482c553af3229260405\"",
-      "id": "tag:github.com,2008:Repository/1413906275/v0.17.6",
-      "tag": "HentaiPark v0.17.6",
-      "updated": "2026-12-21T18:02:18Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.6"
+      "etag": "W/\"adddffb7d006bf8946b3501386cec162\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.18.0",
+      "tag": "HentaiPark v0.18.0",
+      "updated": "2026-12-22T06:35:38Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.0"
     },
     "w3ltyyy/lead": {
       "etag": "W/\"60806f677244aad0b5f831c681eec1ae\"",
