@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-21T22:00:41Z",
+  "last_check": "2026-12-22T04:00:52Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"d63f38e2e8eacdc7fa1a579074dbe47f\"",
+      "etag": "W/\"f3d1a0a140d32a8c500a9c5ac60e4177\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -113,7 +113,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"3d61aaaa4c71621c42f909f8b3942e45\"",
+      "etag": "W/\"25c027d52d1ce0a25d34e71df681bde2\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v2.3.1"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"18e751772b31221f9345e9668180edd5\"",
+      "etag": "W/\"f4e318bd1c3105848f8bbcf5542f2117\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"a4882fcb6cd78bcd197fa25ee133518f\"",
+      "etag": "W/\"8fba4ceae677954920b3828e117cfdbd\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -272,7 +272,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"002b099af144a7530d83a8ba544de7bd\"",
+      "etag": "W/\"23e43d069ade817882e4d7695e7db34e\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -348,10 +348,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"2828ab1ac2467c3451c333246fbb0e1e\"",
+      "etag": "W/\"dc160e8d0b0dc45d3023562d8c8b892b\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.11.0-193-gb39c8ec7",
-      "updated": "2026-12-21T21:14:27Z",
+      "tag": "iDroid beta 0.11.0-225-g215a3b8e",
+      "updated": "2026-12-22T03:26:28Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
