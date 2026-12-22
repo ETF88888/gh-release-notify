@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-22T16:00:48Z",
+  "last_check": "2026-12-22T22:00:42Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"bfd41588726d2e07686b3c01ed4430f5\"",
+      "etag": "W/\"be7e2e6cc258c6ec9f2bcfc734845104\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -57,11 +57,11 @@
       "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11"
     },
     "Kianuni/WQGuard": {
-      "etag": "W/\"07b2cb0542e63218e84ffc0a62c1df37\"",
-      "id": "tag:github.com,2008:Repository/1454162421/v1.3.7",
-      "tag": "v1.3.7",
-      "updated": "2026-12-14T06:27:38Z",
-      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.3.7"
+      "etag": "W/\"9ae28bfc44cfcaac64f3274ccc0c05d7\"",
+      "id": "tag:github.com,2008:Repository/1454162421/v1.4.0",
+      "tag": "WQGuard v1.4.0 — SQLite Exploit Scanner, TCC SPI Detection &amp; 19-CVE Firmware Radar",
+      "updated": "2026-12-22T18:52:31Z",
+      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.4.0"
     },
     "LibreSpark/LibreTV": {
       "etag": "W/\"d2836276ddaef80b2f1d1d6d38cd3a02\"",
@@ -85,11 +85,11 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/Prerelease-alpha"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"fcc986aa8d06a0605a159077c5327fa9\"",
-      "id": "tag:github.com,2008:Repository/1475466497/v0.3.1-alpha.5",
-      "tag": "Reims-Go v0.3.1-alpha.5 (Alpha)",
-      "updated": "2026-12-20T19:56:31Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.1-alpha.5"
+      "etag": "W/\"40b24d42d7674d2dbc128c187db01572\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.3.1",
+      "tag": "Reims-Go v0.3.1",
+      "updated": "2026-12-22T16:14:40Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.1"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"5f3717ac9721ae9e83b0b3fc709b647c\"",
@@ -113,7 +113,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"5560d58143c1061ea12d005b3d1db7af\"",
+      "etag": "W/\"48e49f15f73fec3fe81dbcc7caa15d7e\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -168,7 +168,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.2"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"2da391c9e483ba3608f8790fa07c823b\"",
+      "etag": "W/\"68c9d4aa60aa370515fcde4c2f59b7bb\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -196,11 +196,11 @@
       "url": "https://github.com/huami1314/Facet/releases/tag/v0.2.6"
     },
     "huami1314/GestaltX": {
-      "etag": "W/\"95a9b6a7a60ace9dbfff59442a063cf1\"",
-      "id": "tag:github.com,2008:Repository/1450963843/v1.2.1",
-      "tag": "GestaltX v1.2.1",
-      "updated": "2026-12-22T15:46:50Z",
-      "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.1"
+      "etag": "W/\"c6ddca45e7f85d9108400ca8fb9b5fc4\"",
+      "id": "tag:github.com,2008:Repository/1450963843/v1.2.4",
+      "tag": "GestaltX v1.2.4",
+      "updated": "2026-12-22T17:32:00Z",
+      "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.4"
     },
     "huami1314/WCLab": {
       "etag": "W/\"d37253306454897436e2f93deb2cb521\"",
@@ -210,7 +210,7 @@
       "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"768c990648c0fab5a91db97818358966\"",
+      "etag": "W/\"1659b5a4321eae7f930604a139e53357\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -245,7 +245,7 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"4d52806073a18ef885ef8a0b7d0c86d4\"",
+      "etag": "W/\"b8701266b669f59815130c66b2771540\"",
       "id": "tag:github.com,2008:Repository/1451419767/v0.9.90",
       "tag": "Worse Query Files 0.9.90",
       "updated": "2026-12-22T12:24:13Z",
@@ -272,7 +272,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"0ad0e6dccdb6a45bda6f6d24f12b989b\"",
+      "etag": "W/\"ca8d44081fad02f017ded80ff1d51fb9\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -348,11 +348,11 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"5c7d21d8c453305d961bb01245d2b6e2\"",
-      "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.11.0-235-gacd809bf",
-      "updated": "2026-12-22T14:46:44Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/beta"
+      "etag": "W/\"59f41ee38a580c26b3d37f193710f88f\"",
+      "id": "tag:github.com,2008:Repository/1489890511/v0.12.0",
+      "tag": "iDroid 0.12.0",
+      "updated": "2026-12-22T16:42:41Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/v0.12.0"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"f83f3384ecc6936d7ac03b6fc0654da2\"",
@@ -362,11 +362,11 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"adddffb7d006bf8946b3501386cec162\"",
-      "id": "tag:github.com,2008:Repository/1413906275/v0.18.0",
-      "tag": "HentaiPark v0.18.0",
-      "updated": "2026-12-22T06:35:38Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.0"
+      "etag": "W/\"535eb260016099a97c613a460bc124dc\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.18.1",
+      "tag": "HentaiPark v0.18.1",
+      "updated": "2026-12-22T18:20:19Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.1"
     },
     "w3ltyyy/lead": {
       "etag": "W/\"60806f677244aad0b5f831c681eec1ae\"",
@@ -383,11 +383,11 @@
       "url": "https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260"
     },
     "zxsos/HGhubX": {
-      "etag": "W/\"26adc9309051b9cefa4e5d4452810640\"",
-      "id": "tag:github.com,2008:Repository/1451397905/v3.9.2",
-      "tag": "v3.9.2",
-      "updated": "2026-12-21T13:01:23Z",
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.9.2"
+      "etag": "W/\"5f38b7db2c446e7ec1c57bfb8abdc7b5\"",
+      "id": "tag:github.com,2008:Repository/1451397905/v3.9.3",
+      "tag": "v3.9.3",
+      "updated": "2026-12-22T18:19:13Z",
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.9.3"
     }
   },
   "version": 1
