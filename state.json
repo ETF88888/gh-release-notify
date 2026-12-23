@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-23T10:00:40Z",
+  "last_check": "2026-12-23T16:00:50Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"a25a5247a84352593a147aa3a5e039ec\"",
+      "etag": "W/\"7891a6f613908a0a31738c1d8f7d167f\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -50,18 +50,18 @@
       "url": "https://github.com/KaringX/clashmi/releases/tag/v1.0.35.3002"
     },
     "Kianuni/Erosion-CN": {
-      "etag": "W/\"4d326cac0de9f5f00859a64a6b4d02c5\"",
-      "id": "tag:github.com,2008:Repository/1452123445/v1.0.12",
-      "tag": "Erosion-CN v1.0.12 (Build 37)",
-      "updated": "2026-12-23T05:14:41Z",
-      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12"
+      "etag": "W/\"825846d716778037638de87f83f17eca\"",
+      "id": "tag:github.com,2008:Repository/1452123445/v1.0.13",
+      "tag": "Erosion-CN v1.0.13 (Build 38)",
+      "updated": "2026-12-23T14:54:03Z",
+      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.13"
     },
     "Kianuni/WQGuard": {
-      "etag": "W/\"6e617e6bdacfb957c403e02cc135962c\"",
-      "id": "tag:github.com,2008:Repository/1454162421/v1.4.1",
-      "tag": "WQGuard v1.4.1 (Build 30)",
-      "updated": "2026-12-23T08:51:39Z",
-      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.4.1"
+      "etag": "W/\"4d296541764f8eef9c65254593a2070c\"",
+      "id": "tag:github.com,2008:Repository/1454162421/v1.4.2",
+      "tag": "WQGuard v1.4.2 (Build 31)",
+      "updated": "2026-12-23T14:39:25Z",
+      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.4.2"
     },
     "LibreSpark/LibreTV": {
       "etag": "W/\"d2836276ddaef80b2f1d1d6d38cd3a02\"",
@@ -106,7 +106,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"a73ce16d0b3e4308fa071e4c48d070bf\"",
+      "etag": "W/\"f4e763fa2d990a917b0fb72c7bb9f3ea\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -119,7 +119,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"67d82cb562aa70b674da4c484df685f3\"",
+      "etag": "W/\"66d94a2d413254a68c35bc15ff57a2ef\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -174,7 +174,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.2"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"77dcc2c8c2461b04f1241f179f4cea1d\"",
+      "etag": "W/\"a05b671ae1ab92c01582ea902d409740\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -223,7 +223,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"2645a5aa9693285303edb99564ce14b8\"",
+      "etag": "W/\"135e663ca7de4b781d04f6da8580f574\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -258,11 +258,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"b8701266b669f59815130c66b2771540\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.90",
-      "tag": "Worse Query Files 0.9.90",
-      "updated": "2026-12-22T12:24:13Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90"
+      "etag": "W/\"9aa89314d6f3e23608ab853b71b0fd7f\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.91",
+      "tag": "Worse Query Files 0.9.91",
+      "updated": "2026-12-23T14:59:39Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91"
     },
     "lystv/fmapp": {
       "etag": "W/\"ce65e4ea30c1bc260dd0d014571ffa0c\"",
@@ -285,7 +285,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"b962075003b6944b8eaaefb68d3e3d06\"",
+      "etag": "W/\"d50f263f6c95e3eb0aebf23062f9d677\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -361,10 +361,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"7cf0bc0c5163752a89921b18216cf4da\"",
+      "etag": "W/\"9e744d110b2d22ff736c0ffa7bb936ab\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.12.0-85-gba0340b2",
-      "updated": "2026-12-23T09:46:36Z",
+      "tag": "iDroid beta 0.12.0-89-g648bf35b",
+      "updated": "2026-12-23T13:48:01Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
