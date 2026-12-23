@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-23T04:00:40Z",
+  "last_check": "2026-12-23T10:00:40Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"7f8974193eaceaf3844c6abf14bdf234\"",
+      "etag": "W/\"a25a5247a84352593a147aa3a5e039ec\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -43,25 +43,25 @@
       "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0"
     },
     "KaringX/clashmi": {
-      "etag": "W/\"9a1d0a3ed445330d84b074b2ef0c5ba2\"",
-      "id": "tag:github.com,2008:Repository/966153123/v1.0.35.3001",
-      "tag": "v1.0.35.3001",
-      "updated": "2026-12-21T08:17:16Z",
-      "url": "https://github.com/KaringX/clashmi/releases/tag/v1.0.35.3001"
+      "etag": "W/\"4d8127a82c2b5a6ea8a9fee7d6d7e45e\"",
+      "id": "tag:github.com,2008:Repository/966153123/v1.0.35.3002",
+      "tag": "v1.0.35.3002",
+      "updated": "2026-12-23T05:26:57Z",
+      "url": "https://github.com/KaringX/clashmi/releases/tag/v1.0.35.3002"
     },
     "Kianuni/Erosion-CN": {
-      "etag": "W/\"33fa39c9f1fb80384a20a9ad31e4548c\"",
-      "id": "tag:github.com,2008:Repository/1452123445/v1.0.11",
-      "tag": "Erosion-CN v1.0.11 (Build 36)",
-      "updated": "2026-12-16T03:08:01Z",
-      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.11"
+      "etag": "W/\"4d326cac0de9f5f00859a64a6b4d02c5\"",
+      "id": "tag:github.com,2008:Repository/1452123445/v1.0.12",
+      "tag": "Erosion-CN v1.0.12 (Build 37)",
+      "updated": "2026-12-23T05:14:41Z",
+      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12"
     },
     "Kianuni/WQGuard": {
-      "etag": "W/\"9ae28bfc44cfcaac64f3274ccc0c05d7\"",
-      "id": "tag:github.com,2008:Repository/1454162421/v1.4.0",
-      "tag": "WQGuard v1.4.0 — SQLite Exploit Scanner, TCC SPI Detection &amp; 19-CVE Firmware Radar",
-      "updated": "2026-12-22T18:52:31Z",
-      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.4.0"
+      "etag": "W/\"6e617e6bdacfb957c403e02cc135962c\"",
+      "id": "tag:github.com,2008:Repository/1454162421/v1.4.1",
+      "tag": "WQGuard v1.4.1 (Build 30)",
+      "updated": "2026-12-23T08:51:39Z",
+      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.4.1"
     },
     "LibreSpark/LibreTV": {
       "etag": "W/\"d2836276ddaef80b2f1d1d6d38cd3a02\"",
@@ -106,7 +106,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"c9e08660d6a1d8faadab9a0d33546961\"",
+      "etag": "W/\"a73ce16d0b3e4308fa071e4c48d070bf\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -119,7 +119,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"8873ca874ea4c10b25a0a2411252ebe6\"",
+      "etag": "W/\"67d82cb562aa70b674da4c484df685f3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -174,7 +174,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.2"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"8fcb4ce4d753d926d19eea805c23697f\"",
+      "etag": "W/\"77dcc2c8c2461b04f1241f179f4cea1d\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -188,11 +188,11 @@
       "url": "https://github.com/hmjz100/LinkSwift/releases/tag/v1.1.3"
     },
     "hseons/WQManager": {
-      "etag": "W/\"53aa992a768b1493e8526245b660674a\"",
-      "id": "tag:github.com,2008:Repository/1453722575/v0.7.2",
-      "tag": "0.7.2",
-      "updated": "2026-12-22T10:24:26Z",
-      "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.2"
+      "etag": "W/\"3b073b76a49e3844adf514257bdbd542\"",
+      "id": "tag:github.com,2008:Repository/1453722575/v0.7.3",
+      "tag": "0.7.3",
+      "updated": "2026-12-23T08:09:29Z",
+      "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.3"
     },
     "huami1314/Facet": {
       "etag": "W/\"b9ed0171106c7c113bd8cc0de0c9ba10\"",
@@ -223,7 +223,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"4f7cb343f801922759cc537b31e62028\"",
+      "etag": "W/\"2645a5aa9693285303edb99564ce14b8\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -285,7 +285,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"10f1b7047ec7bc9e21d38d701df57fe5\"",
+      "etag": "W/\"b962075003b6944b8eaaefb68d3e3d06\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -312,11 +312,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"0192cd81582bb3fa9ee86dd5d0d390ee\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.34",
-      "tag": "2.34",
-      "updated": "2026-12-21T01:52:07Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.34"
+      "etag": "W/\"7d93b277471de894caf3ef1dafa88e8a\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.35",
+      "tag": "Aerial 2.35",
+      "updated": "2026-12-23T05:28:18Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.35"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
@@ -361,10 +361,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"cf0c2baabf329798a1f885b96ba12097\"",
+      "etag": "W/\"7cf0bc0c5163752a89921b18216cf4da\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.12.0-46-gfb800406",
-      "updated": "2026-12-23T03:04:24Z",
+      "tag": "iDroid beta 0.12.0-85-gba0340b2",
+      "updated": "2026-12-23T09:46:36Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
