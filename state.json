@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-23T16:00:50Z",
+  "last_check": "2026-12-23T22:00:42Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"7891a6f613908a0a31738c1d8f7d167f\"",
+      "etag": "W/\"25afc8f9b56de00f4fccf1e7a0934d94\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -29,11 +29,11 @@
       "url": "https://github.com/Amadeus1P048596/zhihu-plus-plus-swift/releases/tag/v0.3.1"
     },
     "FongMi/Release": {
-      "etag": "W/\"a29419f751c5cafafd8fbee4ae8974a2\"",
-      "id": "tag:github.com,2008:Repository/677296170/5.9.8",
-      "tag": "5.9.8",
-      "updated": "2026-12-21T05:28:25Z",
-      "url": "https://github.com/FongMi/Release/releases/tag/5.9.8"
+      "etag": "W/\"6d36d38b96027b433ab0cea13c7407c4\"",
+      "id": "tag:github.com,2008:Repository/677296170/5.9.9",
+      "tag": "5.9.9",
+      "updated": "2026-12-23T17:34:19Z",
+      "url": "https://github.com/FongMi/Release/releases/tag/5.9.9"
     },
     "Gathin23/cleanyourtv": {
       "etag": "W/\"541b596f429b22f9c39cac749d89de4a\"",
@@ -106,7 +106,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"f4e763fa2d990a917b0fb72c7bb9f3ea\"",
+      "etag": "W/\"5fdc81021d74ae3c1b283325583ea6a1\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -119,7 +119,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"66d94a2d413254a68c35bc15ff57a2ef\"",
+      "etag": "W/\"8e2ce7f40a76ac318ad81b8cb92f1f05\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -174,7 +174,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.2"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"a05b671ae1ab92c01582ea902d409740\"",
+      "etag": "W/\"13e49e7d721c580b6113be2cb09eff61\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -223,7 +223,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"135e663ca7de4b781d04f6da8580f574\"",
+      "etag": "W/\"b230fd76dd82dee3ac0b96f116c1363c\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -258,7 +258,7 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"9aa89314d6f3e23608ab853b71b0fd7f\"",
+      "etag": "W/\"751a92e2f6a0ae5bb53821a8ececf196\"",
       "id": "tag:github.com,2008:Repository/1451419767/v0.9.91",
       "tag": "Worse Query Files 0.9.91",
       "updated": "2026-12-23T14:59:39Z",
@@ -285,7 +285,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"d50f263f6c95e3eb0aebf23062f9d677\"",
+      "etag": "W/\"0a8ae35f0e5111202d997303452a7a42\"",
       "tag": "",
       "updated": "",
       "url": ""
