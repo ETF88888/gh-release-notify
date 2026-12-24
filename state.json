@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-24T16:00:42Z",
+  "last_check": "2026-12-24T22:00:38Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"8a4ab5a4051f9f18540a5075b7da064d\"",
+      "etag": "W/\"483e5532f510c192bf9718b18aa2bce4\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -85,11 +85,11 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"40b24d42d7674d2dbc128c187db01572\"",
-      "id": "tag:github.com,2008:Repository/1475466497/v0.3.1",
-      "tag": "Reims-Go v0.3.1",
-      "updated": "2026-12-22T16:14:40Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.1"
+      "etag": "W/\"a2f4eb0f9b1fecbfbba50b4391e380b9\"",
+      "id": "tag:github.com,2008:Repository/1475466497/dev",
+      "tag": "Reims-Go Dev (v0.3.2-dev-3b1ec62)",
+      "updated": "2026-12-24T17:49:51Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"5f3717ac9721ae9e83b0b3fc709b647c\"",
@@ -106,7 +106,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"0f6fca2b51e38b6af83bae0aa5e2584e\"",
+      "etag": "W/\"5a870bb74fb565f3a34d4e91e2efc808\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -119,7 +119,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"20e3c533603ecca288177105a82616d2\"",
+      "etag": "W/\"df38d87ed157571e327703fb6853128d\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -174,7 +174,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"ce692b682257dddb1458ec8d82782482\"",
+      "etag": "W/\"d9fc485e94fc47e39fce7b57f75d1779\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -223,7 +223,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"c1ad2c806d41111742251684492fc89b\"",
+      "etag": "W/\"848d89a21c266f9c692643e92c6ccfdb\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -285,7 +285,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"7109388c095de867b4ff1fa4b2601219\"",
+      "etag": "W/\"9ebf48b4a976f4b4aad46dbb8e89c92a\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -375,11 +375,11 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"535eb260016099a97c613a460bc124dc\"",
-      "id": "tag:github.com,2008:Repository/1413906275/v0.18.1",
-      "tag": "HentaiPark v0.18.1",
-      "updated": "2026-12-22T18:20:19Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.1"
+      "etag": "W/\"0cb6509349bba0e2e5c9c8d94707118b\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.18.2",
+      "tag": "HentaiPark v0.18.2",
+      "updated": "2026-12-24T18:46:48Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.2"
     },
     "w3ltyyy/lead": {
       "etag": "W/\"60806f677244aad0b5f831c681eec1ae\"",
@@ -394,6 +394,13 @@
       "tag": "文析助手 2.6.0",
       "updated": "2026-12-05T09:08:01Z",
       "url": "https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260"
+    },
+    "zheznanohana/nekodrop": {
+      "etag": "W/\"add894c5f79c92aae655274da36ba891\"",
+      "id": "tag:github.com,2008:Repository/1460716130/v3.6.6",
+      "tag": "v3.6.6 (Preview)",
+      "updated": "2026-12-24T15:01:17Z",
+      "url": "https://github.com/zheznanohana/nekodrop/releases/tag/v3.6.6"
     }
   },
   "version": 1
