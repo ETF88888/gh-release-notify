@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-24T10:00:46Z",
+  "last_check": "2026-12-24T16:00:42Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"c73f730a71331e6ad8904bf49414571b\"",
+      "etag": "W/\"8a4ab5a4051f9f18540a5075b7da064d\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -15,11 +15,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"10cc4595e52d9e44e78c782885499eda\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v3.1.2",
-      "tag": "DouDuo 3.1.2",
-      "updated": "2026-12-22T10:44:24Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.2"
+      "etag": "W/\"0352b8b79e9f97522e7286193db048d7\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v3.2.0",
+      "tag": "DouDuo 3.2.0",
+      "updated": "2026-12-24T15:29:23Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.2.0"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -78,11 +78,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.8"
     },
     "MetaCubeX/ClashMetaForAndroid": {
-      "etag": "W/\"8cb42d64a046326c2750f271c7192286\"",
-      "id": "tag:github.com,2008:Repository/500719319/Prerelease-alpha",
-      "tag": "Prerelease-alpha",
-      "updated": "2026-12-20T11:35:50Z",
-      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/Prerelease-alpha"
+      "etag": "W/\"17669ec8962637e7b1bdb2900ec07be4\"",
+      "id": "tag:github.com,2008:Repository/500719319/v2.11.39",
+      "tag": "v2.11.39",
+      "updated": "2026-12-24T13:35:55Z",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39"
     },
     "Nwflower/Reims-Go": {
       "etag": "W/\"40b24d42d7674d2dbc128c187db01572\"",
@@ -106,7 +106,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"5a5051a811a463a24d84b2582b458c2d\"",
+      "etag": "W/\"0f6fca2b51e38b6af83bae0aa5e2584e\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -119,7 +119,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"ca1cf38aab6979eb98b2260a10681e0e\"",
+      "etag": "W/\"20e3c533603ecca288177105a82616d2\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -167,14 +167,14 @@
       "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.1"
     },
     "frs0n/GestaltEdit": {
-      "etag": "W/\"a54e166dffd94fc686f478af6ee4b2bb\"",
-      "id": "tag:github.com,2008:Repository/1330536356/v3.0.2",
-      "tag": "GestaltEdit v3.0.2",
-      "updated": "2026-12-22T14:42:21Z",
-      "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.2"
+      "etag": "W/\"9d37df7c6687a61b1e9889db993dc9e1\"",
+      "id": "tag:github.com,2008:Repository/1330536356/v3.0.4",
+      "tag": "GestaltEdit v3.0.4",
+      "updated": "2026-12-24T14:35:12Z",
+      "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"2523e7f4a96ca9e101adb0d82afb06b8\"",
+      "etag": "W/\"ce692b682257dddb1458ec8d82782482\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -223,7 +223,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"0bf7c06502b144aefa0b9b7eba4a9347\"",
+      "etag": "W/\"c1ad2c806d41111742251684492fc89b\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -258,11 +258,11 @@
       "url": "https://github.com/jayjd/HuYaTv/releases/tag/3.0.34"
     },
     "kolbicz/WQFiles": {
-      "etag": "W/\"751a92e2f6a0ae5bb53821a8ececf196\"",
-      "id": "tag:github.com,2008:Repository/1451419767/v0.9.91",
-      "tag": "Worse Query Files 0.9.91",
-      "updated": "2026-12-23T14:59:39Z",
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91"
+      "etag": "W/\"6c0e074a4b5f416f52c3e6253de10650\"",
+      "id": "tag:github.com,2008:Repository/1451419767/v0.9.92",
+      "tag": "Worse Query Files 0.9.92",
+      "updated": "2026-12-24T13:22:11Z",
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.92"
     },
     "lystv/fmapp": {
       "etag": "W/\"ce65e4ea30c1bc260dd0d014571ffa0c\"",
@@ -285,7 +285,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"bc5b22980c1edf49e27fcd9762e71514\"",
+      "etag": "W/\"7109388c095de867b4ff1fa4b2601219\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -347,11 +347,11 @@
       "url": "https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.25"
     },
     "sngxpro3/Getipa": {
-      "etag": "W/\"b2197ff4c73a228919eb39a27b44e9be\"",
-      "id": "tag:github.com,2008:Repository/1494756511/v1.5.7",
-      "tag": "Getipa v1.5.7",
-      "updated": "2026-12-20T16:25:13Z",
-      "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.7"
+      "etag": "W/\"85938e8806684bfc551a8a59fd55e218\"",
+      "id": "tag:github.com,2008:Repository/1494756511/v1.5.9",
+      "tag": "Getipa v1.5.9",
+      "updated": "2026-12-24T14:54:32Z",
+      "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
     },
     "swipt-automation/swipt": {
       "etag": "W/\"07a7f68b5d8153341eac99ef0758b647\"",
@@ -361,10 +361,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"ddad6285ef07f832cee68638d8d98e66\"",
+      "etag": "W/\"8edbadf55901b3878ab2675087bba3a8\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.12.0-156-g6e72b03a",
-      "updated": "2026-12-24T07:48:55Z",
+      "tag": "iDroid beta 0.12.0-193-gb0020f93",
+      "updated": "2026-12-24T12:01:38Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
