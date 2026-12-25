@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-25T16:00:40Z",
+  "last_check": "2026-12-25T22:00:37Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"2cbf72afc04d87e65aec1b716fd59876\"",
+      "etag": "W/\"92f160a28483a2a6750fce5e460590d4\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -41,6 +41,13 @@
       "tag": "CleanYourTV 3.8: the holiday edition",
       "updated": "2026-12-21T14:39:35Z",
       "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0"
+    },
+    "Hithink-Tech-Org/Financial-API": {
+      "etag": "W/\"fd8b8c1886a64c00b11359afd552267c\"",
+      "id": "tag:github.com,2008:Repository/1263497845/dsh-finance-v0.1.5",
+      "tag": "同花顺金融数据 DSH 插件 dsh-finance-v0.1.5",
+      "updated": "2026-12-25T03:51:41Z",
+      "url": "https://github.com/Hithink-Tech-Org/Financial-API/releases/tag/dsh-finance-v0.1.5"
     },
     "KaringX/clashmi": {
       "etag": "W/\"4d8127a82c2b5a6ea8a9fee7d6d7e45e\"",
@@ -85,11 +92,11 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"a2f4eb0f9b1fecbfbba50b4391e380b9\"",
-      "id": "tag:github.com,2008:Repository/1475466497/dev",
-      "tag": "Reims-Go Dev (v0.3.2-dev-3b1ec62)",
-      "updated": "2026-12-24T17:49:51Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
+      "etag": "W/\"29416f1f2e251844e749cda92f02b854\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.3.2-alpha.1",
+      "tag": "v0.3.2-alpha.1",
+      "updated": "2026-12-25T17:17:10Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.2-alpha.1"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"5f3717ac9721ae9e83b0b3fc709b647c\"",
@@ -106,7 +113,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"8e51af182ce5923e4277186b933e533c\"",
+      "etag": "W/\"79bb227cb2b656f24482ce306c58927c\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -119,7 +126,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"2d4ac35cdc2ab5c87c8e144fe37caa63\"",
+      "etag": "W/\"e731a6b8412490242e050178617018dd\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -174,7 +181,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"8b2f41c4a8cf09bb80614d19ed8479d7\"",
+      "etag": "W/\"7167760a1c3efc51fb91554b1ed42961\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -223,7 +230,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"b25a3bc099e8acc3693b436617fc70a8\"",
+      "etag": "W/\"9a3500cdde755cb9765cf884f831a9b0\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -285,7 +292,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"e2e6ba0d053b14e65e709ff7931319d2\"",
+      "etag": "W/\"6b14ed55122cad0c00031290c3ca19b3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -361,10 +368,10 @@
       "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
     },
     "swipt-automation/swipt": {
-      "etag": "W/\"7ac8fa737e90c02791e5a0fd0fc95d21\"",
+      "etag": "W/\"3f9c0986f803b35bd498fd6ece15160e\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
       "tag": "Nightly build",
-      "updated": "2026-12-25T13:29:57Z",
+      "updated": "2026-12-25T18:04:32Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
@@ -401,13 +408,6 @@
       "tag": "文析助手 2.6.0",
       "updated": "2026-12-05T09:08:01Z",
       "url": "https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260"
-    },
-    "zheznanohana/nekodrop": {
-      "etag": "W/\"8ddcab7e389fab16c0aa937a9197a6f3\"",
-      "id": "tag:github.com,2008:Repository/1460716130/v3.6.9",
-      "tag": "v3.6.9 (Preview)",
-      "updated": "2026-12-25T10:30:17Z",
-      "url": "https://github.com/zheznanohana/nekodrop/releases/tag/v3.6.9"
     }
   },
   "version": 1
