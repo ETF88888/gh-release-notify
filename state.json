@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-26T16:00:39Z",
+  "last_check": "2026-12-26T22:00:57Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"27817d36ba3e8d72a52433944fcfaba5\"",
+      "etag": "W/\"388af0203490da38de2632172e0331f7\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -36,7 +36,7 @@
       "url": "https://github.com/FongMi/Release/releases/tag/5.9.9"
     },
     "Gathin23/cleanyourtv": {
-      "etag": "W/\"541b596f429b22f9c39cac749d89de4a\"",
+      "etag": "W/\"de0b3b2e0cdd8ee05a1f37b62bc73d67\"",
       "id": "tag:github.com,2008:Repository/1423101235/v3.8.0",
       "tag": "CleanYourTV 3.8: the holiday edition",
       "updated": "2026-12-21T14:39:35Z",
@@ -92,11 +92,18 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"211d98a26f54fe1ee9faa754a798570f\"",
-      "id": "tag:github.com,2008:Repository/1475466497/dev",
-      "tag": "Reims-Go Dev (v0.3.2-dev-78d34f1)",
-      "updated": "2026-12-26T15:54:24Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/dev"
+      "etag": "W/\"864c9fbb1cb03ba3cf37115ed91fde51\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.3.2-alpha.2",
+      "tag": "Reims-Go v0.3.2-alpha.2 (Alpha)",
+      "updated": "2026-12-26T20:04:07Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.2-alpha.2"
+    },
+    "PopostAI/popost": {
+      "etag": "W/\"8e858c65f005001303794ff86d7c0532\"",
+      "id": "tag:github.com,2008:Repository/1463802251/v4.6.34",
+      "tag": "v4.6.34: chore(release): popost 4.6.34",
+      "updated": "2026-12-24T10:48:24Z",
+      "url": "https://github.com/PopostAI/popost/releases/tag/v4.6.34"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"5f3717ac9721ae9e83b0b3fc709b647c\"",
@@ -113,7 +120,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"549353f4efb1ae64e1cbd3a188d8fa8c\"",
+      "etag": "W/\"186ac4579fcfc32fb686e3dfd718fdf2\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -126,7 +133,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"d117670bda239215d2f8461c62cd6d5f\"",
+      "etag": "W/\"bcea3ac458b844b1fa8fb69f7e7cd2f6\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -181,7 +188,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"244055abf303f5ef7d2a3acdca194729\"",
+      "etag": "W/\"0658c2b6b90f350717eca047fecd7563\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -230,7 +237,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"609f9b2bd5ac24728769fa92a316a5ab\"",
+      "etag": "W/\"3caa56f9c213565b74ecdb7d4b1ad002\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -292,7 +299,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"eecdd96a3ef2ba8597fdfd0050950d8c\"",
+      "etag": "W/\"84a551f054337b0418f9f6a489e6d212\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -375,11 +382,11 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "thisnick/agent-wechat": {
-      "etag": "W/\"5263b15de9f9d813894cf7f61ab7831f\"",
-      "id": "tag:github.com,2008:Repository/1147188851/v4.16.0",
-      "tag": "v4.16.0",
-      "updated": "2026-12-25T10:55:40Z",
-      "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.16.0"
+      "etag": "W/\"54094cab41105634d27864c35f166a8c\"",
+      "id": "tag:github.com,2008:Repository/1147188851/v4.18.0",
+      "tag": "v4.18.0: Merge pull request #1566 from thisnick/changeset-release/main",
+      "updated": "2026-12-26T21:47:30Z",
+      "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
     },
     "tiann/iDroid": {
       "etag": "W/\"52c25bb1df7b85a542d8b66541bbf77f\"",
@@ -396,11 +403,11 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.5"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"0cb6509349bba0e2e5c9c8d94707118b\"",
-      "id": "tag:github.com,2008:Repository/1413906275/v0.18.2",
-      "tag": "HentaiPark v0.18.2",
-      "updated": "2026-12-24T18:46:48Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.2"
+      "etag": "W/\"a18cd3035c9781b33423c956e8345bea\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.18.4",
+      "tag": "HentaiPark v0.18.4",
+      "updated": "2026-12-26T21:14:34Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.4"
     },
     "w3ltyyy/lead": {
       "etag": "W/\"60806f677244aad0b5f831c681eec1ae\"",
