@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-26T22:00:57Z",
+  "last_check": "2026-12-27T04:00:42Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"388af0203490da38de2632172e0331f7\"",
+      "etag": "W/\"668aaa4f33100ee2ac5362d45e2048c4\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -120,7 +120,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"186ac4579fcfc32fb686e3dfd718fdf2\"",
+      "etag": "W/\"e0e9c4925ba31bd512ab1a368cf25719\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -133,7 +133,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"bcea3ac458b844b1fa8fb69f7e7cd2f6\"",
+      "etag": "W/\"7c2b680ddc591025a1ce3d679518e2b3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -188,7 +188,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"0658c2b6b90f350717eca047fecd7563\"",
+      "etag": "W/\"da127ffa3fac2a1f91bba681502958ac\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -237,7 +237,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"3caa56f9c213565b74ecdb7d4b1ad002\"",
+      "etag": "W/\"88c9c9e9c485a9785135c7c9663873d4\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -299,7 +299,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"84a551f054337b0418f9f6a489e6d212\"",
+      "etag": "W/\"45a3390022c377cc61cd14d9c45537ec\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -382,17 +382,17 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "thisnick/agent-wechat": {
-      "etag": "W/\"54094cab41105634d27864c35f166a8c\"",
+      "etag": "W/\"949a8542b7e325600fc4c6a4e592db78\"",
       "id": "tag:github.com,2008:Repository/1147188851/v4.18.0",
-      "tag": "v4.18.0: Merge pull request #1566 from thisnick/changeset-release/main",
-      "updated": "2026-12-26T21:47:30Z",
+      "tag": "v4.18.0",
+      "updated": "2026-12-26T23:41:21Z",
       "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
     },
     "tiann/iDroid": {
-      "etag": "W/\"52c25bb1df7b85a542d8b66541bbf77f\"",
+      "etag": "W/\"ca5194d3972d0ee1b502031089388dd7\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.12.0-385-g1a7bdada",
-      "updated": "2026-12-26T14:08:16Z",
+      "tag": "iDroid beta 0.12.0-388-g5dbe45e0",
+      "updated": "2026-12-27T03:30:58Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
