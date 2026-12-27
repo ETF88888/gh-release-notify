@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-27T04:00:42Z",
+  "last_check": "2026-12-27T10:00:44Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"668aaa4f33100ee2ac5362d45e2048c4\"",
+      "etag": "W/\"128f84bce9d53cf689245303af7f60ac\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -71,11 +71,11 @@
       "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.19"
     },
     "LibreSpark/LibreTV": {
-      "etag": "W/\"200af181a871ab3a10f85462603aa668\"",
-      "id": "tag:github.com,2008:Repository/961357433/v2.24.5",
-      "tag": "v2.24.5",
-      "updated": "2026-12-25T15:57:43Z",
-      "url": "https://github.com/LibreSpark/LibreTV/releases/tag/v2.24.5"
+      "etag": "W/\"1325b0c252057e31460890ea32170e24\"",
+      "id": "tag:github.com,2008:Repository/961357433/v2.24.6",
+      "tag": "v2.24.6",
+      "updated": "2026-12-27T09:12:30Z",
+      "url": "https://github.com/LibreSpark/LibreTV/releases/tag/v2.24.6"
     },
     "LinkPass888/AirBeep": {
       "etag": "W/\"715e32a5df9a2cc50d5588a55fd74c10\"",
@@ -120,7 +120,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"e0e9c4925ba31bd512ab1a368cf25719\"",
+      "etag": "W/\"45cb5641a4436614299bb1af55871713\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -133,7 +133,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"7c2b680ddc591025a1ce3d679518e2b3\"",
+      "etag": "W/\"bd6eddc0f43c04407d9f6db16718dccc\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -188,7 +188,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"da127ffa3fac2a1f91bba681502958ac\"",
+      "etag": "W/\"6ca1761dee7112fe51e65e567fdb12b1\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -237,7 +237,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"88c9c9e9c485a9785135c7c9663873d4\"",
+      "etag": "W/\"53b3b73f49f9798d7b80c8127dd7e894\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -251,11 +251,11 @@
       "url": "https://github.com/iiranlin/CatLoc/releases/tag/v1.0.0-build.7"
     },
     "imbbbbb/bb-cast": {
-      "etag": "W/\"7eeabc86ac0216963f9111d264204b68\"",
-      "id": "tag:github.com,2008:Repository/1477622207/v1.1.5",
-      "tag": "BB Cast 1.1.5",
-      "updated": "2026-12-22T14:25:54Z",
-      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.5"
+      "etag": "W/\"2db0db1033cdbc46ff44ef17f757fb0c\"",
+      "id": "tag:github.com,2008:Repository/1477622207/v1.1.6",
+      "tag": "BB Cast 1.1.6",
+      "updated": "2026-12-27T04:27:27Z",
+      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.6"
     },
     "infinityf4p/TiebaPure-iOS": {
       "etag": "W/\"e309b3eb49c1cff7be913ea3b1d425de\"",
@@ -299,7 +299,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"45a3390022c377cc61cd14d9c45537ec\"",
+      "etag": "W/\"9a5f5c2e750d7b6f7c7fc2f288cf8801\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -312,10 +312,10 @@
       "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.258"
     },
     "oilycn/Gnoix": {
-      "etag": "W/\"5093e6422ea6c8e56be7934d3e83a127\"",
+      "etag": "W/\"413654e726714ce2232a0019496ada40\"",
       "id": "tag:github.com,2008:Repository/1427858501/v1.3.41",
       "tag": "Gnoix v1.3.41",
-      "updated": "2026-12-26T14:50:04Z",
+      "updated": "2026-12-27T08:18:10Z",
       "url": "https://github.com/oilycn/Gnoix/releases/tag/v1.3.41"
     },
     "owngoal-dev/AutoRun": {
@@ -333,11 +333,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"302f0b1e95283184ca9c814599910a5d\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.36",
-      "tag": "Aerial 2.36",
-      "updated": "2026-12-25T03:18:04Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.36"
+      "etag": "W/\"34af3eb044d588efa82cd4717fe8c8e6\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.37",
+      "tag": "Aerial 2.37",
+      "updated": "2026-12-27T04:42:14Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.37"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
@@ -381,6 +381,13 @@
       "updated": "2026-12-25T18:04:32Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
+    "teest114514/LiteTalk": {
+      "etag": "W/\"f4d3ca14bf9f649b798a81571f3070a4\"",
+      "id": "tag:github.com,2008:Repository/1476253756/v0.1.0-build.145",
+      "tag": "LiteTalk 0.1.0 · Build 145",
+      "updated": "2026-12-24T12:37:50Z",
+      "url": "https://github.com/teest114514/LiteTalk/releases/tag/v0.1.0-build.145"
+    },
     "thisnick/agent-wechat": {
       "etag": "W/\"949a8542b7e325600fc4c6a4e592db78\"",
       "id": "tag:github.com,2008:Repository/1147188851/v4.18.0",
@@ -389,10 +396,10 @@
       "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
     },
     "tiann/iDroid": {
-      "etag": "W/\"ca5194d3972d0ee1b502031089388dd7\"",
+      "etag": "W/\"ecc9e58e5bed5145660d779756453494\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.12.0-388-g5dbe45e0",
-      "updated": "2026-12-27T03:30:58Z",
+      "tag": "iDroid beta 0.12.0-397-gadef2a3d",
+      "updated": "2026-12-27T09:45:54Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
