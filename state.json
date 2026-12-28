@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-28T10:00:47Z",
+  "last_check": "2026-12-28T16:00:52Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"2fc553fdc999e0a1d7220e97f4d3e4aa\"",
+      "etag": "W/\"c843fc97be69ddb647c731e176aa4a65\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -99,11 +99,11 @@
       "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.2-alpha.2"
     },
     "PopostAI/popost": {
-      "etag": "W/\"8e858c65f005001303794ff86d7c0532\"",
-      "id": "tag:github.com,2008:Repository/1463802251/v4.6.34",
-      "tag": "v4.6.34: chore(release): popost 4.6.34",
-      "updated": "2026-12-24T10:48:24Z",
-      "url": "https://github.com/PopostAI/popost/releases/tag/v4.6.34"
+      "etag": "W/\"d24a30d653f397f4aa8f52340ff598cd\"",
+      "id": "tag:github.com,2008:Repository/1463802251/v4.6.35",
+      "tag": "v4.6.35: chore(release): popost 4.6.35",
+      "updated": "2026-12-28T15:55:07Z",
+      "url": "https://github.com/PopostAI/popost/releases/tag/v4.6.35"
     },
     "RegramDev/Regram-ios": {
       "etag": "W/\"2c9d810349dcf1db2d93355b249bec3c\"",
@@ -120,7 +120,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"dea305edf0d36d16a9a36ac7fa8965bb\"",
+      "etag": "W/\"29c932f9d83617b2f4f83224c1362202\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -133,7 +133,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"666f763366b61571c67305105d638c60\"",
+      "etag": "W/\"98a1cf8aa9eefea16fca392486df56a8\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -174,11 +174,11 @@
       "url": "https://github.com/copymuse/iReloc/releases/tag/1.1.0"
     },
     "dulaiduwang003/Pavise-Game": {
-      "etag": "W/\"6022e618167c771b6a4bff66390ff234\"",
-      "id": "tag:github.com,2008:Repository/1320258866/v3.4.0.1",
-      "tag": "Pavise v3.4.0.1",
-      "updated": "2026-12-20T13:45:10Z",
-      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.1"
+      "etag": "W/\"053cd4cebdceb4bc0d28ff7c22b80025\"",
+      "id": "tag:github.com,2008:Repository/1320258866/v3.4.0.2",
+      "tag": "Pavise v3.4.0.2",
+      "updated": "2026-12-28T13:00:35Z",
+      "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.2"
     },
     "frs0n/GestaltEdit": {
       "etag": "W/\"9d37df7c6687a61b1e9889db993dc9e1\"",
@@ -188,7 +188,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"eb7e6230a5d8bb021ea457a4c50b2c6f\"",
+      "etag": "W/\"298d13a5838c466dd2111fe1efe20b7c\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -209,11 +209,11 @@
       "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.3"
     },
     "huami1314/Awe": {
-      "etag": "W/\"4d95535015dc94ca8e9f5bdae8514bef\"",
-      "id": "tag:github.com,2008:Repository/1514103593/v1.1.1",
-      "tag": "v1.1.1",
-      "updated": "2026-12-28T07:14:58Z",
-      "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.1"
+      "etag": "W/\"ed2493dae90dccfeef296f508ae7b848\"",
+      "id": "tag:github.com,2008:Repository/1514103593/v1.1.2",
+      "tag": "v1.1.2",
+      "updated": "2026-12-28T13:51:04Z",
+      "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.2"
     },
     "huami1314/Facet": {
       "etag": "W/\"b9ed0171106c7c113bd8cc0de0c9ba10\"",
@@ -244,7 +244,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"07e07c4641ffb9a22d02b406f4cf1a7a\"",
+      "etag": "W/\"3e3997cad9952f82e1f8ae8e23f08106\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -306,7 +306,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"a0482317282490a6b744132f6d7fc2d7\"",
+      "etag": "W/\"b93350331a76e06caccb4c026f1135b2\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -319,11 +319,11 @@
       "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.258"
     },
     "oilycn/Gnoix": {
-      "etag": "W/\"1d49f1c976763fc746e91e85adfdab24\"",
-      "id": "tag:github.com,2008:Repository/1427858501/v1.3.41",
-      "tag": "Gnoix v1.3.41",
-      "updated": "2026-12-28T08:55:13Z",
-      "url": "https://github.com/oilycn/Gnoix/releases/tag/v1.3.41"
+      "etag": "W/\"2192c35a420818489b7016f91838a792\"",
+      "id": "tag:github.com,2008:Repository/1427858501/v1.3.42",
+      "tag": "Gnoix v1.3.42",
+      "updated": "2026-12-28T10:32:45Z",
+      "url": "https://github.com/oilycn/Gnoix/releases/tag/v1.3.42"
     },
     "owngoal-dev/AutoRun": {
       "etag": "W/\"95f88d45597723db6b3c3e15c72c26d9\"",
@@ -361,10 +361,10 @@
       "url": "https://github.com/shihabal3amri/DiPlay/releases/tag/v0.2.23"
     },
     "shy3130/tick-stock-panel": {
-      "etag": "W/\"ac23367ea73795406c50f531b5da9576\"",
+      "etag": "W/\"63161c00cb9e5984ee1889d5a02b43a7\"",
       "id": "tag:github.com,2008:Repository/1273015953/v0.5.4",
       "tag": "v0.5.4",
-      "updated": "2026-12-27T13:29:03Z",
+      "updated": "2026-12-28T14:02:48Z",
       "url": "https://github.com/shy3130/tick-stock-panel/releases/tag/v0.5.4"
     },
     "simonlin1212/TradingAgents-astock": {
@@ -403,7 +403,7 @@
       "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
     },
     "tiann/iDroid": {
-      "etag": "W/\"7bd718785c8df03fe063405bca753875\"",
+      "etag": "W/\"6a2fef8c198058402c8d4a04ab2a38bd\"",
       "id": "tag:github.com,2008:Repository/1489890511/v0.13.0",
       "tag": "iDroid 0.13.0",
       "updated": "2026-12-28T07:45:22Z",
