@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-29T16:01:07Z",
+  "last_check": "2026-12-29T22:00:41Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"682bc52ddcd0a6b0c56c2e570e65bead\"",
+      "etag": "W/\"4daace8505a7eaaef9e8d29a3f112223\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -127,7 +127,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"ee53443ef571a35759a5563dc37e6bd4\"",
+      "etag": "W/\"d5e433901c04a9cf09d51fe71657f42c\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -140,7 +140,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"3ebb7e3122634a09d89ea3139bd2f06a\"",
+      "etag": "W/\"96ea931ae55e452c41e02d0cb546b8e8\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -195,7 +195,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"1bb18c42b6f90a72991190651dc31a75\"",
+      "etag": "W/\"571f008f88df8ec7f8cf3996a964e807\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -223,11 +223,11 @@
       "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.2"
     },
     "huami1314/Facet": {
-      "etag": "W/\"0178da35adab1cf2746388bab755efb4\"",
-      "id": "tag:github.com,2008:Repository/1493835409/v0.4.4",
-      "tag": "Facet v0.4.4",
-      "updated": "2026-12-29T13:35:21Z",
-      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.4"
+      "etag": "W/\"0ec3cf47a555d781d4f642a0f9b7038c\"",
+      "id": "tag:github.com,2008:Repository/1493835409/v0.4.5",
+      "tag": "Facet v0.4.5",
+      "updated": "2026-12-29T18:09:42Z",
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.5"
     },
     "huami1314/GestaltX": {
       "etag": "W/\"c6ddca45e7f85d9108400ca8fb9b5fc4\"",
@@ -251,7 +251,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"bca604f095dec6e4d394f18328ceb478\"",
+      "etag": "W/\"e790dd42d5a58f0cb82157d0b85277d4\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -313,7 +313,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"6a69fae62e1769adcd303a75b4a0ae50\"",
+      "etag": "W/\"01e54a00e417064b425cd38c29bd055b\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -410,7 +410,7 @@
       "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
     },
     "tiann/iDroid": {
-      "etag": "W/\"9bde9036e4bc7799ab11dcedf6348afe\"",
+      "etag": "W/\"8cee1861596eefec103576ba20e43274\"",
       "id": "tag:github.com,2008:Repository/1489890511/v0.14.0",
       "tag": "iDroid 0.14.0",
       "updated": "2026-12-29T15:33:47Z",
