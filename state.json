@@ -1,11 +1,18 @@
 {
-  "last_check": "2026-12-28T22:00:44Z",
+  "last_check": "2026-12-29T04:00:42Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"0d110711317c12ac9ae001f17a0d56ac\"",
+      "etag": "W/\"75c8bd1b087052c45bd2854b893be88d\"",
       "tag": "",
       "updated": "",
       "url": ""
+    },
+    "34306/FilzaJailed27": {
+      "etag": "W/\"9ddd1e3a1c5d1aac8a79857fbb443a33\"",
+      "id": "tag:github.com,2008:Repository/1201603765/3.8",
+      "tag": "3.8",
+      "updated": "2026-12-28T12:06:57Z",
+      "url": "https://github.com/34306/FilzaJailed27/releases/tag/3.8"
     },
     "521xueweihan/HelloGitHub": {
       "etag": "W/\"158443c5e2ff68352e116a3f58b98ad0\"",
@@ -120,7 +127,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"b244afd46ce9d04d9d7926484a022062\"",
+      "etag": "W/\"74866932b61b38682108f27d3e98e526\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -133,7 +140,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"9c848d8ad2b609b4a1dbd7294eda5173\"",
+      "etag": "W/\"472e24a9113e88edb74a5ffe0773f4be\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -188,7 +195,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"97b7f7c97602524550f4983422c57245\"",
+      "etag": "W/\"19e5e2b146be736419b57e11977b7563\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -244,7 +251,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"74450d0fde7a2f3c056695661a47ec3a\"",
+      "etag": "W/\"d0bd5450a3841329f1109f9c37e9e534\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -265,11 +272,11 @@
       "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.6"
     },
     "infinityf4p/TiebaPure-iOS": {
-      "etag": "W/\"e309b3eb49c1cff7be913ea3b1d425de\"",
-      "id": "tag:github.com,2008:Repository/1298553217/v1.4.15",
-      "tag": "TiebaPure-iOS v1.4.15",
-      "updated": "2026-10-10T06:07:37Z",
-      "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.4.15"
+      "etag": "W/\"0baaba9f6910b15f565dc6780538480b\"",
+      "id": "tag:github.com,2008:Repository/1298553217/v1.5.0",
+      "tag": "TiebaPure-iOS v1.5.0",
+      "updated": "2026-12-28T22:01:14Z",
+      "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.0"
     },
     "jayjd/HuYaTv": {
       "etag": "W/\"ae742adccfac863ca6563207f2701979\"",
@@ -306,7 +313,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"aaf5d5b28a7ec996da552ad0f650ddb5\"",
+      "etag": "W/\"e8edc9ac75f850de2bac18384ef74030\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -319,10 +326,10 @@
       "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.258"
     },
     "oilycn/Gnoix": {
-      "etag": "W/\"2192c35a420818489b7016f91838a792\"",
+      "etag": "W/\"474fc8ac3cb1f0e526b677832f4e3de9\"",
       "id": "tag:github.com,2008:Repository/1427858501/v1.3.42",
       "tag": "Gnoix v1.3.42",
-      "updated": "2026-12-28T10:32:45Z",
+      "updated": "2026-12-29T03:46:45Z",
       "url": "https://github.com/oilycn/Gnoix/releases/tag/v1.3.42"
     },
     "owngoal-dev/AutoRun": {
@@ -403,11 +410,11 @@
       "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
     },
     "tiann/iDroid": {
-      "etag": "W/\"6ab38581d71ff27477fbca1337065a59\"",
-      "id": "tag:github.com,2008:Repository/1489890511/v0.13.0",
-      "tag": "iDroid 0.13.0",
-      "updated": "2026-12-28T07:45:22Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/v0.13.0"
+      "etag": "W/\"d0e25cb99399bba855218f4efccaaea8\"",
+      "id": "tag:github.com,2008:Repository/1489890511/beta",
+      "tag": "iDroid beta 0.13.0-94-gdf841aed",
+      "updated": "2026-12-29T01:23:10Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"58132660a31edf448c72dcf9e4894348\"",
