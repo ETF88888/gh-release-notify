@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-29T10:00:44Z",
+  "last_check": "2026-12-29T16:01:07Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"18d1d9c67f232ad1a91f9844a151ab1e\"",
+      "etag": "W/\"682bc52ddcd0a6b0c56c2e570e65bead\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -113,11 +113,11 @@
       "url": "https://github.com/PopostAI/popost/releases/tag/v4.6.36"
     },
     "RegramDev/Regram-ios": {
-      "etag": "W/\"2c9d810349dcf1db2d93355b249bec3c\"",
-      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34674",
-      "tag": "v13.5-b34674",
-      "updated": "2026-12-27T16:08:44Z",
-      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34674"
+      "etag": "W/\"1245d2cd399712fee020a9cf4336940c\"",
+      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34675",
+      "tag": "v13.5-b34675",
+      "updated": "2026-12-29T15:14:47Z",
+      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34675"
     },
     "Reukix/Reloc": {
       "etag": "W/\"0e0ea1dc211dcbce43cd096d1c42b435\"",
@@ -127,7 +127,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"54fba883a2be9acfa7509abeba1ad385\"",
+      "etag": "W/\"ee53443ef571a35759a5563dc37e6bd4\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -140,7 +140,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"f0a679aefd3e610698ae928f5f619ade\"",
+      "etag": "W/\"3ebb7e3122634a09d89ea3139bd2f06a\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -195,7 +195,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"8716fc3c03e28453000dc0318a8c4f8e\"",
+      "etag": "W/\"1bb18c42b6f90a72991190651dc31a75\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -223,11 +223,11 @@
       "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.2"
     },
     "huami1314/Facet": {
-      "etag": "W/\"5ca77b67af7d937f0fb331daf8ae0910\"",
-      "id": "tag:github.com,2008:Repository/1493835409/v0.4.2",
-      "tag": "Facet v0.4.2",
-      "updated": "2026-12-29T09:46:04Z",
-      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.2"
+      "etag": "W/\"0178da35adab1cf2746388bab755efb4\"",
+      "id": "tag:github.com,2008:Repository/1493835409/v0.4.4",
+      "tag": "Facet v0.4.4",
+      "updated": "2026-12-29T13:35:21Z",
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.4"
     },
     "huami1314/GestaltX": {
       "etag": "W/\"c6ddca45e7f85d9108400ca8fb9b5fc4\"",
@@ -251,7 +251,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"196aa207ee863b1d3a8cd9f5c565a85f\"",
+      "etag": "W/\"bca604f095dec6e4d394f18328ceb478\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -313,7 +313,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"0891ffefcbf03dded0b4fb9698f54a2a\"",
+      "etag": "W/\"6a69fae62e1769adcd303a75b4a0ae50\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -326,11 +326,11 @@
       "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.258"
     },
     "oilycn/Gnoix": {
-      "etag": "W/\"cd7cf21c4aac05c9109221654c1c36aa\"",
-      "id": "tag:github.com,2008:Repository/1427858501/v1.3.42",
-      "tag": "Gnoix v1.3.42",
-      "updated": "2026-12-29T09:29:46Z",
-      "url": "https://github.com/oilycn/Gnoix/releases/tag/v1.3.42"
+      "etag": "W/\"97826ac59426ffd222e45f4b42f86b2f\"",
+      "id": "tag:github.com,2008:Repository/1427858501/v1.3.43",
+      "tag": "Gnoix v1.3.43",
+      "updated": "2026-12-29T12:56:43Z",
+      "url": "https://github.com/oilycn/Gnoix/releases/tag/v1.3.43"
     },
     "owngoal-dev/AutoRun": {
       "etag": "W/\"95f88d45597723db6b3c3e15c72c26d9\"",
@@ -410,11 +410,11 @@
       "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
     },
     "tiann/iDroid": {
-      "etag": "W/\"302975bebe84d6dc2e11fdba6a68f09d\"",
-      "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.13.0-98-ge0f0716f",
-      "updated": "2026-12-29T09:23:21Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/beta"
+      "etag": "W/\"9bde9036e4bc7799ab11dcedf6348afe\"",
+      "id": "tag:github.com,2008:Repository/1489890511/v0.14.0",
+      "tag": "iDroid 0.14.0",
+      "updated": "2026-12-29T15:33:47Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/v0.14.0"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"58132660a31edf448c72dcf9e4894348\"",
@@ -424,11 +424,11 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.5"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"5b02d1907e14a5bb7875e68b6b80d1bf\"",
-      "id": "tag:github.com,2008:Repository/1413906275/v0.18.6",
-      "tag": "HentaiPark v0.18.6",
-      "updated": "2026-12-27T19:14:19Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.6"
+      "etag": "W/\"3002e2e2a87ff6232d7a0838f141404f\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.19.1",
+      "tag": "HentaiPark v0.19.1",
+      "updated": "2026-12-29T12:39:21Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.19.1"
     },
     "w3ltyyy/lead": {
       "etag": "W/\"60806f677244aad0b5f831c681eec1ae\"",
