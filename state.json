@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-30T16:00:57Z",
+  "last_check": "2026-12-30T22:01:02Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"9bdd02b1d4e60cd2eb42bac35b82ff78\"",
+      "etag": "W/\"22ba90fbef387b31626563fbe48867c9\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -134,7 +134,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"a293774a0b805993ab755236602e41c4\"",
+      "etag": "W/\"2b7ee34e90fa320cb3001c124d90cf29\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -147,7 +147,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.6.0"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"33a9c6973d0ee5a10d6e84493da3e835\"",
+      "etag": "W/\"bb0790034f0a4cb5cef0e97964960a9f\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -209,7 +209,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"e91cac1b467516802ed6f3f564564d13\"",
+      "etag": "W/\"57f5f2bb4592e28184237bfb3df3935e\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -237,11 +237,11 @@
       "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.2"
     },
     "huami1314/Facet": {
-      "etag": "W/\"e587f9b86987fb069686f9db4bd46975\"",
-      "id": "tag:github.com,2008:Repository/1493835409/v0.4.6",
-      "tag": "Facet 0.4.6",
-      "updated": "2026-12-30T15:58:30Z",
-      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.6"
+      "etag": "W/\"dc8ea88f413d913c67ed5e2ac2401223\"",
+      "id": "tag:github.com,2008:Repository/1493835409/v0.4.8",
+      "tag": "Facet 0.4.8",
+      "updated": "2026-12-30T20:12:00Z",
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.8"
     },
     "huami1314/GestaltX": {
       "etag": "W/\"c6ddca45e7f85d9108400ca8fb9b5fc4\"",
@@ -265,7 +265,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"5acf9042d07e4bd27489f064bc60581c\"",
+      "etag": "W/\"601364bf06b7790e4399a2016c358591\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -327,7 +327,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"826d7e6da2edef02ea3454bfdf359df5\"",
+      "etag": "W/\"dd90ea88e2ec3dd5b3656fb390f52db9\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -366,6 +366,13 @@
       "tag": "Aerial 2.39",
       "updated": "2026-12-30T03:00:48Z",
       "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.39"
+    },
+    "qihua827/XiYingEmbyTV": {
+      "etag": "W/\"7375af686af0afe0154fe45347ce75f5\"",
+      "id": "tag:github.com,2008:Repository/1485779195/v0.1.11",
+      "tag": "希映 v0.1.11",
+      "updated": "2026-12-27T11:53:03Z",
+      "url": "https://github.com/qihua827/XiYingEmbyTV/releases/tag/v0.1.11"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
