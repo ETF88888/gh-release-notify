@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-30T04:00:44Z",
+  "last_check": "2026-12-30T16:00:57Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"7cdc0fde863ebe6a55cebd9c908d9921\"",
+      "etag": "W/\"9bdd02b1d4e60cd2eb42bac35b82ff78\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -48,6 +48,13 @@
       "tag": "CleanYourTV 3.8: the holiday edition",
       "updated": "2026-12-21T14:39:35Z",
       "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0"
+    },
+    "GeekerwanLab/GLaDiOS": {
+      "etag": "W/\"93ab0431cecd207666414cd90e58a6bb\"",
+      "id": "tag:github.com,2008:Repository/1512401157/v0.5.0",
+      "tag": "GLaDiOS v0.5.0 (1023-gladios06)",
+      "updated": "2026-12-30T00:46:37Z",
+      "url": "https://github.com/GeekerwanLab/GLaDiOS/releases/tag/v0.5.0"
     },
     "Hithink-Tech-Org/Financial-API": {
       "etag": "W/\"fd8b8c1886a64c00b11359afd552267c\"",
@@ -106,18 +113,18 @@
       "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.2-alpha.2"
     },
     "PopostAI/popost": {
-      "etag": "W/\"434a726dfd6f2705fe5717c1eaf8e84e\"",
-      "id": "tag:github.com,2008:Repository/1463802251/v4.6.36",
-      "tag": "v4.6.36: chore(release): popost 4.6.36",
-      "updated": "2026-12-29T06:42:22Z",
-      "url": "https://github.com/PopostAI/popost/releases/tag/v4.6.36"
+      "etag": "W/\"1e0a52ceb37d828a3acd40a4309f648c\"",
+      "id": "tag:github.com,2008:Repository/1463802251/v4.6.37",
+      "tag": "v4.6.37: chore(release): popost 4.6.37",
+      "updated": "2026-12-30T13:18:56Z",
+      "url": "https://github.com/PopostAI/popost/releases/tag/v4.6.37"
     },
     "RegramDev/Regram-ios": {
-      "etag": "W/\"1245d2cd399712fee020a9cf4336940c\"",
-      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34675",
-      "tag": "v13.5-b34675",
-      "updated": "2026-12-29T15:14:47Z",
-      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34675"
+      "etag": "W/\"d0409bd71f2404b911b089a799ada77f\"",
+      "id": "tag:github.com,2008:Repository/1372599469/v13.5-b34676",
+      "tag": "v13.5-b34676",
+      "updated": "2026-12-30T10:00:49Z",
+      "url": "https://github.com/RegramDev/Regram-ios/releases/tag/v13.5-b34676"
     },
     "Reukix/Reloc": {
       "etag": "W/\"0e0ea1dc211dcbce43cd096d1c42b435\"",
@@ -127,20 +134,20 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"849fc6212720640a7fbfa85b549142d3\"",
+      "etag": "W/\"a293774a0b805993ab755236602e41c4\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "SideloadLabs/EeveeSpotifyReincarnated": {
-      "etag": "W/\"81b6b81f71d06cd7664250e3055cb13b\"",
-      "id": "tag:github.com,2008:Repository/1235653880/7.5.1",
-      "tag": "7.5.1",
-      "updated": "2026-12-01T14:36:04Z",
-      "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
+      "etag": "W/\"18c605866b6b46b47457ebf3b60cd80c\"",
+      "id": "tag:github.com,2008:Repository/1235653880/7.6.0",
+      "tag": "7.6.0",
+      "updated": "2026-12-30T06:09:28Z",
+      "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.6.0"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"c7b9d671462c1fbe988628a4ba0b0532\"",
+      "etag": "W/\"33a9c6973d0ee5a10d6e84493da3e835\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -180,6 +187,13 @@
       "updated": "2026-12-10T12:30:22Z",
       "url": "https://github.com/copymuse/iReloc/releases/tag/1.1.0"
     },
+    "dan1165/ShortSign": {
+      "etag": "W/\"6f99f71f2b1a9b18fea0722d3bdbeb25\"",
+      "id": "tag:github.com,2008:Repository/1429493891/v1.0.12",
+      "tag": "ShortSign 1.0.12",
+      "updated": "2026-12-27T09:58:37Z",
+      "url": "https://github.com/dan1165/ShortSign/releases/tag/v1.0.12"
+    },
     "dulaiduwang003/Pavise-Game": {
       "etag": "W/\"053cd4cebdceb4bc0d28ff7c22b80025\"",
       "id": "tag:github.com,2008:Repository/1320258866/v3.4.0.2",
@@ -195,7 +209,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"ef677e6b221ea9beaa26c93a8770c328\"",
+      "etag": "W/\"e91cac1b467516802ed6f3f564564d13\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -223,11 +237,11 @@
       "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.2"
     },
     "huami1314/Facet": {
-      "etag": "W/\"0ec3cf47a555d781d4f642a0f9b7038c\"",
-      "id": "tag:github.com,2008:Repository/1493835409/v0.4.5",
-      "tag": "Facet v0.4.5",
-      "updated": "2026-12-29T18:09:42Z",
-      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.5"
+      "etag": "W/\"e587f9b86987fb069686f9db4bd46975\"",
+      "id": "tag:github.com,2008:Repository/1493835409/v0.4.6",
+      "tag": "Facet 0.4.6",
+      "updated": "2026-12-30T15:58:30Z",
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.6"
     },
     "huami1314/GestaltX": {
       "etag": "W/\"c6ddca45e7f85d9108400ca8fb9b5fc4\"",
@@ -251,7 +265,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"c8503eda8cd18f01c01c0516d2bbd07b\"",
+      "etag": "W/\"5acf9042d07e4bd27489f064bc60581c\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -265,11 +279,11 @@
       "url": "https://github.com/iiranlin/CatLoc/releases/tag/v1.0.0-build.7"
     },
     "imbbbbb/bb-cast": {
-      "etag": "W/\"2db0db1033cdbc46ff44ef17f757fb0c\"",
-      "id": "tag:github.com,2008:Repository/1477622207/v1.1.6",
-      "tag": "BB Cast 1.1.6",
-      "updated": "2026-12-27T04:27:27Z",
-      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.1.6"
+      "etag": "W/\"8afa69b642a17a03edd6fc1912a7a5b7\"",
+      "id": "tag:github.com,2008:Repository/1477622207/v1.2.1",
+      "tag": "BB Cast 1.2.1",
+      "updated": "2026-12-30T15:58:30Z",
+      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.2.1"
     },
     "infinityf4p/TiebaPure-iOS": {
       "etag": "W/\"0baaba9f6910b15f565dc6780538480b\"",
@@ -313,7 +327,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"ec85590fae78c3b1caa1bd1eb0228038\"",
+      "etag": "W/\"826d7e6da2edef02ea3454bfdf359df5\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -389,11 +403,11 @@
       "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
     },
     "stablyai/orca": {
-      "etag": "W/\"2eb4e315bc6faa21eab8ebf2c1a6d181\"",
-      "id": "tag:github.com,2008:Repository/1183888342/mobile-ios-symbols-v0.0.87",
-      "tag": "Orca Mobile iOS symbols mobile-ios-symbols-v0.0.87",
-      "updated": "2026-12-30T02:28:35Z",
-      "url": "https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.87"
+      "etag": "W/\"7ee2d36345d9d4d0cd806cca4189413d\"",
+      "id": "tag:github.com,2008:Repository/1183888342/v1.4.328",
+      "tag": "v1.4.328",
+      "updated": "2026-12-30T15:11:48Z",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.328"
     },
     "swipt-automation/swipt": {
       "etag": "W/\"3f9c0986f803b35bd498fd6ece15160e\"",
@@ -402,26 +416,12 @@
       "updated": "2026-12-25T18:04:32Z",
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
-    "teest114514/LiteTalk": {
-      "etag": "W/\"d6313f5a7c276b4204cf52d64aa94a32\"",
-      "id": "tag:github.com,2008:Repository/1476253756/v0.1.0-build.146",
-      "tag": "LiteTalk 0.1.0 · Build 146",
-      "updated": "2026-12-27T16:27:01Z",
-      "url": "https://github.com/teest114514/LiteTalk/releases/tag/v0.1.0-build.146"
-    },
-    "thisnick/agent-wechat": {
-      "etag": "W/\"949a8542b7e325600fc4c6a4e592db78\"",
-      "id": "tag:github.com,2008:Repository/1147188851/v4.18.0",
-      "tag": "v4.18.0",
-      "updated": "2026-12-26T23:41:21Z",
-      "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
-    },
     "tiann/iDroid": {
-      "etag": "W/\"006c06ea460df2da3262a15890383a84\"",
-      "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.14.0-22-g253a795c",
-      "updated": "2026-12-30T03:32:17Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/beta"
+      "etag": "W/\"b45045dc9571c4ead04341dbe3d221e8\"",
+      "id": "tag:github.com,2008:Repository/1489890511/v0.14.1",
+      "tag": "iDroid 0.14.1",
+      "updated": "2026-12-30T06:42:39Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/v0.14.1"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"58132660a31edf448c72dcf9e4894348\"",
