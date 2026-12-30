@@ -1,18 +1,18 @@
 {
-  "last_check": "2026-12-29T22:00:41Z",
+  "last_check": "2026-12-30T04:00:44Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"4daace8505a7eaaef9e8d29a3f112223\"",
+      "etag": "W/\"7cdc0fde863ebe6a55cebd9c908d9921\"",
       "tag": "",
       "updated": "",
       "url": ""
     },
     "34306/FilzaJailed27": {
-      "etag": "W/\"9ddd1e3a1c5d1aac8a79857fbb443a33\"",
-      "id": "tag:github.com,2008:Repository/1201603765/3.8",
-      "tag": "3.8",
-      "updated": "2026-12-28T12:06:57Z",
-      "url": "https://github.com/34306/FilzaJailed27/releases/tag/3.8"
+      "etag": "W/\"79ab6b268a6757fd9cc99504f4da0aee\"",
+      "id": "tag:github.com,2008:Repository/1201603765/3.9.1",
+      "tag": "3.9.1",
+      "updated": "2026-12-30T03:04:22Z",
+      "url": "https://github.com/34306/FilzaJailed27/releases/tag/3.9.1"
     },
     "521xueweihan/HelloGitHub": {
       "etag": "W/\"158443c5e2ff68352e116a3f58b98ad0\"",
@@ -43,7 +43,7 @@
       "url": "https://github.com/FongMi/Release/releases/tag/5.9.9"
     },
     "Gathin23/cleanyourtv": {
-      "etag": "W/\"de0b3b2e0cdd8ee05a1f37b62bc73d67\"",
+      "etag": "W/\"e3a0eff5d74f82114ae9394f2693201f\"",
       "id": "tag:github.com,2008:Repository/1423101235/v3.8.0",
       "tag": "CleanYourTV 3.8: the holiday edition",
       "updated": "2026-12-21T14:39:35Z",
@@ -127,7 +127,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"d5e433901c04a9cf09d51fe71657f42c\"",
+      "etag": "W/\"849fc6212720640a7fbfa85b549142d3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -140,7 +140,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.5.1"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"96ea931ae55e452c41e02d0cb546b8e8\"",
+      "etag": "W/\"c7b9d671462c1fbe988628a4ba0b0532\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -195,7 +195,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"571f008f88df8ec7f8cf3996a964e807\"",
+      "etag": "W/\"ef677e6b221ea9beaa26c93a8770c328\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -251,7 +251,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"e790dd42d5a58f0cb82157d0b85277d4\"",
+      "etag": "W/\"c8503eda8cd18f01c01c0516d2bbd07b\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -313,7 +313,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"01e54a00e417064b425cd38c29bd055b\"",
+      "etag": "W/\"ec85590fae78c3b1caa1bd1eb0228038\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -347,11 +347,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"b71f0a6417de49546fef3f818735a9a4\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.38",
-      "tag": "Aerial 2.38",
-      "updated": "2026-12-28T02:10:58Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.38"
+      "etag": "W/\"404d795e15fc01db601a68c4c705c01f\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.39",
+      "tag": "Aerial 2.39",
+      "updated": "2026-12-30T03:00:48Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.39"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
@@ -388,6 +388,13 @@
       "updated": "2026-12-24T14:54:32Z",
       "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
     },
+    "stablyai/orca": {
+      "etag": "W/\"2eb4e315bc6faa21eab8ebf2c1a6d181\"",
+      "id": "tag:github.com,2008:Repository/1183888342/mobile-ios-symbols-v0.0.87",
+      "tag": "Orca Mobile iOS symbols mobile-ios-symbols-v0.0.87",
+      "updated": "2026-12-30T02:28:35Z",
+      "url": "https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.87"
+    },
     "swipt-automation/swipt": {
       "etag": "W/\"3f9c0986f803b35bd498fd6ece15160e\"",
       "id": "tag:github.com,2008:Repository/1438154272/nightly",
@@ -410,11 +417,11 @@
       "url": "https://github.com/thisnick/agent-wechat/releases/tag/v4.18.0"
     },
     "tiann/iDroid": {
-      "etag": "W/\"8cee1861596eefec103576ba20e43274\"",
-      "id": "tag:github.com,2008:Repository/1489890511/v0.14.0",
-      "tag": "iDroid 0.14.0",
-      "updated": "2026-12-29T15:33:47Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/v0.14.0"
+      "etag": "W/\"006c06ea460df2da3262a15890383a84\"",
+      "id": "tag:github.com,2008:Repository/1489890511/beta",
+      "tag": "iDroid beta 0.14.0-22-g253a795c",
+      "updated": "2026-12-30T03:32:17Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"58132660a31edf448c72dcf9e4894348\"",
