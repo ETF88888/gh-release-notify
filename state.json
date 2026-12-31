@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-31T10:00:50Z",
+  "last_check": "2026-12-31T16:00:53Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"0d9f3a869dacd996056a8d6c75754440\"",
+      "etag": "W/\"3fd3e2a91a151f150e2edd1d2681e267\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -134,7 +134,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"ca45a00ecd1a96eff899f7be973343f6\"",
+      "etag": "W/\"132611cfed7be4b1620149d369404aee\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -147,7 +147,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.6.0"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"4fca1723c5714139dc62ad73818f5ba3\"",
+      "etag": "W/\"3d395178a3a19be7eca661efe0b775f2\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -174,11 +174,11 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0"
     },
     "concord-net/FlClash": {
-      "etag": "W/\"0418a1efc0b575c7cf957cbbb1f4e0de\"",
-      "id": "tag:github.com,2008:Repository/678716433/v0.9.7",
-      "tag": "v0.9.7",
-      "updated": "2026-12-20T19:27:15Z",
-      "url": "https://github.com/concord-net/FlClash/releases/tag/v0.9.7"
+      "etag": "W/\"9682528bf8b8222da4e58929baee0249\"",
+      "id": "tag:github.com,2008:Repository/678716433/v0.9.8-pre.1+2",
+      "tag": "v0.9.8-pre.1+2: test(views): give the restore tests a downloads directory of their own",
+      "updated": "2026-12-31T15:01:36Z",
+      "url": "https://github.com/concord-net/FlClash/releases/tag/v0.9.8-pre.1%2B2"
     },
     "copymuse/iReloc": {
       "etag": "W/\"8edaa9fc40b6dd392a5090ae5b29729e\"",
@@ -202,7 +202,7 @@
       "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.2"
     },
     "freejool/loon-tailscale-reflect": {
-      "etag": "W/\"343c45200352cafee3ea52df00747497\"",
+      "etag": "W/\"28838d56486828447ba85563b54a9e2d\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -215,7 +215,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"4251ecb48e7b5571496c17bb6efab70a\"",
+      "etag": "W/\"94a5fe7e8add1bad209d006d129de4e0\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -271,7 +271,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"42ccb47a12e2c74b90c9b5509b2c7dd3\"",
+      "etag": "W/\"00222e3788d2ac07005cdb3905f29815\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -333,7 +333,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"a06a9c9558f987aa8c183dfdda600772\"",
+      "etag": "W/\"c9f2242bf40cea3625ad7a997482dbc2\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -409,10 +409,10 @@
       "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
     },
     "stablyai/orca": {
-      "etag": "W/\"b756e2fca5104d51c7732aa2d0bf7d71\"",
+      "etag": "W/\"009299d480ff9b28a828d85f79312965\"",
       "id": "tag:github.com,2008:Repository/1183888342/v1.4.329",
       "tag": "v1.4.329",
-      "updated": "2026-12-31T09:33:53Z",
+      "updated": "2026-12-31T12:06:43Z",
       "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329"
     },
     "swipt-automation/swipt": {
@@ -423,11 +423,11 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"bab4495eedebf915946d4bd86c314989\"",
-      "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.14.1-273-gc3754675",
-      "updated": "2026-12-31T08:52:44Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/beta"
+      "etag": "W/\"01db0efc4d54bfb9c9ff6c2b625a035a\"",
+      "id": "tag:github.com,2008:Repository/1489890511/v0.15.1",
+      "tag": "iDroid 0.15.1",
+      "updated": "2026-12-31T14:36:10Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/v0.15.1"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"58132660a31edf448c72dcf9e4894348\"",
