@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-31T16:00:53Z",
+  "last_check": "2026-12-31T22:00:39Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"3fd3e2a91a151f150e2edd1d2681e267\"",
+      "etag": "W/\"7951be645a22930b4a482d6b74d2a7d5\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -22,11 +22,11 @@
       "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.129"
     },
     "81199000/DouDuo": {
-      "etag": "W/\"2d187970108aaed7407d0c2dd507515a\"",
-      "id": "tag:github.com,2008:Repository/1447016968/v3.3.0",
-      "tag": "DouDuo 3.3.0",
-      "updated": "2026-12-25T12:07:24Z",
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.3.0"
+      "etag": "W/\"fc2c660ed081bd286aef0090d7837154\"",
+      "id": "tag:github.com,2008:Repository/1447016968/v3.4.0",
+      "tag": "DouDuo 3.4.0",
+      "updated": "2026-12-31T16:13:59Z",
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.4.0"
     },
     "Amadeus1P048596/zhihu-plus-plus-swift": {
       "etag": "W/\"587e7433859fb9214c6f2279cdea1bf8\"",
@@ -36,11 +36,11 @@
       "url": "https://github.com/Amadeus1P048596/zhihu-plus-plus-swift/releases/tag/v0.3.1"
     },
     "FongMi/Release": {
-      "etag": "W/\"6d36d38b96027b433ab0cea13c7407c4\"",
-      "id": "tag:github.com,2008:Repository/677296170/5.9.9",
-      "tag": "5.9.9",
-      "updated": "2026-12-23T17:34:19Z",
-      "url": "https://github.com/FongMi/Release/releases/tag/5.9.9"
+      "etag": "W/\"63d22cde339c6f5793008129eee93b8c\"",
+      "id": "tag:github.com,2008:Repository/677296170/6.0.0",
+      "tag": "6.0.0",
+      "updated": "2026-12-31T17:17:17Z",
+      "url": "https://github.com/FongMi/Release/releases/tag/6.0.0"
     },
     "Gathin23/cleanyourtv": {
       "etag": "W/\"e3a0eff5d74f82114ae9394f2693201f\"",
@@ -50,11 +50,11 @@
       "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0"
     },
     "GeekerwanLab/GLaDiOS": {
-      "etag": "W/\"f2dd12919a68397b5bda8bde2e447c01\"",
-      "id": "tag:github.com,2008:Repository/1512401157/v0.6.0",
-      "tag": "GLaDiOS v0.6.0 (1023-gladios07)",
-      "updated": "2026-12-31T02:38:40Z",
-      "url": "https://github.com/GeekerwanLab/GLaDiOS/releases/tag/v0.6.0"
+      "etag": "W/\"1aec433a8344e8ccddd2f7ec68015174\"",
+      "id": "tag:github.com,2008:Repository/1512401157/v0.7.0",
+      "tag": "GLaDiOS v0.7.0 (1023-gladios08)",
+      "updated": "2026-12-31T17:32:33Z",
+      "url": "https://github.com/GeekerwanLab/GLaDiOS/releases/tag/v0.7.0"
     },
     "Hithink-Tech-Org/Financial-API": {
       "etag": "W/\"fd8b8c1886a64c00b11359afd552267c\"",
@@ -134,7 +134,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"132611cfed7be4b1620149d369404aee\"",
+      "etag": "W/\"6ab7a3c29778544373d7fe4e19bc2842\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -147,7 +147,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.6.0"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"3d395178a3a19be7eca661efe0b775f2\"",
+      "etag": "W/\"8cec1a341d6ec58f18a89940e66f0e35\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -174,10 +174,10 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0"
     },
     "concord-net/FlClash": {
-      "etag": "W/\"9682528bf8b8222da4e58929baee0249\"",
+      "etag": "W/\"3157bf4e7b1a111f8e477a3a5f28ac9a\"",
       "id": "tag:github.com,2008:Repository/678716433/v0.9.8-pre.1+2",
-      "tag": "v0.9.8-pre.1+2: test(views): give the restore tests a downloads directory of their own",
-      "updated": "2026-12-31T15:01:36Z",
+      "tag": "v0.9.8-pre.1+2",
+      "updated": "2026-12-31T16:03:13Z",
       "url": "https://github.com/concord-net/FlClash/releases/tag/v0.9.8-pre.1%2B2"
     },
     "copymuse/iReloc": {
@@ -202,7 +202,7 @@
       "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.2"
     },
     "freejool/loon-tailscale-reflect": {
-      "etag": "W/\"28838d56486828447ba85563b54a9e2d\"",
+      "etag": "W/\"cb233863f18bb876ba651cc10faebffd\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -215,7 +215,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"94a5fe7e8add1bad209d006d129de4e0\"",
+      "etag": "W/\"a5037d55d0ba185aefebb18def4c8f83\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -271,7 +271,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"00222e3788d2ac07005cdb3905f29815\"",
+      "etag": "W/\"1b3f7027201226741cea2b48b012eab9\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -333,7 +333,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"c9f2242bf40cea3625ad7a997482dbc2\"",
+      "etag": "W/\"329660c808de1a269eb9bf336268c7af\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -346,11 +346,11 @@
       "url": "https://github.com/mytv-android/mytv-android/releases/tag/V3.1.0.259"
     },
     "oilycn/Gnoix": {
-      "etag": "W/\"97826ac59426ffd222e45f4b42f86b2f\"",
-      "id": "tag:github.com,2008:Repository/1427858501/v1.3.43",
-      "tag": "Gnoix v1.3.43",
-      "updated": "2026-12-29T12:56:43Z",
-      "url": "https://github.com/oilycn/Gnoix/releases/tag/v1.3.43"
+      "etag": "W/\"fb1d54c2d68e43004a6be1fb575bfa35\"",
+      "id": "tag:github.com,2008:Repository/1427858501/v1.3.44",
+      "tag": "Gnoix v1.3.44",
+      "updated": "2026-12-31T16:30:14Z",
+      "url": "https://github.com/oilycn/Gnoix/releases/tag/v1.3.44"
     },
     "owngoal-dev/AutoRun": {
       "etag": "W/\"95f88d45597723db6b3c3e15c72c26d9\"",
@@ -409,10 +409,10 @@
       "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
     },
     "stablyai/orca": {
-      "etag": "W/\"009299d480ff9b28a828d85f79312965\"",
+      "etag": "W/\"9880c92a6ce4747399d3a14c2dfad416\"",
       "id": "tag:github.com,2008:Repository/1183888342/v1.4.329",
       "tag": "v1.4.329",
-      "updated": "2026-12-31T12:06:43Z",
+      "updated": "2026-12-31T19:33:47Z",
       "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329"
     },
     "swipt-automation/swipt": {
@@ -437,11 +437,11 @@
       "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.5"
     },
     "twobirdsfly/Hentai-Park": {
-      "etag": "W/\"7a2485a7f6527235f7116f8ed95e59a8\"",
-      "id": "tag:github.com,2008:Repository/1413906275/v0.19.2",
-      "tag": "HentaiPark v0.19.2",
-      "updated": "2026-12-31T02:48:13Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.19.2"
+      "etag": "W/\"1e958688302af38c813be048c9f7ece4\"",
+      "id": "tag:github.com,2008:Repository/1413906275/v0.20.0",
+      "tag": "HentaiPark v0.20.0",
+      "updated": "2026-12-31T19:03:11Z",
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.20.0"
     },
     "w3ltyyy/lead": {
       "etag": "W/\"60806f677244aad0b5f831c681eec1ae\"",
