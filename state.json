@@ -1,8 +1,8 @@
 {
-  "last_check": "2027-01-01T04:00:43Z",
+  "last_check": "2027-01-01T10:00:43Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"51f24ca09f3bbc3368887075c9ca71d1\"",
+      "etag": "W/\"36b4445e273cc9e8b5719abff7e0c3b7\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -99,11 +99,11 @@
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.8"
     },
     "MetaCubeX/ClashMetaForAndroid": {
-      "etag": "W/\"17669ec8962637e7b1bdb2900ec07be4\"",
-      "id": "tag:github.com,2008:Repository/500719319/v2.11.39",
-      "tag": "v2.11.39",
-      "updated": "2026-12-24T13:35:55Z",
-      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39"
+      "etag": "W/\"8700c128ba055f50ad3e256f2e5b5efa\"",
+      "id": "tag:github.com,2008:Repository/500719319/Prerelease-alpha",
+      "tag": "Prerelease-alpha",
+      "updated": "2027-01-01T08:59:08Z",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/Prerelease-alpha"
     },
     "Nwflower/Reims-Go": {
       "etag": "W/\"864c9fbb1cb03ba3cf37115ed91fde51\"",
@@ -134,7 +134,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"2a1bc4006b5152176a12a8900e92106e\"",
+      "etag": "W/\"b3fa6c4c623378c3c08912888b360950\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -147,7 +147,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.6.0"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"8e911d416054e9a3efeda576fcdb23db\"",
+      "etag": "W/\"9c7e2fa3d93b72fd440bdf60928d0022\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -202,7 +202,7 @@
       "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.2"
     },
     "freejool/loon-tailscale-reflect": {
-      "etag": "W/\"d292790b829b45551fd56f75019f1046\"",
+      "etag": "W/\"6c0a54aff5b2af323c34065f6f590230\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -215,7 +215,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"b25903e6fbb905835f4db01cd84a93c1\"",
+      "etag": "W/\"e1565809f5abb89e962e4a5366ce2803\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -271,7 +271,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"2218bf50a202463b43590a249e84cb90\"",
+      "etag": "W/\"70c950afa3ef3e754e7dbee7b170edd3\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -333,7 +333,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"5c1e2dac2b7921e7f1debe6d5852970c\"",
+      "etag": "W/\"844c84498b915c8dca73e076d6cee260\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -367,11 +367,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"74b85e2a5d8e81cdbfbe0ae53be61227\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.40",
-      "tag": "Aerial 2.40",
-      "updated": "2026-12-31T01:51:21Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.40"
+      "etag": "W/\"408ba79033cb2686518c8f74f8d8ee47\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.41",
+      "tag": "Aerial 2.41",
+      "updated": "2027-01-01T09:24:51Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.41"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
