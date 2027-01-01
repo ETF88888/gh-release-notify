@@ -1,8 +1,8 @@
 {
-  "last_check": "2027-01-01T16:00:43Z",
+  "last_check": "2027-01-01T22:00:39Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"7f2ef33ecb34f1a3ae245198e9b6025b\"",
+      "etag": "W/\"f643f7c74eaf0ce877093aca2276036d\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -134,7 +134,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"24fcc86abb6ab18b338424aa1c6ac2b6\"",
+      "etag": "W/\"5838c8ae72c4c94082703c8bb1cea87a\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -147,7 +147,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.6.0"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"ae0225b3238fb0abf15e0942ccfb2903\"",
+      "etag": "W/\"4fc8a3f336f46d4e0f021e16b35cb691\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -202,7 +202,7 @@
       "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.2"
     },
     "freejool/loon-tailscale-reflect": {
-      "etag": "W/\"e0eb5a397aa3c48e05f1c1258d797dc8\"",
+      "etag": "W/\"6ce35c897e4f16194879e031efbf8467\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -215,7 +215,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"add24e87e08f3789b0bcaedbc01474eb\"",
+      "etag": "W/\"6bc9957384255a755e05bf9dfd460e2c\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -264,7 +264,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"099a4975ff42eed3c5320e5629aeae1e\"",
+      "etag": "W/\"197c5693cf9b8733281cb6dcedbbb9e3\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -326,7 +326,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"dd51a7c418440954cadfbbbce8210560\"",
+      "etag": "W/\"1883ef5e0d85a9a4744dbe49f02a0ee3\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -402,11 +402,11 @@
       "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
     },
     "stablyai/orca": {
-      "etag": "W/\"7ff0d7e215af04995794b06505468b56\"",
-      "id": "tag:github.com,2008:Repository/1183888342/v1.4.329",
-      "tag": "v1.4.329",
-      "updated": "2027-01-01T01:16:54Z",
-      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329"
+      "etag": "W/\"0b13a1e62e6123669716a5fdb5d5e69d\"",
+      "id": "tag:github.com,2008:Repository/1183888342/android-v0.0.90",
+      "tag": "Orca Mobile Android android-v0.0.90",
+      "updated": "2027-01-01T20:36:11Z",
+      "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.90"
     },
     "swipt-automation/swipt": {
       "etag": "W/\"3f9c0986f803b35bd498fd6ece15160e\"",
@@ -442,6 +442,13 @@
       "tag": "Lead 2.0.4",
       "updated": "2026-12-05T18:45:06Z",
       "url": "https://github.com/w3ltyyy/lead/releases/tag/v2.0.4"
+    },
+    "xiaoyaocz/simple_live_app": {
+      "etag": "W/\"61b8ad1a5ed344442518ae042058c371\"",
+      "id": "tag:github.com,2008:Repository/1503085661/1.2.2",
+      "tag": "Simple Live 1.2.2",
+      "updated": "2026-12-27T15:49:15Z",
+      "url": "https://github.com/xiaoyaocz/simple_live_app/releases/tag/1.2.2"
     },
     "z7786/wenxi": {
       "etag": "W/\"789dd167117059934561a4d8713edef9\"",
