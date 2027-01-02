@@ -1,8 +1,8 @@
 {
-  "last_check": "2027-01-02T04:01:00Z",
+  "last_check": "2027-01-02T10:00:37Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"957040bca21828a1a2a37c021cc0b5e7\"",
+      "etag": "W/\"c19a5d93e1d41d1e9e95de4d7c91ce60\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -106,11 +106,11 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/Prerelease-alpha"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"1b1a20d2878379be8286fda434d4f1ec\"",
-      "id": "tag:github.com,2008:Repository/1475466497/v0.3.2-alpha.3",
-      "tag": "Reims-Go v0.3.2-alpha.3 (Alpha)",
-      "updated": "2027-01-02T02:02:39Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.2-alpha.3"
+      "etag": "W/\"fbf9596f4ac13348b18d3362f90b5226\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.3.2-alpha.4",
+      "tag": "Reims-Go v0.3.2-alpha.4 (Alpha)",
+      "updated": "2027-01-02T08:14:33Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.2-alpha.4"
     },
     "PopostAI/popost": {
       "etag": "W/\"1e0a52ceb37d828a3acd40a4309f648c\"",
@@ -134,7 +134,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"3bb4791c768ff7b7c16b337c74a40947\"",
+      "etag": "W/\"5b8b15b3f2d2867cdbb7a51d6eca1486\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -147,7 +147,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.6.0"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"bbd28c964cd8ce43fc6426311b1ab0ec\"",
+      "etag": "W/\"591972e01dc84186d40b63563813f415\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -202,7 +202,7 @@
       "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.2"
     },
     "freejool/loon-tailscale-reflect": {
-      "etag": "W/\"b45d7dd4d58fb966a82434253d156b7b\"",
+      "etag": "W/\"64989b70f75ab7c7cf7a4058fb831806\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -215,11 +215,11 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"918c607192d841d81c66e39b7491ab86\"",
-      "id": "tag:github.com,2008:Repository/984862298/3.6.1",
-      "tag": "3.6.1",
-      "updated": "2026-12-20T04:53:33Z",
-      "url": "https://github.com/game1024/OpenSpeedy/releases/tag/3.6.1"
+      "etag": "W/\"bce88e6e30ae433f42407858df71957c\"",
+      "id": "tag:github.com,2008:Repository/984862298/3.6.2",
+      "tag": "3.6.2",
+      "updated": "2027-01-02T07:15:05Z",
+      "url": "https://github.com/game1024/OpenSpeedy/releases/tag/3.6.2"
     },
     "hmjz100/LinkSwift": {
       "etag": "W/\"79c6a4479a167bcb9ccf89d2c4548412\"",
@@ -249,13 +249,6 @@
       "updated": "2026-12-22T17:32:00Z",
       "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.4"
     },
-    "huami1314/WCLab": {
-      "etag": "W/\"5a1cb15a8acd75753c523a55686cb663\"",
-      "id": "tag:github.com,2008:Repository/1485575531/v2.0.6",
-      "tag": "WCLab v2.0.6",
-      "updated": "2026-12-31T08:22:20Z",
-      "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.6"
-    },
     "huami1314/mloc": {
       "etag": "W/\"624c79b4e47940ed014d20758a164ee5\"",
       "id": "tag:github.com,2008:Repository/1507791447/v1.4",
@@ -264,7 +257,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"4eb3e831d76731583bc54a28d4ec1101\"",
+      "etag": "W/\"d4327bd78c474819c7bc68dcdddcf58b\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -326,7 +319,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"5d5134b060918295a98002ce73815f61\"",
+      "etag": "W/\"06f8dae2ac3399dfa6227a78a42aa800\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -402,11 +395,11 @@
       "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
     },
     "stablyai/orca": {
-      "etag": "W/\"0b13a1e62e6123669716a5fdb5d5e69d\"",
-      "id": "tag:github.com,2008:Repository/1183888342/android-v0.0.90",
-      "tag": "Orca Mobile Android android-v0.0.90",
-      "updated": "2027-01-01T20:36:11Z",
-      "url": "https://github.com/stablyai/orca/releases/tag/android-v0.0.90"
+      "etag": "W/\"f285f5d3c474ac3d9a70153b2d735190\"",
+      "id": "tag:github.com,2008:Repository/1183888342/v1.4.330",
+      "tag": "v1.4.330",
+      "updated": "2027-01-02T09:50:48Z",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.330"
     },
     "swipt-automation/swipt": {
       "etag": "W/\"3f9c0986f803b35bd498fd6ece15160e\"",
@@ -416,10 +409,10 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"e766a0a71d199fd4eb27829bf74d34ea\"",
+      "etag": "W/\"832a3cde13ea5eadb09d39406c8c5819\"",
       "id": "tag:github.com,2008:Repository/1489890511/beta",
-      "tag": "iDroid beta 0.15.2-65-ge5342d98",
-      "updated": "2027-01-02T03:52:59Z",
+      "tag": "iDroid beta 0.15.2-71-gb933f27f",
+      "updated": "2027-01-02T08:54:58Z",
       "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
@@ -444,11 +437,11 @@
       "url": "https://github.com/w3ltyyy/lead/releases/tag/v2.0.4"
     },
     "xiaoyaocz/simple_live_app": {
-      "etag": "W/\"61b8ad1a5ed344442518ae042058c371\"",
-      "id": "tag:github.com,2008:Repository/1503085661/1.2.2",
-      "tag": "Simple Live 1.2.2",
-      "updated": "2026-12-27T15:49:15Z",
-      "url": "https://github.com/xiaoyaocz/simple_live_app/releases/tag/1.2.2"
+      "etag": "W/\"7838a07c1ae78bba93b729fc05adaf34\"",
+      "id": "tag:github.com,2008:Repository/1503085661/1.3.0",
+      "tag": "Simple Live 1.3.0",
+      "updated": "2027-01-02T07:20:40Z",
+      "url": "https://github.com/xiaoyaocz/simple_live_app/releases/tag/1.3.0"
     },
     "z7786/wenxi": {
       "etag": "W/\"789dd167117059934561a4d8713edef9\"",
