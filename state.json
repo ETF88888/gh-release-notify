@@ -1,8 +1,8 @@
 {
-  "last_check": "2027-01-01T22:00:39Z",
+  "last_check": "2027-01-02T04:01:00Z",
   "repos": {
     "1c7/chinese-independent-developer": {
-      "etag": "W/\"f643f7c74eaf0ce877093aca2276036d\"",
+      "etag": "W/\"957040bca21828a1a2a37c021cc0b5e7\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -50,11 +50,11 @@
       "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0"
     },
     "GeekerwanLab/GLaDiOS": {
-      "etag": "W/\"89d335d7ed662bc864ecd754f33781ec\"",
-      "id": "tag:github.com,2008:Repository/1512401157/v0.7.1",
-      "tag": "GLaDiOS v0.7.1",
-      "updated": "2026-12-31T22:33:04Z",
-      "url": "https://github.com/GeekerwanLab/GLaDiOS/releases/tag/v0.7.1"
+      "etag": "W/\"632c46a8954abc5bf211ad35665c0c17\"",
+      "id": "tag:github.com,2008:Repository/1512401157/v0.7.2",
+      "tag": "GLaDiOS v0.7.2",
+      "updated": "2027-01-02T02:00:12Z",
+      "url": "https://github.com/GeekerwanLab/GLaDiOS/releases/tag/v0.7.2"
     },
     "Hithink-Tech-Org/Financial-API": {
       "etag": "W/\"fd8b8c1886a64c00b11359afd552267c\"",
@@ -106,11 +106,11 @@
       "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/Prerelease-alpha"
     },
     "Nwflower/Reims-Go": {
-      "etag": "W/\"864c9fbb1cb03ba3cf37115ed91fde51\"",
-      "id": "tag:github.com,2008:Repository/1475466497/v0.3.2-alpha.2",
-      "tag": "Reims-Go v0.3.2-alpha.2 (Alpha)",
-      "updated": "2026-12-26T20:04:07Z",
-      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.2-alpha.2"
+      "etag": "W/\"1b1a20d2878379be8286fda434d4f1ec\"",
+      "id": "tag:github.com,2008:Repository/1475466497/v0.3.2-alpha.3",
+      "tag": "Reims-Go v0.3.2-alpha.3 (Alpha)",
+      "updated": "2027-01-02T02:02:39Z",
+      "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.3.2-alpha.3"
     },
     "PopostAI/popost": {
       "etag": "W/\"1e0a52ceb37d828a3acd40a4309f648c\"",
@@ -134,7 +134,7 @@
       "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     "Reukix/Reloc2": {
-      "etag": "W/\"5838c8ae72c4c94082703c8bb1cea87a\"",
+      "etag": "W/\"3bb4791c768ff7b7c16b337c74a40947\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -147,7 +147,7 @@
       "url": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/tag/7.6.0"
     },
     "SirilLM/siri-llm": {
-      "etag": "W/\"4fc8a3f336f46d4e0f021e16b35cb691\"",
+      "etag": "W/\"bbd28c964cd8ce43fc6426311b1ab0ec\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -202,7 +202,7 @@
       "url": "https://github.com/dulaiduwang003/Pavise-Game/releases/tag/v3.4.0.2"
     },
     "freejool/loon-tailscale-reflect": {
-      "etag": "W/\"6ce35c897e4f16194879e031efbf8467\"",
+      "etag": "W/\"b45d7dd4d58fb966a82434253d156b7b\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -215,7 +215,7 @@
       "url": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4"
     },
     "game1024/OpenSpeedy": {
-      "etag": "W/\"6bc9957384255a755e05bf9dfd460e2c\"",
+      "etag": "W/\"918c607192d841d81c66e39b7491ab86\"",
       "id": "tag:github.com,2008:Repository/984862298/3.6.1",
       "tag": "3.6.1",
       "updated": "2026-12-20T04:53:33Z",
@@ -264,7 +264,7 @@
       "url": "https://github.com/huami1314/mloc/releases/tag/v1.4"
     },
     "huamurui/zhihu-minus-minus": {
-      "etag": "W/\"197c5693cf9b8733281cb6dcedbbb9e3\"",
+      "etag": "W/\"4eb3e831d76731583bc54a28d4ec1101\"",
       "id": "tag:github.com,2008:Repository/1173187102/v0.10.3",
       "tag": "v0.10.3",
       "updated": "2026-12-16T15:01:43Z",
@@ -278,11 +278,11 @@
       "url": "https://github.com/iiranlin/CatLoc/releases/tag/v1.0.0-build.7"
     },
     "imbbbbb/bb-cast": {
-      "etag": "W/\"289c178ea8dde01deef05397595f3f5c\"",
-      "id": "tag:github.com,2008:Repository/1477622207/v1.3.2",
-      "tag": "BB Cast 1.3.2",
-      "updated": "2027-01-01T03:39:23Z",
-      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.3.2"
+      "etag": "W/\"ebb7ec9e45204372f37690e7a8bad739\"",
+      "id": "tag:github.com,2008:Repository/1477622207/v1.4.0",
+      "tag": "BB Cast 1.4.0",
+      "updated": "2027-01-02T00:28:27Z",
+      "url": "https://github.com/imbbbbb/bb-cast/releases/tag/v1.4.0"
     },
     "infinityf4p/TiebaPure-iOS": {
       "etag": "W/\"e5d2fc53c55eddba3847d93305f4e5df\"",
@@ -326,7 +326,7 @@
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
     },
     "mtvpls/MoonTVPlus": {
-      "etag": "W/\"1883ef5e0d85a9a4744dbe49f02a0ee3\"",
+      "etag": "W/\"5d5134b060918295a98002ce73815f61\"",
       "tag": "",
       "updated": "",
       "url": ""
@@ -360,11 +360,11 @@
       "url": "https://github.com/pcccccc/AngelLive/releases/tag/v2.4.0"
     },
     "pengchujin/aerial-tv": {
-      "etag": "W/\"408ba79033cb2686518c8f74f8d8ee47\"",
-      "id": "tag:github.com,2008:Repository/1426780056/v2.41",
-      "tag": "Aerial 2.41",
-      "updated": "2027-01-01T09:24:51Z",
-      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.41"
+      "etag": "W/\"5c25af666dde30e1fdb45d7b1a2f9942\"",
+      "id": "tag:github.com,2008:Repository/1426780056/v2.42",
+      "tag": "Aerial 2.42",
+      "updated": "2027-01-02T02:47:52Z",
+      "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.42"
     },
     "rddmwmddr/android-ad-cleaner": {
       "etag": "W/\"5f17dd00e040f47d5cae203daa6c0398\"",
@@ -416,11 +416,11 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     "tiann/iDroid": {
-      "etag": "W/\"c893aef52e9c4c88184b68cee0da5b68\"",
-      "id": "tag:github.com,2008:Repository/1489890511/v0.15.2",
-      "tag": "iDroid 0.15.2",
-      "updated": "2027-01-01T13:42:07Z",
-      "url": "https://github.com/tiann/iDroid/releases/tag/v0.15.2"
+      "etag": "W/\"e766a0a71d199fd4eb27829bf74d34ea\"",
+      "id": "tag:github.com,2008:Repository/1489890511/beta",
+      "tag": "iDroid beta 0.15.2-65-ge5342d98",
+      "updated": "2027-01-02T03:52:59Z",
+      "url": "https://github.com/tiann/iDroid/releases/tag/beta"
     },
     "tidain/YunX-Desktop": {
       "etag": "W/\"58132660a31edf448c72dcf9e4894348\"",
